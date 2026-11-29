@@ -1,0 +1,155 @@
+{
+  "downloads": [
+    {
+      "id": "S2C_T49QCF_20260703T033057_L2A",
+      "datetime": "2026-07-03T03:31:36.424000Z",
+      "band": "green",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260703T033057_L2A/B03.tif",
+      "cloud": 58.598518,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:23:24Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\green_aoi.tif",
+      "sha256": "11f82ee896c0018c891145c5293d504efdb0a46854e79eb2a1e8744ff45acfbd",
+      "size_bytes": 1693515,
+      "transferred_bytes": 6238272,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2C_T49QCF_20260703T033057_L2A",
+      "datetime": "2026-07-03T03:31:36.424000Z",
+      "band": "nir",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260703T033057_L2A/B08.tif",
+      "cloud": 58.598518,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:23:24Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\nir_aoi.tif",
+      "sha256": "98675406b983e90a676673db6d76b08939a6024d45e62e74357a91641d6a84b6",
+      "size_bytes": 1733968,
+      "transferred_bytes": 6452141,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2C_T49QCF_20260703T033057_L2A",
+      "datetime": "2026-07-03T03:31:36.424000Z",
+      "band": "swir16",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260703T033057_L2A/B11.tif",
+      "cloud": 58.598518,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 20,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:23:24Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\swir16_aoi.tif",
+      "sha256": "a6eba0d29cf0d52fb180ce6c6ac3c542e78887ebfafdaa88e1c6e82fb30b5bba",
+      "size_bytes": 443113,
+      "transferred_bytes": 1823880,
+      "native_pixel_spacing": [
+        20.0,
+        20.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        622,
+        425
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "band": "green",
+      "common_native_pixels": 1037794,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_sha256": "995279cb90ad2c4bc15f1cd19cd5139936b2e85bb0068bf3870a94037133a2d0",
+      "c1_sha256": "11f82ee896c0018c891145c5293d504efdb0a46854e79eb2a1e8744ff45acfbd",
+      "interpretation": "Product XML quantification10000 and BOA_ADD_OFFSET=-1000 supports C1 physical=(DN-1000)/10000; DN comparison diagnoses legacy COG offset handling without using candidate overlap"
+    },
+    {
+      "band": "nir",
+      "common_native_pixels": 1037794,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_sha256": "8365e6ccf7e719d77a811a877d8342c1d69a1ea8e619d3b816fa1ea54cac2d09",
+      "c1_sha256": "98675406b983e90a676673db6d76b08939a6024d45e62e74357a91641d6a84b6",
+      "interpretation": "Product XML quantification10000 and BOA_ADD_OFFSET=-1000 supports C1 physical=(DN-1000)/10000; DN comparison diagnoses legacy COG offset handling without using candidate overlap"
+    },
+    {
+      "band": "swir16",
+      "common_native_pixels": 262260,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_sha256": "ebdaeb96338c835f6135fe8d717967d25f557088dd7d88a0036f8edb9a5469f4",
+      "c1_sha256": "a6eba0d29cf0d52fb180ce6c6ac3c542e78887ebfafdaa88e1c6e82fb30b5bba",
+      "interpretation": "Product XML quantification10000 and BOA_ADD_OFFSET=-1000 supports C1 physical=(DN-1000)/10000; DN comparison diagnoses legacy COG offset handling without using candidate overlap"
+    }
+  ],
+  "source_xml": "metadata/s2_c1_july03_product_metadata.xml",
+  "role": "Retrospective source-encoding audit, not validation or mask-based choice"
+}

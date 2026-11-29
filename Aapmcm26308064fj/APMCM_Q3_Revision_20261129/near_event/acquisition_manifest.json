@@ -1,0 +1,242 @@
+{
+  "freeze": {
+    "utc": "2026-11-29T09:21:13.411182+00:00",
+    "protocol_sha256": "99761ddeb50ba71246d55bb175daf9b535e13a2fda0435ece591aa05b3bf25ba",
+    "canonical_masks_sha256": "e0c9eb4ed148a017c052cf5b6b305dc3c696e30bb66f1a1ee552af0189589356"
+  },
+  "records": [
+    {
+      "id": "LC08_L2SP_125044_20260701_02_T2",
+      "datetime": "2026-07-01T03:10:01.967860Z",
+      "band": "qa_radsat",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/125/044/LC08_L2SP_125044_20260701_20260715_02_T2/LC08_L2SP_125044_20260701_20260715_02_T2_QA_RADSAT.TIF",
+      "cloud": 65.08,
+      "processing_level": null,
+      "tier": "T2",
+      "asset_band_metadata": [
+        {
+          "unit": "bit index",
+          "data_type": "uint16",
+          "spatial_resolution": 30
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "cached",
+      "sha256": "8eb26e25f9181396573c67adbae5c299ee5a08ce6727ebc2be0c61c556fd4e3f",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\qa_radsat_aoi.tif"
+    },
+    {
+      "id": "LC08_L2SP_125044_20260701_02_T2",
+      "datetime": "2026-07-01T03:10:01.967860Z",
+      "band": "nir08",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/125/044/LC08_L2SP_125044_20260701_20260715_02_T2/LC08_L2SP_125044_20260701_20260715_02_T2_SR_B5.TIF",
+      "cloud": 65.08,
+      "processing_level": null,
+      "tier": "T2",
+      "asset_band_metadata": [
+        {
+          "scale": 2.75e-05,
+          "nodata": 0,
+          "offset": -0.2,
+          "data_type": "uint16",
+          "spatial_resolution": 30
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "cached",
+      "sha256": "313e741431291cd1d3c9a6c5b7fc83b1051af2de4b0fe0733718ad9511dd04dc",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\nir08_aoi.tif"
+    },
+    {
+      "id": "LC08_L2SP_125044_20260701_02_T2",
+      "datetime": "2026-07-01T03:10:01.967860Z",
+      "band": "swir16",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/125/044/LC08_L2SP_125044_20260701_20260715_02_T2/LC08_L2SP_125044_20260701_20260715_02_T2_SR_B6.TIF",
+      "cloud": 65.08,
+      "processing_level": null,
+      "tier": "T2",
+      "asset_band_metadata": [
+        {
+          "scale": 2.75e-05,
+          "nodata": 0,
+          "offset": -0.2,
+          "data_type": "uint16",
+          "spatial_resolution": 30
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "cached",
+      "sha256": "b6c90281a0753f7624684923a5351667ba151912430e45b681b9ea2f278fb6f1",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\swir16_aoi.tif"
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+      "datetime": "2026-07-04T10:49:35.508034Z",
+      "band": "vv",
+      "source_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_6EFD/measurement/iw-vv.rtc.tiff",
+      "cloud": null,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": -32768,
+          "data_type": "float32",
+          "spatial_resolution": 10
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc\\vv_aoi.tif",
+      "sha256": "11f5118e86ce29dda64c2b1dffb2651f59b3f3758a0b2210beb5e1b1589e7ce2",
+      "size_bytes": 3734334,
+      "transferred_bytes": 8107657,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+      "datetime": "2026-07-04T10:49:35.508034Z",
+      "band": "vh",
+      "source_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_6EFD/measurement/iw-vh.rtc.tiff",
+      "cloud": null,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": -32768,
+          "data_type": "float32",
+          "spatial_resolution": 10
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc\\vh_aoi.tif",
+      "sha256": "325ac1d6587ec421766fdb3f45d4b7c8b27d0e8f5299b660d15a41687f7caec9",
+      "size_bytes": 3719943,
+      "transferred_bytes": 8109607,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+      "datetime": "2026-06-27T10:50:15.128886Z",
+      "band": "vv",
+      "source_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_DD86/measurement/iw-vv.rtc.tiff",
+      "cloud": null,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": -32768,
+          "data_type": "float32",
+          "spatial_resolution": 10
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:13Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc\\vv_aoi.tif",
+      "sha256": "5ac4da0fc4ac576aad026fcc9412a14a924a610ddc88bfb772fcbab2044fc241",
+      "size_bytes": 3732578,
+      "transferred_bytes": 9017220,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+      "datetime": "2026-06-27T10:50:15.128886Z",
+      "band": "vh",
+      "source_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_DD86/measurement/iw-vh.rtc.tiff",
+      "cloud": null,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": -32768,
+          "data_type": "float32",
+          "spatial_resolution": 10
+        }
+      ],
+      "utc_started": "2026-11-29T09:21:45Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc\\vh_aoi.tif",
+      "sha256": "f9f02467f268f0e5aeb2f8be228d1ba8417fe0f9609ffbe62d11e52c7d098c03",
+      "size_bytes": 3722403,
+      "transferred_bytes": 9303769,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\LC08_L2SP_125044_20260701_02_T2\\green_aoi.tif",
+      "band": "green",
+      "sha256": "1aa6a969060840a22cd70e7879598a5fb55ab0a05efa16363d9855b36abbc5d7",
+      "bytes": 214293,
+      "status": "reused existing AOI, already inspected"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\LC08_L2SP_125044_20260701_02_T2\\qa_pixel_aoi.tif",
+      "band": "qa_pixel",
+      "sha256": "81f09eae74e6353f9d577c431bfb00ea8ef96370852ddc93ca9aa103a028324a",
+      "bytes": 16835,
+      "status": "reused existing AOI, already inspected"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\green_aoi.tif",
+      "band": "green",
+      "sha256": "995279cb90ad2c4bc15f1cd19cd5139936b2e85bb0068bf3870a94037133a2d0",
+      "bytes": 1686805,
+      "status": "reused existing AOI, already inspected"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\nir_aoi.tif",
+      "band": "nir",
+      "sha256": "8365e6ccf7e719d77a811a877d8342c1d69a1ea8e619d3b816fa1ea54cac2d09",
+      "bytes": 1727082,
+      "status": "reused existing AOI, already inspected"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\swir16_aoi.tif",
+      "band": "swir16",
+      "sha256": "ebdaeb96338c835f6135fe8d717967d25f557088dd7d88a0036f8edb9a5469f4",
+      "bytes": 439483,
+      "status": "reused existing AOI, already inspected"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\scl_aoi.tif",
+      "band": "scl",
+      "sha256": "4b20c7282ca2517fb02d689f9241c1d61949658a879856d8e4180bf6e44d981a",
+      "bytes": 29765,
+      "status": "reused existing AOI, already inspected"
+    }
+  ],
+  "rtc_expected_units": "terrain-corrected calibrated gamma naught intensity per collection; thresholding only if accessed and representation verified",
+  "grd": "EarthSearch source is requester-pays uint16 GRD; raw DN not calibrated dB; no full-scene download attempted",
+  "core_unchanged": true
+}

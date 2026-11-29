@@ -1,0 +1,11 @@
+{
+  "sum_FP_table_5_ha": 1999.4,
+  "sum_FN_table_5_ha": 3165.7,
+  "stated_FP_equation_9_ha": 3295.8,
+  "stated_FN_equation_9_ha": 3165.9,
+  "stated_signed_bias_equation_9_ha": 129.9,
+  "derived_signed_bias_table_5_ha": -1166.2999999999997,
+  "stated_aggregate_signed_bias_pct": -6.1,
+  "f1_if_iou_0_479_micro": 0.647734956051386,
+  "iou_if_f1_0_587_micro": 0.41542816702052365
+}

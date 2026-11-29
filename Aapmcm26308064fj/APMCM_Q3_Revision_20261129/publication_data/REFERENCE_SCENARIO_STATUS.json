@@ -1,0 +1,7 @@
+{
+  "reference_core_km2": 1.222,
+  "near_pre_waterlike_overlap_km2": 0.0024000000000000002,
+  "unadopted_screened_scenario_km2": 1.2196,
+  "reference_masks_changed": false,
+  "scenario_semantics": "Only removes the fixed July4 exploratory low-return indicator; no claim that those cells are verified permanent water. Not adopted into the Q4/Q5 interface."
+}

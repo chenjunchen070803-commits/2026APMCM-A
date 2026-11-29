@@ -1,0 +1,26 @@
+component_m,dx_m,dy_map_m,euclidean_m,paired_support_km2,reference_local_km2,shift_local_km2,reference_core_km2,shift_core_km2,core_added_km2,core_removed_km2,interpretation
+0,0,0,0.0,99.962,1.3804,1.3804,1.222,1.222,0.0,0.0,matched-support baseline-gate-only stress; fixed Q2 screen
+40,40,0,40.0,99.47080000000001,1.3804,1.3704,1.222,1.2272,0.0112,0.006,matched-support baseline-gate-only stress; fixed Q2 screen
+40,-40,0,40.0,99.47080000000001,1.3760000000000001,1.4140000000000001,1.2188,1.2324000000000002,0.028800000000000003,0.0152,matched-support baseline-gate-only stress; fixed Q2 screen
+40,0,-40,40.0,99.6276,1.3804,1.4016,1.222,1.2364000000000002,0.0164,0.002,matched-support baseline-gate-only stress; fixed Q2 screen
+40,0,40,40.0,99.6276,1.3752,1.3716000000000002,1.2192,1.216,0.0092,0.012400000000000001,matched-support baseline-gate-only stress; fixed Q2 screen
+40,40,-40,56.568542494923804,99.146,1.3804,1.3852,1.222,1.2364000000000002,0.0184,0.004,matched-support baseline-gate-only stress; fixed Q2 screen
+40,-40,-40,56.568542494923804,99.1496,1.3760000000000001,1.4340000000000002,1.2188,1.2436,0.0368,0.012,matched-support baseline-gate-only stress; fixed Q2 screen
+40,40,40,56.568542494923804,99.1496,1.3752,1.3636000000000001,1.2192,1.22,0.010400000000000001,0.009600000000000001,matched-support baseline-gate-only stress; fixed Q2 screen
+40,-40,40,56.568542494923804,99.146,1.3708,1.4112,1.216,1.2336,0.036000000000000004,0.0184,matched-support baseline-gate-only stress; fixed Q2 screen
+80,80,0,80.0,98.9796,1.3804,1.3644,1.222,1.2364000000000002,0.0204,0.006,matched-support baseline-gate-only stress; fixed Q2 screen
+80,-80,0,80.0,98.9796,1.368,1.4400000000000002,1.214,1.2504,0.0656,0.0292,matched-support baseline-gate-only stress; fixed Q2 screen
+80,0,-80,80.0,99.2936,1.3804,1.4312,1.222,1.252,0.0324,0.0024000000000000002,matched-support baseline-gate-only stress; fixed Q2 screen
+80,0,80,80.0,99.2936,1.3752,1.3928,1.2192,1.2268000000000001,0.028,0.0204,matched-support baseline-gate-only stress; fixed Q2 screen
+80,80,-80,113.13708498984761,98.3336,1.3804,1.4140000000000001,1.222,1.254,0.0356,0.0036000000000000003,matched-support baseline-gate-only stress; fixed Q2 screen
+80,-80,-80,113.13708498984761,98.34,1.368,1.5148000000000001,1.214,1.3164,0.1228,0.0204,matched-support baseline-gate-only stress; fixed Q2 screen
+80,80,80,113.13708498984761,98.34,1.3752,1.4088,1.2192,1.244,0.037200000000000004,0.012400000000000001,matched-support baseline-gate-only stress; fixed Q2 screen
+80,-80,80,113.13708498984761,98.3336,1.3628,1.4688,1.2112,1.2824,0.11120000000000001,0.04,matched-support baseline-gate-only stress; fixed Q2 screen
+120,120,0,120.0,98.4884,1.3804,1.4052,1.222,1.2456,0.028,0.0044,matched-support baseline-gate-only stress; fixed Q2 screen
+120,-120,0,120.0,98.4884,1.3576000000000001,1.51,1.2092,1.3176,0.1416,0.0332,matched-support baseline-gate-only stress; fixed Q2 screen
+120,0,-120,120.0,98.96000000000001,1.3804,1.4964000000000002,1.222,1.2932000000000001,0.0756,0.0044,matched-support baseline-gate-only stress; fixed Q2 screen
+120,0,120,120.0,98.96000000000001,1.368,1.464,1.2136,1.2896,0.1,0.024,matched-support baseline-gate-only stress; fixed Q2 screen
+120,120,-120,169.7056274847714,97.5248,1.3804,1.4832,1.222,1.3064,0.09040000000000001,0.006,matched-support baseline-gate-only stress; fixed Q2 screen
+120,-120,-120,169.7056274847714,97.5336,1.3576000000000001,1.6332,1.2092,1.4260000000000002,0.2356,0.0188,matched-support baseline-gate-only stress; fixed Q2 screen
+120,120,120,169.7056274847714,97.5336,1.368,1.5536,1.2136,1.3636000000000001,0.1628,0.0128,matched-support baseline-gate-only stress; fixed Q2 screen
+120,-120,120,169.7056274847714,97.5248,1.3452000000000002,1.5512000000000001,1.2008,1.3708,0.2184,0.048400000000000006,matched-support baseline-gate-only stress; fixed Q2 screen

@@ -1,0 +1,9 @@
+{
+  "name": "cmr_MCDWD_L3_F2_NRT",
+  "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=MCDWD_L3_F2_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+  "method": "GET",
+  "query": null,
+  "utc": "2026-11-28T19:30:31.600305+00:00",
+  "status": 400,
+  "error": "HTTP Error 400: Bad Request"
+}

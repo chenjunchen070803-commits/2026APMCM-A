@@ -1,0 +1,11 @@
+quantity,before_km2,after_reference_km2,common_support_km2,percent_of_common_support,status
+common,99.962,99.962,99.962,100.0,unchanged actual reference masks
+pre,3.6292,3.6292,99.962,3.630579620255697,unchanged actual reference masks
+post,2.9932000000000003,2.9932000000000003,99.962,2.994337848382386,unchanged actual reference masks
+persistent,1.3828,1.3828,99.962,1.3833256637522258,unchanged actual reference masks
+new_raw_central,1.6104,1.6104,99.962,1.6110121846301593,unchanged actual reference masks
+retreat,2.2464,2.2464,99.962,2.2472539565034713,unchanged actual reference masks
+local,1.3804,1.3804,99.962,1.3809247514055343,unchanged actual reference masks
+core,1.222,1.222,99.962,1.222464536523879,unchanged actual reference masks
+unresolved,0.3884,0.3884,99.962,0.3885476481062804,unchanged actual reference masks
+net_change,-0.636,-0.636,99.962,-0.6362417718733119,unchanged actual reference masks

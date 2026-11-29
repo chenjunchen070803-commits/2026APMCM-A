@@ -1,0 +1,189 @@
+{
+  "scope": "Suggestions only; no manuscript edited. Apply only where the protected fact remains stated once in methods and its actual outcome remains in results.",
+  "items": [
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 9,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "The extra term penalizes normalized soft-area error on training crops, rather than constraining whole-tile totals.",
+      "suggested_replacement": "The added term penalizes valid-normalized soft-area error on training crops.",
+      "essential_fact_to_keep": "Retain the crop-level loss formula; do not recast crop supervision as a whole-tile equality constraint."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 28,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "This result supports Grid for this experiment, rather than general optimizer superiority.",
+      "suggested_replacement": "The fixed-budget comparison selects Grid--area.",
+      "essential_fact_to_keep": "Keep every optimizer's fixed budget and adverse candidate results in the comparison; do not claim universal optimizer superiority."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 25,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "Here $\\operatorname{clip}$ bounds the total to valid support. Scalar correction changes totals without changing the map.",
+      "suggested_replacement": "Clipping enforces valid support; scalar correction changes totals while preserving map pixels.",
+      "essential_fact_to_keep": "State scalar/map separation once and preserve separate map-IoU versus scalar-area table columns."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 25,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "unfamiliar regions require a declared pooled fallback and local validation.",
+      "suggested_replacement": "the fitted coefficients are specific to the attachment's source regions.",
+      "essential_fact_to_keep": "Q3 does not apply the scalar coefficients, so avoid implying that an unfamiliar-region correction was validated or used."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 68,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "these scale-specific categories describe neither depth nor official severity.",
+      "suggested_replacement": "these are scale-specific relative-extent categories.",
+      "essential_fact_to_keep": "Keep the explicit user-defined thresholds and spatial scale; do not label the grades water depth or official severity."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q2.tex",
+      "source_sha256": "5a7a04fd56fce6d55c389f41a4b1871878723c53530abafc04236188a83873da",
+      "line": 75,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "These empirical residual envelopes have nominal 90\\% central quantiles but no 90\\% coverage guarantee:",
+      "suggested_replacement": "The empirical 90\\% central envelopes achieve",
+      "essential_fact_to_keep": "Keep the actual 86.36%/79.62% coverage, sample counts and flags. The rewrite must not imply calibrated 90% coverage."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 2,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "The 1.2220-km$^2$ consensus is a conditional candidate for exposure scenarios; agreement between model branches supplies no independent validation of event flooding.",
+      "suggested_replacement": "The 1.2220-km$^2$ agreement core supplies the footprint for exposure scenarios.",
+      "essential_fact_to_keep": "Keep the shared-input dependence in methods and the independent-observation limitations/results later. Never rename it confirmed inundation."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 15,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "Matching marginal digital-value distributions provides neither physical SAR radiometric calibration nor local probability calibration; sensor, label and scale differences remain.",
+      "suggested_replacement": "CDF mapping aligns digital-value distributions; radiometric and target-probability calibration remain separate tasks.",
+      "essential_fact_to_keep": "Retain the exact stored-DN features, encoding choices and sensor/scale sensitivity table."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 19,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "The two branches share inputs, so their agreement is complementary support.",
+      "suggested_replacement": "The intersection retains agreement between branches sharing the same optical/SAR inputs.",
+      "essential_fact_to_keep": "Keep this mechanism here instead of repeating 'not independent validation' in every caption."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 33,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "The source chip-area cutoffs are not used to assign a regional disaster grade to this approximately 100-km$^2$ frame. Their mechanical extrapolation is retained only as an Appendix diagnostic.",
+      "suggested_replacement": "Regional intensity is reported as area share; chip-scale cutoffs are examined separately in the Appendix.",
+      "essential_fact_to_keep": "Do not transfer tile absolute-area thresholds to the 100-km\u00b2 frame or remove the regional share result."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 35,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "These deterministic scenarios are conditional on their model and screening choices.",
+      "suggested_replacement": "These are deterministic model-and-screening sensitivity scenarios.",
+      "essential_fact_to_keep": "Preserve the adverse four-component lower-BIC result and the wider 4.4412/1.5212-km\u00b2 structural sensitivity."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 38,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "Source-class positives and local-core intersections are unvalidated target candidates.",
+      "suggested_replacement": "Source-class positive areas and their intersections with the local SAR core are shown separately.",
+      "essential_fact_to_keep": "The table's model-positive semantics and the target-label gap must remain stated in the surrounding methods/results."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q3.tex",
+      "source_sha256": "6ec6415732312aa58e1a6c8292d7f8d75fc6179d99953a190207fb293215e962",
+      "line": 47,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "Seasonal change also remains in the January baseline; these temporally separated checks establish neither July7 accuracy nor breach causation.",
+      "suggested_replacement": "The checks address dated observation consistency; January seasonality and July7 reference-label availability remain separate issues.",
+      "essential_fact_to_keep": "Keep every acquisition date, clear denominator, adverse 0/0 SCL result and spectral-offset support. Update only after verified new observation outputs."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q1.tex",
+      "source_sha256": "29d577c51e48d73b654bb7c7a4b798958321c1fbdeffd2f75ae4ce990aa20b5d",
+      "line": 35,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "This reference-year map supplies associations, with unverified temporal correspondence, rather than contemporaneous truth or causal attribution.",
+      "suggested_replacement": "The 2021 reference map supplies land-cover-associated error strata; temporal correspondence to the attachment is unverified.",
+      "essential_fact_to_keep": "Keep the reference year and association-level interpretation once; retain the tree-cover sign change and cropland/water FP/FN opposition."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q4.tex",
+      "source_sha256": "6bca32665b298c654f62c20b9e5851230ca3c18d2414c17a4fab6eef6e8025d4",
+      "line": 48,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "These are conditional planning inputs, not counts of confirmed displaced people.",
+      "suggested_replacement": "These modeled exposure counts define the planning inputs.",
+      "essential_fact_to_keep": "Keep WorldPop support/NoData semantics and the separate core/unresolved counts. Never call them surveyed victims."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\future_work.tex",
+      "source_sha256": "e5fcf1cca251f42b1ed6d2bccbb0a0e972b7e46d2f8d9005360e2004159f9f40",
+      "line": 11,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "This is a scenario comparison.",
+      "suggested_replacement": "",
+      "essential_fact_to_keep": "The preceding sentence already says 'In 24 paired simulations'. Keep that phrase and all resource assumptions and numerical outcomes."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\q5.tex",
+      "source_sha256": "1a05263e76f02fafa4e58343a920b4c2db97d70aa23ae2ff8ee7cd8d830db0a3",
+      "line": 93,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "These are conditional simulation outcomes, not measured rescue benefits.",
+      "suggested_replacement": "These outcomes describe the specified simulation.",
+      "essential_fact_to_keep": "Keep '24 paired simulations', the case-specific minimum-coverage mean definition and planning assumptions in the methods/results. No field rescue benefit is claimed."
+    },
+    {
+      "file": "APMCM_Final_Review_20261129\\concise_content\\summary.tex",
+      "source_sha256": "523a6fb21ae929b79317f78bd00f2b6a6b92094617a376ff58bd4d1cae8bc9bb",
+      "line": 10,
+      "kind": "SHORTEN_DUPLICATION",
+      "original": "The comparison favours feedback and feasible fairness under finite resources; it measures simulated performance, not realised rescue benefits.",
+      "suggested_replacement": "The paired simulations favour feedback and feasible fairness under the stated resource limits.",
+      "essential_fact_to_keep": "Keep the 24-case simulation label and case-minimum averaging statistic. Do not replace modeled performance by operational rescue claims."
+    }
+  ],
+  "protected_facts": [
+    {
+      "topic": "Q2 baseline negative bias",
+      "fact": "Legacy corrected development Bias \u22120.04411 and the newly selected exploratory recipe\u2019s adverse external metrics must remain in the evidence."
+    },
+    {
+      "topic": "Q2 interval coverage",
+      "fact": "Actual 86.36% development and 79.62% historical central-envelope coverage and missing Level IV reference samples cannot be deleted."
+    },
+    {
+      "topic": "Q3 optical disagreement",
+      "fact": "Already inspected July3/13 SCL6 support 0/0 and the 0.0024/0.0076-km\u00b2 spectral-offset results stay archived and accurately summarized."
+    },
+    {
+      "topic": "Q3 sensitivity",
+      "fact": "Encoding intersections 1.2220/0.1164/1.2436 and alternative GMM component/BIC outcomes are substantive results, not defensive prose."
+    },
+    {
+      "topic": "Q5 adverse policies",
+      "fact": "Risk-Fair underperformance, retained local stock and Risk-Efficiency\u2019s 0.93% mean case-minimum coverage stay in the comparison."
+    }
+  ]
+}

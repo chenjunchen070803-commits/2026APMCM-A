@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-11-28T19:45:43.491492+00:00",
+  "scope": "Independent protocol, arithmetic and source-code audit in existing project context; original artifacts read-only.",
+  "overall_status": "COMPUTATIONS_VERIFIED_WITH_LIMITED_EXTERNAL_IMPROVEMENT",
+  "decisions": {
+    "OOFwinner": "Preserve regional_zero_sum_bounded; external bias-fix claim unsupported.",
+    "fixedhalf": "Post-audit development-focused no-fit alternative; full historical cost disclosure required.",
+    "Q3": "Additional visible-support and algorithm-consistency evidence; no event truth or completed human labels.",
+    "downstream": "Original pixel fusion/masks/Q4/Q5 protected artifacts unchanged."
+  },
+  "reports": {
+    "Q2_PHASE1_AUDIT": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\Q2_PHASE1_AUDIT.json",
+      "sha256": "83eaa9463471815d622f23d08d661de56eccf411c7adcf7641e24ed0a571fc0e",
+      "status": "METHOD_PROTOCOL_PASS_EXTERNAL_BIAS_IMPROVEMENT_NOT_SUPPORTED"
+    },
+    "Q2_PHASE2_AUDIT": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\Q2_PHASE2_AUDIT.json",
+      "sha256": "30c67ae33f3a8d68eab955b6677e1fa36bad401a2d613a56c17c7cbf3a6d17a5",
+      "status": "FIT_ONLY_SELECTION_VERIFIED_REPORTING_POLICY_REQUIRES_DISCLOSURE"
+    },
+    "Q2_REPORTING_POLICY_AUDIT": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\Q2_REPORTING_POLICY_AUDIT.json",
+      "sha256": "7949daf08f89bae41403586b262642791886437d5af97465a552e1b86d066764",
+      "status": "MATCHED_RESIDUAL_DIAGNOSTICS_PASS_REPORTING_NOT_RESELECTION"
+    },
+    "Q3_METHOD_AUDIT": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\Q3_METHOD_AUDIT.json",
+      "sha256": "117af45c5b319b845d6655e3ede6a6298ac997a70ea0d336e6d2ff1a68b13c3c",
+      "status": "SUPPORT_AND_CONSISTENCY_DIAGNOSTICS_VERIFIED_NO_EVENT_TRUTH"
+    },
+    "SCALAR_DOWNSTREAM_INTERFACE_AUDIT": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\SCALAR_DOWNSTREAM_INTERFACE_AUDIT.json",
+      "sha256": "83e14e84f93f9e253c46bc2cfeb6b590bfa97e38383afcfd41d252e449174239",
+      "status": "NUMERICALLY_SEPARATE_IF_FROZEN_MAP_AND_GEOGRAPHIC_ARTIFACTS_ARE_PRESERVED"
+    },
+    "REPETITION_TRIM_CANDIDATES": {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\audit\\REPETITION_TRIM_CANDIDATES.json",
+      "sha256": "c21da7572f0e59a14b62db599a6cdbfc56d72e370f27a15fb640c097087427d6",
+      "status": "documented"
+    }
+  },
+  "manuscript_edited": false,
+  "new_model_fit_by_auditor": false,
+  "own_independent_LP_re_solves": true,
+  "new_target_truth_created": false
+}

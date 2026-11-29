@@ -1,0 +1,41 @@
+{
+  "unit": "1km global UTM grid clipped to Q3 ROI; 2km aggregation check",
+  "grid": "EPSG32649,20m",
+  "primary": "Q3 model-physical agreement core",
+  "upstream_version": "Q3_REAL_PREOPT_CONSENSUS_v2",
+  "primary_weight": [
+    0.5,
+    0.35,
+    0.15
+  ],
+  "priority_grade_thresholds": [
+    0.1,
+    0.3,
+    0.6
+  ],
+  "grade_sensitivity_multipliers": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "exposure_weight": [
+    0.6,
+    0.25,
+    0.15
+  ],
+  "weight_seed": 20261128,
+  "weight_draws": 1000,
+  "dirichlet_concentration": 50,
+  "min_observation_fraction": 0.5,
+  "road_sampling_max_m": 10,
+  "low_elevation_quantile": 0.2,
+  "population": "WorldPop2025 constrained counts; exact projected overlap allocation; unsupported areas retained separately",
+  "dates": "Jan8 pre-event optical/Jul7 post-event SAR; Jul13 optical auxiliary role-shift stress only",
+  "thresholds": "Q2 fraction only; no absolute-area threshold transfer",
+  "source_sha256": {
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\metadata.json": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\primary_core.tif": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+    "D:\\APMCM_A_Full_Project\\shared_external\\worldpop\\worldpop_2025_hengzhou_100m.tif": "9d6f5ac5e49b958ae5a20a16f16816b263d56af9d23a37318784909030ac178d",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364"
+  }
+}

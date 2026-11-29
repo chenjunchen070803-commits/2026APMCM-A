@@ -1,0 +1,7 @@
+{
+  "python": "3.10.10",
+  "numpy": "1.24.3",
+  "pandas": "2.0.3",
+  "scipy": "1.11.0",
+  "scope": "CPU scalar LP and cached-area evaluation only; no model training/inference"
+}

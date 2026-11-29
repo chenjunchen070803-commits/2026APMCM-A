@@ -1,0 +1,11 @@
+APMCM Q1 all-six-figures output
+MATLAB: 24.1.0.2537033 (R2024a)
+Run timestamp: 2026-11-28 16:44:38
+Figures: 6; files: 6 PNG + 6 PDF
+Processing: plotting only, based on packaged CSV/MAT. No network or model training.
+Q1_Fig01_protocol: PNG and PDF generated
+Q1_Fig02_ablation: PNG and PDF generated
+Q1_Fig03_error_analysis: PNG and PDF generated
+Q1_Fig04_robustness: PNG and PDF generated
+Q1_Fig05_real_cases: PNG and PDF generated
+Q1_Fig06_feature_importance: PNG and PDF generated

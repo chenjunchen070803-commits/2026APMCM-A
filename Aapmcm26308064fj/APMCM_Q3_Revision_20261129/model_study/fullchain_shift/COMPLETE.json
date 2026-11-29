@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "cases": 4,
+  "inference_runs": 8,
+  "original_encoder_bitwise": true,
+  "protocol_sha256": "cc8aaf7d73ea866472fe7898223c2921629281c9a48ed55bab3ef8e18637ec51",
+  "baseline_replaced": false,
+  "independent_accuracy_claim": false
+}

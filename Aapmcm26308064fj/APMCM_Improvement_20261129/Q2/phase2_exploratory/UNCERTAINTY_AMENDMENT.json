@@ -1,0 +1,11 @@
+{
+  "amendment_id": "PhaseII_uncertainty_pairing_before_new_runs",
+  "base_protocol_sha256": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+  "authorized_by": "Parent instruction before PhaseII select/evaluate",
+  "change": "Use original published uncertainty seed20261128 rather than PhaseI seed20261129 in PhaseII evaluation only.",
+  "uncertainty_seed": 20261128,
+  "draws": 2000,
+  "paired_check": "Recompute original regionalL1 residual draws under identical block/bank order and compare saved published draws, modal grades and coverage. Evaluate frozen selected estimator with the same random stream.",
+  "selection_unchanged": "No candidate, parameter, fold, OOF score or selection criterion is changed. Amendment fixed before computing any new six candidate/OOF result.",
+  "phase1_preserved": "PhaseI seed20261129 files remain unchanged."
+}

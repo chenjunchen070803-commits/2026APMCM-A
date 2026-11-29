@@ -1,0 +1,13 @@
+{
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\REPORTING_POLICY.json": "72592480a05662c9a3bd25f07f72bdaf63367fafa0630a280e3a4508247ac9d0",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\FROZEN_SELECTION.json": "55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\evaluate_reporting_policy.py": "649d789560d8075414d7ce43d0f35f9f477604fdbbc4e35063e446e398c8c677",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\run_phase2.py": "735a4ece502aa921df24fda8265b8a3efcf90c2392183f71fb4c1df7c7130ff8",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\run_scalar_study.py": "b7fb58705c5c31c970fe49ee50be9451e15f6b363e36bfb9d0d383c43ea4c5d0",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\residual_only_scalar_inputs.csv": "7df2c490225e913840be4bddcb9f6f961cc60878111545f9bbe575399885b67d",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\development_area_units.csv": "5836bafd94904c04376bc9b635329bbce6c4cb7d16f48211470e891bf2a6df45",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\development_joint_area_draws.npz": "969cb587e8a4823622158e1be283e62e532bebca0b0fa6e291217cd26155fb06",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\historical_area_units.csv": "db58f7dc9a5173b6199c75acbb38884530e452c73f9514c37cf40adda3852d85",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\historical_joint_area_draws.npz": "3bd5bb52e982d2273a4129cf0d1e4268a99e1a46ab5321d31a9d406c16accb91"
+}

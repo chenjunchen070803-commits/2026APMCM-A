@@ -1,0 +1,260 @@
+{
+  "protocol_sha256": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+  "source_hashes": {
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\results\\FROZEN_SELECTION.json": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\calibration_roles.csv": "3fee347b67c81e1e98d13325f180d08e6449a8f808b6e936de8b20cbfea7233d",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\calibration.npz": "c54444a6e18064d32b1aca72967b096564f17b129437dc8c8d2694df01832244",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\python\\run_q2.py": "f512874960ede73cf69d7fe2a235373dd0afef3186c6ba0d2c81790924efac93",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\PROTOCOL.json": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\run_scalar_study.py": "b7fb58705c5c31c970fe49ee50be9451e15f6b363e36bfb9d0d383c43ea4c5d0"
+  },
+  "selected": "regional_zero_sum_bounded",
+  "selected_parameters": {
+    "east": [
+      0.9439602818428298,
+      -0.0025495377923360403
+    ],
+    "west": [
+      0.5421430198414987,
+      0.005143599529217577
+    ]
+  },
+  "candidates": {
+    "original_regional_L1": {
+      "east": [
+        0.9844345188650051,
+        -0.0007311463685239795
+      ],
+      "west": [
+        0.5348154135306328,
+        0.005441798645856771
+      ]
+    },
+    "pooled_L1_bounded": {
+      "all": [
+        0.952345627292301,
+        -0.0010689753067104177
+      ]
+    },
+    "regional_L1_bounded": {
+      "east": [
+        0.9844345188650052,
+        -0.0007311463685239692
+      ],
+      "west": [
+        0.5348154135306339,
+        0.00544179864585672
+      ]
+    },
+    "pooled_bias05_bounded": {
+      "all": [
+        0.9075194912187595,
+        -0.0024511150359280104
+      ]
+    },
+    "regional_bias05_bounded": {
+      "east": [
+        0.9546500267517326,
+        -0.0025784096730283863
+      ],
+      "west": [
+        0.5421430198414985,
+        0.005143599529217585
+      ]
+    },
+    "pooled_zero_sum_bounded": {
+      "all": [
+        0.9075194912187595,
+        -0.0024511150359280104
+      ]
+    },
+    "regional_zero_sum_bounded": {
+      "east": [
+        0.9439602818428298,
+        -0.0025495377923360403
+      ],
+      "west": [
+        0.5421430198414987,
+        0.005143599529217577
+      ]
+    }
+  },
+  "candidate_failures": [],
+  "selection_data": "57 fusion_fit only; spatial OOF",
+  "selection_record": [
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 16.323469175254676,
+      "mae_km2": 0.06896200670271072,
+      "RAE": 0.25131170938018893,
+      "signedBias_km2": 0.0119684008955434,
+      "totalBias_km2": 0.6821988510459738,
+      "positive_tile_error_sum_km2": 2.306516616550242,
+      "negative_tile_error_magnitude_km2": 1.6243177655042684,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 29,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08363711320912418,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_L1_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 17.196203151130465,
+      "mae_km2": 0.07349368164716134,
+      "RAE": 0.26782606316856983,
+      "signedBias_km2": 0.027279523279329202,
+      "totalBias_km2": 1.5549328269217646,
+      "positive_tile_error_sum_km2": 2.8720363404049802,
+      "negative_tile_error_magnitude_km2": 1.3171035134832156,
+      "overestimated_tiles": 29,
+      "underestimated_tiles": 28,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.10067316288467597,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.100673162885
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_L1_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 16.323469175254672,
+      "mae_km2": 0.0689620067027107,
+      "RAE": 0.2513117093801888,
+      "signedBias_km2": 0.011968400895543303,
+      "totalBias_km2": 0.6821988510459683,
+      "positive_tile_error_sum_km2": 2.3065166165502387,
+      "negative_tile_error_magnitude_km2": 1.6243177655042704,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 29,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08363711320912404,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_bias05_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 15.640806706535699,
+      "mae_km2": 0.07416171923920367,
+      "RAE": 0.27026052929294064,
+      "signedBias_km2": -8.133643386033735e-06,
+      "totalBias_km2": -0.0004636176730039229,
+      "positive_tile_error_sum_km2": 2.1133771894808024,
+      "negative_tile_error_magnitude_km2": 2.113840807153806,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08305283982995598,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_bias05_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 15.896579826181908,
+      "mae_km2": 0.07076492062317363,
+      "RAE": 0.25788189781989196,
+      "signedBias_km2": 0.004479114069705366,
+      "totalBias_km2": 0.25530950197320584,
+      "positive_tile_error_sum_km2": 2.144454988747052,
+      "negative_tile_error_magnitude_km2": 1.8891454867738455,
+      "overestimated_tiles": 24,
+      "underestimated_tiles": 32,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.07535551077982244,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.07535551078
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_zero_sum_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 15.640806706535699,
+      "mae_km2": 0.07416171923920367,
+      "RAE": 0.27026052929294064,
+      "signedBias_km2": -8.133643386033735e-06,
+      "totalBias_km2": -0.0004636176730039229,
+      "positive_tile_error_sum_km2": 2.1133771894808024,
+      "negative_tile_error_magnitude_km2": 2.113840807153806,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08305283982995598,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.641270324208703,
+      "prediction_sum_km2": 15.62638838303373,
+      "mae_km2": 0.06726781274250627,
+      "RAE": 0.24513771879438664,
+      "signedBias_km2": -0.00026108668728017835,
+      "totalBias_km2": -0.014881941174970166,
+      "positive_tile_error_sum_km2": 1.9096916925739438,
+      "negative_tile_error_magnitude_km2": 1.9245736337489139,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.06778208305596321,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.067782083056
+    }
+  ],
+  "created_at": "2026-11-29T03:29:25.085674+08:00",
+  "original_map_unchanged": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "original_coefficients": {
+    "east": [
+      0.9844345188650051,
+      -0.0007311463685239795
+    ],
+    "west": [
+      0.5348154135306328,
+      0.005441798645856771
+    ]
+  },
+  "post_freeze_only": [
+    "development110",
+    "historical157",
+    "residual_only57"
+  ],
+  "selection_can_change_after_evaluation": false
+}

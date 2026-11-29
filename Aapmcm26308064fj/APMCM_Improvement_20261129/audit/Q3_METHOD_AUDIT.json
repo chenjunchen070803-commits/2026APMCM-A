@@ -1,0 +1,484 @@
+{
+  "status": "SUPPORT_AND_CONSISTENCY_DIAGNOSTICS_VERIFIED_NO_EVENT_TRUTH",
+  "checked_at_utc": "2026-11-28T19:43:55.719809+00:00",
+  "protocol_sha256": "9e7981af355d7101afd4bbdab950410351cdb4a2e77315cc1c36b37f1bbc999d",
+  "core_area_km2": 1.222,
+  "QA_independent_recomputation_max_difference": 0.0,
+  "shift_rows_independently_recomputed": 175,
+  "shift_max_difference": 1.1102230246251565e-16,
+  "dual_offset_spectral_max_difference": 3.469446951953614e-18,
+  "qa_results": [
+    {
+      "id": "LC08_L2SP_125044_20260701_02_T2",
+      "key": "landsat_jul01",
+      "clear_core_km2": 0.1708,
+      "water_on_clear_core_km2": 0.0,
+      "water_fraction": 0.0
+    },
+    {
+      "id": "LC09_L2SP_125044_20260709_02_T2",
+      "key": "landsat_jul09",
+      "clear_core_km2": 0.0,
+      "water_on_clear_core_km2": 0.0,
+      "water_fraction": null
+    },
+    {
+      "id": "S2A_49QCF_20260712_0_L2A",
+      "key": "s2_jul12",
+      "clear_core_km2": 0.7068,
+      "water_on_clear_core_km2": 0.0,
+      "water_fraction": 0.0
+    },
+    {
+      "id": "S2B_49QCF_20260708_0_L2A",
+      "key": "s2_jul08",
+      "clear_core_km2": 0.0,
+      "water_on_clear_core_km2": 0.0,
+      "water_fraction": null
+    },
+    {
+      "id": "S2C_49QCF_20260710_0_L2A",
+      "key": "s2_jul10",
+      "clear_core_km2": 0.0604,
+      "water_on_clear_core_km2": 0.0,
+      "water_fraction": 0.0
+    }
+  ],
+  "native_QA_metadata": [
+    {
+      "id": "LC08_L2SP_125044_20260701_02_T2",
+      "shape": [
+        417,
+        286
+      ],
+      "crs": "EPSG:32649",
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "dtype": "uint16",
+      "sha256": "81f09eae74e6353f9d577c431bfb00ea8ef96370852ddc93ca9aa103a028324a"
+    },
+    {
+      "id": "LC09_L2SP_125044_20260709_02_T2",
+      "shape": [
+        417,
+        286
+      ],
+      "crs": "EPSG:32649",
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "dtype": "uint16",
+      "sha256": "6861e5d9d77c7840c8b2beeb31e64c9218c50910b0d4fb1f3db60689c1bba28d"
+    },
+    {
+      "id": "S2A_49QCF_20260712_0_L2A",
+      "shape": [
+        622,
+        425
+      ],
+      "crs": "EPSG:32649",
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtype": "uint8",
+      "sha256": "41e41c62d404ee06e438bd6d7bb538ddba2942f74609b7b4cac305ba12b4180e"
+    },
+    {
+      "id": "S2B_49QCF_20260708_0_L2A",
+      "shape": [
+        622,
+        425
+      ],
+      "crs": "EPSG:32649",
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtype": "uint8",
+      "sha256": "8f37dacf05f47e0901de6f228833484378f78f8c553e9a901c07d43bfcfde8c9"
+    },
+    {
+      "id": "S2C_49QCF_20260710_0_L2A",
+      "shape": [
+        622,
+        425
+      ],
+      "crs": "EPSG:32649",
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtype": "uint8",
+      "sha256": "7b6b15e927721f1382d66d27259d338d7a4c31e9d3f978e7952ff5593e87ee47"
+    }
+  ],
+  "offset_metadata_conflict": {
+    "item_flag": true,
+    "green_asset": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "nir_asset": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "swir_asset": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 20,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ]
+  },
+  "spectral_results": [
+    {
+      "scene": "S2A_49QCF_20260712_0_L2A",
+      "interpretation": "item_flag",
+      "scale": 0.0001,
+      "offset": 0.0,
+      "valid_spectral_core_km2": 0.7068,
+      "spectral_water_core_km2": 0.0012,
+      "spectral_water_fraction_observed": 0.0016977928692699,
+      "rule": "MNDWI>0,NDWI>-.05,NIR<.15,positive denominators and strict SCL support",
+      "claim": "Fixed algorithmic spectral agreement, not independent truth"
+    },
+    {
+      "scene": "S2A_49QCF_20260712_0_L2A",
+      "interpretation": "asset_offset",
+      "scale": 0.0001,
+      "offset": -0.1,
+      "valid_spectral_core_km2": 0.7064,
+      "spectral_water_core_km2": 0.0168,
+      "spectral_water_fraction_observed": 0.0237825594563986,
+      "rule": "MNDWI>0,NDWI>-.05,NIR<.15,positive denominators and strict SCL support",
+      "claim": "Fixed algorithmic spectral agreement, not independent truth"
+    }
+  ],
+  "NASA_browse_metadata": [
+    {
+      "file": "2026-07-04_MODIS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-04_VIIRS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-07_MODIS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-07_MODIS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-07_VIIRS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-07_VIIRS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-08_MODIS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-08_MODIS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-08_VIIRS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-08_VIIRS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-09_MODIS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-09_MODIS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-09_VIIRS_Combined_Flood_1-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    },
+    {
+      "file": "2026-07-09_VIIRS_Combined_Flood_3-Day.tif",
+      "shape": [
+        176,
+        128
+      ],
+      "bands": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": "EPSG:4326"
+    }
+  ],
+  "NASA_interpretation": "July7/8 MODIS andVIIRS1-/3-day browse products label the entire frozen core as insufficient data. They supply no effective same-day flood-validation denominator. Transparency and other colors are reported separately; no20m IoU/accuracy is computed.",
+  "human_review": {
+    "sites": 24,
+    "blank_rows": 120,
+    "completed_reviews": 0,
+    "scope": "Output-stratified enriched sample, unweighted accuracy and independent holdout claims unavailable."
+  },
+  "sources": [
+    {
+      "title": "USGS QA_PIXEL official bit table",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+      "supports": "Bits0..5 contamination, bit7 water, confidence code2 medium for cloud and reserved for other three pairs."
+    },
+    {
+      "title": "USGS Landsat scaling",
+      "url": "https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products",
+      "supports": "Collection2 SR scale0.0000275 and offset-0.2."
+    },
+    {
+      "title": "Copernicus S2 processing",
+      "url": "https://sentiwiki.copernicus.eu/web/s2-processing",
+      "supports": "Automated scene classification and product processing/radiometric baseline; SCL is not field truth."
+    },
+    {
+      "title": "Element84 EarthSearch collection documentation",
+      "url": "https://github.com/Element84/earth-search/blob/main/docs/collections/sentinel-2-l2a.md",
+      "supports": "Some COGs have offsets already applied; documentation says asset scale/offset are to be read."
+    },
+    {
+      "title": "Element84 issue71",
+      "url": "https://github.com/Element84/earth-search/issues/71",
+      "supports": "User-reported catalog/COG offset anomalies exist; not a provider adjudication of this specific AOI scene."
+    },
+    {
+      "title": "NASA GIBS access documentation",
+      "url": "https://nasa-gibs.github.io/gibs-api-docs/access-basics/",
+      "supports": "WMS is visualization access; chosen output dimensions do not create native science resolution."
+    }
+  ],
+  "protected_artifacts": [
+    {
+      "file": "APMCM_Q2_Official/results/FROZEN_SELECTION.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/data/calibration_roles.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/python/predict_q2_npz.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/data/demand_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "unchanged": true
+    }
+  ],
+  "required_wording_corrections": [
+    "Landsat confidence code>=2 is medium/reserved/high depending on field, not universally medium/high. This changes the label explanation, not the conservative exclusion computation.",
+    "Shift offsets are axial components40/80/120m; diagonal translations have Euclidean lengths sqrt(2) times those values. They are stress tests, not estimated geolocation corrections.",
+    "NASA fallback uses GIBS WMS RGBA browse images, not quantitative native250m science-cell aggregation proposed in the original protocol; restrict it to qualitative/data-availability evidence."
+  ],
+  "method_conclusion": "New acquisition dates and provider-QA/spectral support are reproducible follow-up evidence. Near-time zero clear support gives undefined water agreement, not zero accuracy. Later July12 observations show low agreement on a sizeable visible subset but differ by five days and do not identify July7 truth. Both fixed offset interpretations remain adverse and neither is chosen to improve agreement. The original model/mask has not changed; independent same-day flood-reference validation remains absent."
+}

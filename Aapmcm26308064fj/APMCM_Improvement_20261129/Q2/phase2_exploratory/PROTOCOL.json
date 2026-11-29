@@ -1,0 +1,61 @@
+{
+  "protocol_id": "Q2_scalar_bias_phase2_exploratory_20261129_v1",
+  "disclosure": "Audit-follow-up exploratory extension designed after observing Phase I development/historical failure and original Q2 outcomes. This is not a fresh blind experiment. Phase I remains unchanged. No third recipe-expansion round follows.",
+  "source_root": "D:/APMCM_A_Full_Project/APMCM_Q2_Official",
+  "phase1_root": "D:/APMCM_A_Full_Project/APMCM_Improvement_20261129/Q2",
+  "scope": "Only scalar area totals. Original Grid_area pixel probabilities, masks, alpha, threshold, RF/network weights and Q3 interface remain unchanged.",
+  "roles": {
+    "fitting_and_selection": "Same57 fusion_fit rows only. Same three spatial folds as PhaseI,38train/19OOF each, whole grid columns, every fit row OOF once.",
+    "residual_only": "Existing57 residual_only rows, used after winner/coefficient freeze solely for residual envelopes.",
+    "development_and_historical": "Already observed110/157 rows; new PhaseII candidate results are computed only once after this phase's OOF selection and all coefficients are frozen. All13 are reported descriptively; no external-result-driven reselection."
+  },
+  "carried_candidates": "Carry all seven PhaseI recipes with exactly their existing OOF predictions and final57-fit coefficients; no redefinition or new fitting for these seven.",
+  "new_candidates": [
+    {"id":"weighted_L1_pooled","kind":"weighted_L1","regional":false,"parameters":2},
+    {"id":"weighted_L1_regional","kind":"weighted_L1","regional":true,"parameters":4},
+    {"id":"anchor_raw_map","kind":"raw_map","parameters":0},
+    {"id":"anchor_RF","kind":"RF","parameters":0},
+    {"id":"anchor_half_RF_map","kind":"half_RF_map","parameters":0},
+    {"id":"anchor_half_oldL1_map","kind":"half_oldL1_map","parameters":4}
+  ],
+  "weighted_L1": {
+    "q25_source": "Original551-train area quartile from APMCM_Q2_Official/data/EXPERIMENT_PROTOCOL.json",
+    "q25_km2": 0.089289713535,
+    "weight": "w_i=(Aref_i+q25)/mean_{j in current_fold_training_rows}(Aref_j+q25)",
+    "normalization": "OOF weight denominator uses only current38 training rows. The same fold-global denominator applies before pooled/regional solves. Final refit denominator uses only all57 fitting rows. No held-out/residual/development/historical Aref enters weights.",
+    "objective": "sum_i w_i*abs(a*x_i+b*S_i-Aref_i), x_i=original Grid_area hard-map total",
+    "bounds": "Same original affine a in[0,3],b in[-.2,.2]; no additional aggregate penalty/zero-sum constraint or fit-range constraint. Prediction clips to[0,S].",
+    "interpretation": "Area weighting expresses emphasis on reference-large fitting tiles; it does not enforce unbiased totals and its improvement is an empirical question."
+  },
+  "anchors": {
+    "raw_map": "Original Grid_area hard-map area x",
+    "RF": "Original frozenRF22 hard-map area r at0.5",
+    "half_RF_map": "0.5*r+0.5*x; coefficient0.5 fixed before new results",
+    "half_oldL1_map": "0.5*clip(a_old*x+b_old*S,0,S)+0.5*x. For every OOF fold, oldregionalL1 is refitted only on that fold38train rows. For final external/residual predictions use exact original57-fit frozen oldregionalL1 coefficients."
+  },
+  "selection": {
+    "candidate_count": 13,
+    "pool": "Seven fixedPhaseI plus six specified additions, joint single comparison",
+    "score": "OOF_MAE+0.5*abs(OOF_mean_signed_error)+0.5*unweighted_mean_region(abs(region_OOF_mean_signed_error))",
+    "tie_break": "Score rounded12decimals, thenOOF_MAE, then affine parameter count, thencandidateID, matchingPhaseI",
+    "failure": "Any fold/fullfitLP failure renders candidate ineligible and retained in failure evidence. Bounds/weights/recipes remain unchanged.",
+    "limitation": "Selection uses fitting-onlyOOF for the scalar layer; the already-frozen pixel fusion itself was selected on prior development data. Neither phase erases that earlier dependence."
+  },
+  "execution_order": [
+    "Freeze this protocol and SHA before computing new six candidates.",
+    "Load57fit map/RF/reference/support totals, verify matchingPhaseI IDs, geometry and fold membership.",
+    "Compute sixnew OOF and join seven existingPhaseI OOF; select once using declared13candidate score.",
+    "Fit weightedrecipes on57fit and finalize anchor specs; freeze all13 parameter/spec records and selectedID with SHA before new external candidate evaluation.",
+    "Evaluate13 frozen candidates on110dev/157historical once, saving complete per-tile/region metrics and all adverse outcomes.",
+    "For only the frozen selected estimator, estimate signed residual fractions from57residual rows and produce2000 joint draws with unchanged training-grade thresholds. Preserve allold published/PhaseI uncertainty records as separate references.",
+    "Stop; report success or Pareto tradeoff without additional recipes or development-driven selection."
+  ],
+  "uncertainty": {
+    "seed": 20261129,
+    "draws": 2000,
+    "sampler": "ExactlyPhaseI block-conditioned signed residual sampler; source-region shared residual block per draw, independent draws within selectedblockbank. This nominal central90% envelope has no coverage guarantee.",
+    "grade_thresholds": "Original551training-only thresholds unchanged. Scalar calibrations do not modify segmentation or establish event-transfer validity."
+  },
+  "metrics": "Every candidate/set/region: n,MAE,RAE=sum(abs(pred-ref))/sum(ref),mean signedBias=mean(pred-ref),totalBias=sum(pred-ref),P/Ntile-total errors. Full predictions and selected2000draws retained for plotting.",
+  "outputs": ["run_log.txt","fit_inputs_and_weights.csv","new_oof_per_tile.csv","all13_oof_candidate_summary.csv","all13_oof_per_tile.csv","candidate_specs.json","FROZEN_SELECTION.json","all13_final_metrics.csv","all13_final_per_tile.csv","plot_comparison.csv","selected_uncertainty_per_tile.csv","selected_uncertainty_summary.csv","selected_joint_area_draws.npz","SOURCE_HASHES.json","README.md"]
+}

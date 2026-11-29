@@ -1,0 +1,5 @@
+scheme,w_hazard,w_exposure,w_vulnerability,spearman,top10_overlap
+balanced,0.5,0.35,0.15,1.0,1.0
+equal_blocks,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.9998637595040847,1.0
+population_exposure_emphasis,0.4,0.5,0.1,0.9998218393514953,1.0
+terrain_access_emphasis,0.4,0.25,0.35,0.9998532794659374,1.0

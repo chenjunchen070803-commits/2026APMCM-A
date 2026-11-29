@@ -1,0 +1,30 @@
+{
+  "model": "area_unet",
+  "epochs": 12,
+  "seed": 20261126,
+  "training_tiles": 551,
+  "calibration_tiles": 114,
+  "validation_tiles": 110,
+  "mean": [
+    0.26164448261260986,
+    0.30545932054519653,
+    0.3364912271499634,
+    0.37012505531311035
+  ],
+  "std": [
+    0.07923946529626846,
+    0.09446358680725098,
+    0.12308523058891296,
+    0.27293306589126587
+  ],
+  "area_lambda": 1.0,
+  "crop": 96,
+  "parameters": 29857,
+  "runtime_seconds": 44.1047640889999,
+  "notes": [
+    "Only train, calibration, validation imagery read. Fixed epochs; no final test.",
+    "Same initialization, crop geometry, optimizer and schedule; only area term differs.",
+    "Area term on sampled training crops, not entire tiles.",
+    "Class 1 semantics provisional; fourth optical channel excluded; suspected padding mask conditional."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "main_exact_consensus": true,
+    "main_not_preexisting": true,
+    "main_in_valid_support": true,
+    "local_scenario_nesting": true,
+    "class3_exact_main": true,
+    "all_final_grids_identical": true,
+    "set_area_identity": true,
+    "core_boundary_accounting": true,
+    "consensus_disagreement_accounting": true,
+    "main_area_matches_manifest": true,
+    "main_rule_frozen_threshold": true
+  },
+  "main_pixels": 3055,
+  "main_area_km2": 1.222,
+  "local_central_pixels": 3451,
+  "valid_local_pixels": 249905,
+  "valid_model_pixels": 249905,
+  "unknown_not_dry": "Separate classification uncertainty and observation-validity layers are preserved"
+}

@@ -1,0 +1,77 @@
+{
+  "canonical_sha256": "e0c9eb4ed148a017c052cf5b6b305dc3c696e30bb66f1a1ee552af0189589356",
+  "canonical_unchanged": true,
+  "canonical_areas": {
+    "common": 99.962,
+    "pre": 3.6292,
+    "post": 2.9932000000000003,
+    "persistent": 1.3828,
+    "new_raw_central": 1.6104,
+    "retreat": 2.2464,
+    "local": 1.3804,
+    "core": 1.222,
+    "unresolved": 0.3884
+  },
+  "parameters": {
+    "L8_Jul01_QA": {
+      "rule": "QA_PIXEL bit7; confidence>=2 excluded conservatively;40m axial bad buffer",
+      "tier": "T2"
+    },
+    "L8_Jul01_spectral": {
+      "scale": 2.75e-05,
+      "offset": -0.2,
+      "rule": "MNDWI>0 NDWI>-.05 NIR<.15;QA_RADSAT0 and positive denominators",
+      "tier": "T2"
+    },
+    "S2_Jul03_SCL": {
+      "rule": "SCL6;SCL4/5/6 strictclear +40m axial buffer"
+    },
+    "S2_Jul03_item_flag": {
+      "scale": 0.0001,
+      "offset": 0,
+      "rule": "Fixed optical indices;BOA offset conflict unresolved;SWIR native20m",
+      "already_inspected": true
+    },
+    "S2_Jul03_asset_offset": {
+      "scale": 0.0001,
+      "offset": -0.1,
+      "rule": "Fixed optical indices;BOA offset conflict unresolved;SWIR native20m",
+      "already_inspected": true
+    },
+    "S2_Jul03_C1_XML": {
+      "scale": 0.0001,
+      "offset": -0.1,
+      "source": "Same-date C1 product XML BOA_ADD_OFFSET=-1000 and quantification10000; exact+1000DN relative legacy in all shared valid native pixels for G/NIR/SWIR",
+      "rule": "Same frozen spectral rule; source-audited route, not mask-based selection",
+      "SWIR_native_m": 20
+    }
+  },
+  "input_sha256": {
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\LC08_L2SP_125044_20260701_02_T2\\qa_pixel_aoi.tif": "81f09eae74e6353f9d577c431bfb00ea8ef96370852ddc93ca9aa103a028324a",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\LC08_L2SP_125044_20260701_02_T2\\green_aoi.tif": "1aa6a969060840a22cd70e7879598a5fb55ab0a05efa16363d9855b36abbc5d7",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\nir08_aoi.tif": "313e741431291cd1d3c9a6c5b7fc83b1051af2de4b0fe0733718ad9511dd04dc",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\swir16_aoi.tif": "b6c90281a0753f7624684923a5351667ba151912430e45b681b9ea2f278fb6f1",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\LC08_L2SP_125044_20260701_02_T2\\qa_radsat_aoi.tif": "8eb26e25f9181396573c67adbae5c299ee5a08ce6727ebc2be0c61c556fd4e3f",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\scl_aoi.tif": "4b20c7282ca2517fb02d689f9241c1d61949658a879856d8e4180bf6e44d981a",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\green_aoi.tif": "995279cb90ad2c4bc15f1cd19cd5139936b2e85bb0068bf3870a94037133a2d0",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\nir_aoi.tif": "8365e6ccf7e719d77a811a877d8342c1d69a1ea8e619d3b816fa1ea54cac2d09",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\swir16_aoi.tif": "ebdaeb96338c835f6135fe8d717967d25f557088dd7d88a0036f8edb9a5469f4",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\green_aoi.tif": "11f82ee896c0018c891145c5293d504efdb0a46854e79eb2a1e8744ff45acfbd",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\nir_aoi.tif": "98675406b983e90a676673db6d76b08939a6024d45e62e74357a91641d6a84b6",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260703T033057_L2A\\swir16_aoi.tif": "a6eba0d29cf0d52fb180ce6c6ac3c542e78887ebfafdaa88e1c6e82fb30b5bba",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\green_aoi.tif": "5697f6acf8c6c59eec373c6d47aca7c5a6dc7d0bfb9973a1b1d6271d7cd65250",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\nir_aoi.tif": "bd53ec66ad5aba6482dbe5bd48c8f44076e3718a2f66e3defe4edb749c01c62e",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\swir16_aoi.tif": "e5fe09261c3e9aac8abda4f588ca16d87b2b03566a04cf50316da89d86f2128a",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\green_aoi.tif": "183c57c51f8fcc1b995e360387723ae79d354b7d53fd347e0b8cc9a14293727a",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\nir_aoi.tif": "9b88851af75796474d2671e077cc86b1f92c90dce60f41d3eaddb85ef8568ec4",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\swir16_aoi.tif": "565f86e106adad59b55b299d5a6a2b1ee46abc8f1e106a47d87437c409554a85",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\green_aoi.tif": "0fb27bde0238c9ad593d796caa0b39c65648206a22427f4ecc63a47eee6fa743",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\nir_aoi.tif": "e9978aae330916e62efcac6df4945017dac667223fc35dba8d676f9510194191",
+    "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\swir16_aoi.tif": "0b2f14a8f0691df44da04944909a928584ec156581dc7aaf95c8a7c24eb5acbf",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\green_aoi.tif": "49d4034f95cf6b25212e53323de4163ee2e09a2a33439dbfa221ad62a7088999",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\nir_aoi.tif": "ddaf2a071bec3085a12289c2875f9226a1e37e2bea8ccd0bfd624209de2e73ca",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\swir16_aoi.tif": "a9170c8e82440823e4611fe94d09325caa57b12c0c7248c6ebb5f6ea5a2cff4f"
+  },
+  "identities_all_pass": true,
+  "meaning": "Nearwater excluded/retained/unknown are conditional diagnostic partitions, not verified seasonal errors. Partial scenarios only use same effective support. Post observations never replace pre baseline."
+}

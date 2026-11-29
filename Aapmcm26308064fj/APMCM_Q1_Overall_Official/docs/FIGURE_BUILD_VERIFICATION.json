@@ -1,0 +1,94 @@
+{
+  "matlab_figures": [
+    {
+      "file": "Q1_Fig01_protocol.pdf",
+      "sha256": "f74e062b3cea0a3b8ad2af7f60951e8d58e6e2c4e7354d75038d37c9d1bb03a3",
+      "min_source_text_pt": 11.0,
+      "width_pt": 412.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    },
+    {
+      "file": "Q1_Fig02_ablation.pdf",
+      "sha256": "302964e31e0a3d69518c992332362ac3ce24639d2bd2bae427ff056efc28c2e6",
+      "min_source_text_pt": 11.0,
+      "width_pt": 449.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    },
+    {
+      "file": "Q1_Fig03_error_analysis.pdf",
+      "sha256": "6398e20d55f651d49367abe2533a89816dcef3e7f5d8ef0ed81b6146b743ef55",
+      "min_source_text_pt": 11.0,
+      "width_pt": 461.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    },
+    {
+      "file": "Q1_Fig04_robustness.pdf",
+      "sha256": "76a43a175108dd6874a6e27ca5484b489b66583b37449bb52aece2bf2509ed4e",
+      "min_source_text_pt": 11.0,
+      "width_pt": 449.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    },
+    {
+      "file": "Q1_Fig05_real_cases.pdf",
+      "sha256": "18652d1a2c97538a5e31cba257e867e7d2094b87e28c63c27260b04bbe0bdac9",
+      "min_source_text_pt": 11.0,
+      "width_pt": 420.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    },
+    {
+      "file": "Q1_Fig06_feature_importance.pdf",
+      "sha256": "25257d8b3e7ee2b4f567f1f3b6e96ae9e2148c271826fc7aa7ed94afacd09722",
+      "min_source_text_pt": 11.0,
+      "width_pt": 408.0,
+      "producer": "Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D"
+    }
+  ],
+  "figures_total": 6,
+  "supplement_plot_exists": true,
+  "pdf_pages": 7,
+  "q1_body_pages": 6,
+  "all_source_data_unchanged": true,
+  "class_cfg_identical_to_user_template": true,
+  "all_main_figures_read_from_matlab_output": true,
+  "no_overflow_missing_glyph_or_unresolved_reference": true,
+  "model_training_executed": false,
+  "MATLAB_full_build_passed": true,
+  "source_table_checks": {
+    "base": {
+      "iou_pct": 39.284709615307335,
+      "MAE_km2": 0.1427289819647772,
+      "RAE_pct": 55.72258341620049
+    },
+    "cooc": {
+      "iou_pct": 49.01314012870085,
+      "MAE_km2": 0.070407539489864,
+      "RAE_pct": 27.487689874517365
+    },
+    "lee": {
+      "iou_pct": 49.2684366497269,
+      "MAE_km2": 0.0749648545690583,
+      "RAE_pct": 29.26690364146611
+    },
+    "legacy": {
+      "iou_pct": 40.93635539437896,
+      "MAE_km2": 0.1288050087946739,
+      "RAE_pct": 50.28654831123848
+    },
+    "multi": {
+      "iou_pct": 35.106010343477635,
+      "MAE_km2": 0.1611983395965185,
+      "RAE_pct": 62.93317447564151
+    },
+    "opt": {
+      "iou_pct": 48.89771918860813,
+      "MAE_km2": 0.0759813498121518,
+      "RAE_pct": 29.66375185123916
+    }
+  },
+  "main_pdf_sha256": "1bcb5e11bf689a5c7b3c2c3ca46464f89ccf210626831053f6fd44e2f942f072",
+  "font_note": "MiKTeX substituted three small bold math font sizes; rendered equations and captions inspected.",
+  "appearance_scope": "Frozen RGB appearance proxies, not independently verified physical land cover",
+  "appearance_groups": 4,
+  "appearance_area_identity_check_passed": true,
+  "original_experiments_retained": true
+}

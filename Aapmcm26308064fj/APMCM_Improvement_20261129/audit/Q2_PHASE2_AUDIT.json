@@ -1,0 +1,296 @@
+{
+  "status": "FIT_ONLY_SELECTION_VERIFIED_REPORTING_POLICY_REQUIRES_DISCLOSURE",
+  "checked_at": "2026-11-28T19:42:43.072860+00:00",
+  "frozen_selection_sha256": "55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21",
+  "selected": "regional_zero_sum_bounded",
+  "maximum_OOF_prediction_difference": 2.220446049250313e-16,
+  "maximum_coefficient_difference": 0.0,
+  "maximum_weight_difference": 0.0,
+  "maximum_metric_reaggregation_difference": 7.105427357601002e-15,
+  "maximum_fixed_half_formula_difference": 2.220446049250313e-16,
+  "all_13_scores": [
+    {
+      "name": "anchor_RF",
+      "score": 0.15128814970592697,
+      "mae": 0.09627256691891538,
+      "parameters": 0
+    },
+    {
+      "name": "anchor_half_RF_map",
+      "score": 0.1263443407064287,
+      "mae": 0.07829280081867268,
+      "parameters": 0
+    },
+    {
+      "name": "anchor_half_oldL1_map",
+      "score": 0.09303406585025091,
+      "mae": 0.06627740885405421,
+      "parameters": 4
+    },
+    {
+      "name": "anchor_raw_map",
+      "score": 0.1108239258139156,
+      "mae": 0.06973642882541511,
+      "parameters": 0
+    },
+    {
+      "name": "original_regional_L1",
+      "score": 0.08363711320912418,
+      "mae": 0.06896200670271073,
+      "parameters": 4
+    },
+    {
+      "name": "pooled_L1_bounded",
+      "score": 0.10067316288467597,
+      "mae": 0.07349368164716134,
+      "parameters": 2
+    },
+    {
+      "name": "pooled_bias05_bounded",
+      "score": 0.08305283982995598,
+      "mae": 0.07416171923920366,
+      "parameters": 2
+    },
+    {
+      "name": "pooled_zero_sum_bounded",
+      "score": 0.08305283982995598,
+      "mae": 0.07416171923920366,
+      "parameters": 2
+    },
+    {
+      "name": "regional_L1_bounded",
+      "score": 0.08363711320912402,
+      "mae": 0.06896200670271069,
+      "parameters": 4
+    },
+    {
+      "name": "regional_bias05_bounded",
+      "score": 0.07535551077982246,
+      "mae": 0.07076492062317365,
+      "parameters": 4
+    },
+    {
+      "name": "regional_zero_sum_bounded",
+      "score": 0.06778208305596323,
+      "mae": 0.06726781274250627,
+      "parameters": 4
+    },
+    {
+      "name": "weighted_L1_pooled",
+      "score": 0.10860180350099548,
+      "mae": 0.07449930850273782,
+      "parameters": 2
+    },
+    {
+      "name": "weighted_L1_regional",
+      "score": 0.10713557387418188,
+      "mae": 0.07236511143503077,
+      "parameters": 4
+    }
+  ],
+  "external_comparison": [
+    {
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 110,
+      "reference_sum_km2": 28.175628360335004,
+      "prediction_sum_km2": 23.323524004899127,
+      "mae_km2": 0.0618979666536624,
+      "RAE": 0.2416548175900882,
+      "signedBias_km2": -0.0441100395948716,
+      "totalBias_km2": -4.8521043554358805,
+      "positive_tile_error_sum_km2": 0.9783359882334962,
+      "negative_tile_error_magnitude_km2": 5.830440343669376,
+      "overestimated_tiles": 32,
+      "underestimated_tiles": 78,
+      "zero_reference_tiles": 0,
+      "stage": "PhaseI_carried",
+      "selected_by_fit_OOF": false,
+      "exploratory": true
+    },
+    {
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 110,
+      "reference_sum_km2": 28.175628360335004,
+      "prediction_sum_km2": 22.18956560163671,
+      "mae_km2": 0.0698517787683541,
+      "RAE": 0.2727071625964475,
+      "signedBias_km2": -0.0544187523518026,
+      "totalBias_km2": -5.986062758698295,
+      "positive_tile_error_sum_km2": 0.8488164529103321,
+      "negative_tile_error_magnitude_km2": 6.8348792116086265,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 82,
+      "zero_reference_tiles": 0,
+      "stage": "PhaseI_carried",
+      "selected_by_fit_OOF": true,
+      "exploratory": true
+    },
+    {
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "region": "all",
+      "tiles": 110,
+      "reference_sum_km2": 28.175628360335004,
+      "prediction_sum_km2": 26.953516662023105,
+      "mae_km2": 0.0610994510447798,
+      "RAE": 0.2385373461408713,
+      "signedBias_km2": -0.0111101063482899,
+      "totalBias_km2": -1.2221116983118971,
+      "positive_tile_error_sum_km2": 2.749413958306943,
+      "negative_tile_error_magnitude_km2": 3.97152565661884,
+      "overestimated_tiles": 51,
+      "underestimated_tiles": 59,
+      "zero_reference_tiles": 0,
+      "stage": "PhaseII_exploratory",
+      "selected_by_fit_OOF": false,
+      "exploratory": true
+    },
+    {
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 157,
+      "reference_sum_km2": 28.623333475426755,
+      "prediction_sum_km2": 28.69269234675668,
+      "mae_km2": 0.0721766048558565,
+      "RAE": 0.3958912392960036,
+      "signedBias_km2": 0.000441776250509,
+      "totalBias_km2": 0.0693588713299231,
+      "positive_tile_error_sum_km2": 5.700542916849702,
+      "negative_tile_error_magnitude_km2": 5.63118404551978,
+      "overestimated_tiles": 125,
+      "underestimated_tiles": 32,
+      "zero_reference_tiles": 4,
+      "stage": "PhaseI_carried",
+      "selected_by_fit_OOF": false,
+      "exploratory": true
+    },
+    {
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 157,
+      "reference_sum_km2": 28.623333475426755,
+      "prediction_sum_km2": 27.04828035158499,
+      "mae_km2": 0.0687267501443668,
+      "RAE": 0.3769686637626931,
+      "signedBias_km2": -0.0100321855021768,
+      "totalBias_km2": -1.5750531238417629,
+      "positive_tile_error_sum_km2": 4.607523324411913,
+      "negative_tile_error_magnitude_km2": 6.182576448253675,
+      "overestimated_tiles": 104,
+      "underestimated_tiles": 52,
+      "zero_reference_tiles": 4,
+      "stage": "PhaseI_carried",
+      "selected_by_fit_OOF": true,
+      "exploratory": true
+    },
+    {
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "region": "all",
+      "tiles": 157,
+      "reference_sum_km2": 28.623333475426755,
+      "prediction_sum_km2": 31.007736211540763,
+      "mae_km2": 0.0793696446762387,
+      "RAE": 0.4353453180031365,
+      "signedBias_km2": 0.0151872785739745,
+      "totalBias_km2": 2.384402736114012,
+      "positive_tile_error_sum_km2": 7.422718475141748,
+      "negative_tile_error_magnitude_km2": 5.038315739027736,
+      "overestimated_tiles": 132,
+      "underestimated_tiles": 25,
+      "zero_reference_tiles": 4,
+      "stage": "PhaseII_exploratory",
+      "selected_by_fit_OOF": false,
+      "exploratory": true
+    }
+  ],
+  "fixed_half_relative_effects": [
+    {
+      "phase": "development",
+      "MAE_relative_reduction_percent": 1.2900514379584338,
+      "absolute_bias_relative_reduction_percent": 74.81274909220078
+    },
+    {
+      "phase": "historical",
+      "MAE_relative_reduction_percent": -9.965888302376332,
+      "absolute_bias_relative_reduction_percent": -3337.7761494594197
+    }
+  ],
+  "protected_artifacts": [
+    {
+      "file": "APMCM_Q2_Official/results/FROZEN_SELECTION.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/data/calibration_roles.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/python/predict_q2_npz.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/data/demand_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "unchanged": true
+    }
+  ],
+  "published_sampler_parity": [
+    {
+      "phase": "development",
+      "seed": 20261128,
+      "maximum_draw_abs_difference_km2": 4.440892098500626e-16,
+      "modal_grade_exact": true,
+      "coverage_flags_exact": true
+    },
+    {
+      "phase": "historical",
+      "seed": 20261128,
+      "maximum_draw_abs_difference_km2": 4.718447854656915e-16,
+      "modal_grade_exact": true,
+      "coverage_flags_exact": true
+    }
+  ],
+  "interpretation": "Original OOF winner remains zero-sum and externally unsuccessful. Fixed half-RF/map is a pre-specified no-fit Phase II candidate and post-audit development-focused reporting option, not the OOF winner or a new blind test. Its development MAE and absolute Bias improve; historical MAE and absolute Bias worsen. The candidate family and reporting policy were introduced after earlier external outcomes were known. No universal Bias improvement is supported."
+}

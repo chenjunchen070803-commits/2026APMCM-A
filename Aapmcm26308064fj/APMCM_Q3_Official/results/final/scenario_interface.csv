@@ -1,0 +1,6 @@
+scenario,area_km2
+main_consensus,1.222
+consensus_lower,0.9132
+local_lower,0.9820000000000001
+local_central,1.3804
+local_upper,2.8084000000000002

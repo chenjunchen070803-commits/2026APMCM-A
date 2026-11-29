@@ -1,0 +1,12 @@
+{
+  "source_minimum_font_pt": 10.5,
+  "canvas_width_mm": 170.0388888888889,
+  "minimum_print_font_at146_4mm_pt": 9.040284902146569,
+  "outside_text_bboxes": [],
+  "pdffonts_stderr": "",
+  "pdftoppm_stderr": "",
+  "embedded_fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nEAAAAA+TimesNewRomanPSMT             CID TrueType      Identity-H       yes yes yes     32  0\n",
+  "standalone_pages": 2,
+  "overfull": false,
+  "undefined_references": false
+}

@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "scope": "Source provenance supplement only; no training, checkpoint changes or numerical/figure rebuild",
+  "created_local_date": "2026-11-28",
+  "project": "APMCM_Q1_Overall_Official",
+  "files": [
+    {
+      "path": "python_reference/stage6_q1_common.py",
+      "sha256": "3ac10d21e928a745bc108585d861957d70a6a8bbd571d7c8010b0ff395d4cb75",
+      "role": "shared_features_io_and_split_for_RF_diagnostics",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_common.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib"
+      ],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/stage6_q1_features.py",
+      "sha256": "4909cef7d5207fff3cde4953018d06ee96fe08c286400d5ec3591710270aa49d",
+      "role": "historical_current_RF22_training_and_feature_ablation",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_features.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib"
+      ],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/stage6_q1_otsu.py",
+      "sha256": "d611309d67009694b74aa0b75c76f2ac530c56f3f2a3213f1a2ea6953ef2e95d",
+      "role": "historical_unsupervised_Otsu_comparator",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_otsu.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib",
+        "scikit-image"
+      ],
+      "local_dependencies": [
+        "stage6_q1_common.py"
+      ]
+    },
+    {
+      "path": "python_reference/stage6_q1_repeat.py",
+      "sha256": "63cdb6d5718763a4f6bf2f9997c8b99d275a35e8425d62f3cf2ebec99c329a30",
+      "role": "historical_three_seed_development_stability_not_CV",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_repeat.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib"
+      ],
+      "local_dependencies": [
+        "stage6_q1_common.py"
+      ]
+    },
+    {
+      "path": "python_reference/stage6_q1_sensitivity.py",
+      "sha256": "0cf1212fe4b863a6b58b78f95c48bbbbfe81123854fd259d81d8471b4edc72d1",
+      "role": "historical_shift_gain_development_sensitivity",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_sensitivity.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib"
+      ],
+      "local_dependencies": [
+        "stage6_q1_common.py"
+      ]
+    },
+    {
+      "path": "python_reference/stage6_q1_channel4.py",
+      "sha256": "c7837801527e811f5ca1f2ee4e429293b6527f6f9292a1da261470d78ec13312",
+      "role": "historical_unselected_channel4_ablation",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/stage6_q1_channel4.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib",
+        "scikit-image"
+      ],
+      "local_dependencies": [
+        "stage6_q1_common.py"
+      ]
+    },
+    {
+      "path": "python_reference/stage1_reference.py",
+      "sha256": "8189a95a821d325c7061cea95db7108e8bd993c323448befcdbad525b1c40ced",
+      "role": "historical_legacy_7F_RF_and_split_source_not_selected_Q2_RF",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/scripts/stage1_reference.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "matplotlib",
+        "Pillow"
+      ],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/stage5_network.py",
+      "sha256": "86c5500908db3f95dd875f6b78497b68b6254b43f60ae2e1a918f5922242b515",
+      "role": "historical_current_12epoch_normalized_and_area_UNet_training",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/scripts/stage5_network.py",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [
+        "numpy",
+        "pandas",
+        "Pillow",
+        "torch",
+        "scipy",
+        "joblib"
+      ],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/normalized_unet_info.json",
+      "sha256": "decd69ab29b2c4018aad1d672fe67785338a6248d5d700cff8632ab734ef585c",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/normalized_unet_info.json",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/normalized_unet_history.csv",
+      "sha256": "af5fd63d3b9da193e1323764164848a31dbb2f985be9627ac83817cbaef58b9f",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/normalized_unet_history.csv",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/normalized_unet_run.log",
+      "sha256": "93f17fd7cdd428b70ab6f40fbb55bfdc7d9a8d6b27d0e9536808e418d87c6e02",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/normalized_unet_run.log",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/area_unet_info.json",
+      "sha256": "aee930dd95bf2494f021d30319088f9eb80d9fc51add63ea86e02e2c5f93ea28",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/area_unet_info.json",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/area_unet_history.csv",
+      "sha256": "7710323fa9eada0452c09ec7ac93bd49efd745f4e5e3373cb16114ae87428586",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/area_unet_history.csv",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/area_unet_run.log",
+      "sha256": "5b49329a5ec17a6b456e222b4ecab25eba072ed5730f05c49637c4094f55ecae",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/area_unet_run.log",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/environment.json",
+      "sha256": "d050f125751dfb002ca6aca25b49825815c322f7550c9a95266f6e1b54032989",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/environment.json",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/network/driver.log",
+      "sha256": "b5bade8cb452b31f6d35e1f1f0c0cbd1a36ef59e74b68f260c45b5d1caf2f1c5",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/driver.log",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/legacy_rf/run_info.json",
+      "sha256": "ac23ab9081663de7e97395e2690265ed2222f00e01babbbaf226635da8856b36",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage1/run_info.json",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/legacy_rf/run.log",
+      "sha256": "0be76f8719de0af272e070f5bd1ed5553973290742dd71488a48967915ba2860",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage1/run.log",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/inputs/dataset_manifest.csv",
+      "sha256": "68d61e28d1e701cc7169759e499c0f96100762e80a6805e003c630d33ccc07dc",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/reference_audit/dataset_manifest.csv",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/training_evidence/inputs/spatial_split.csv",
+      "sha256": "93ea587f22123bb592d298dfa26bcc7b3b142f6af50457fea9b7972d97a8ed40",
+      "role": "historical_evidence_or_original_input_manifest",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage1/spatial_split.csv",
+      "byte_identical_origin": true,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/rf_cooc.joblib",
+      "sha256": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+      "role": "frozen_checkpoint",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/rf_cooc.joblib",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/rf_base.joblib",
+      "sha256": "41bdb19ff0f5236b1b1bcf290598dbffcc5424662d8bb8d54e5a05a10e903718",
+      "role": "frozen_checkpoint",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/rf_base.joblib",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/reference_rf.joblib",
+      "sha256": "4e35df2d052f4fc09ba66d6999b49d7faf0fd10d8fe2732984d72a2c4ff7988f",
+      "role": "frozen_checkpoint",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/reference_rf.joblib",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "data/spatial_cv_summary.csv",
+      "sha256": "982fda2099d920cf9475c5764e77aa331142dc1c1e182d8fde8a791bf83ed217",
+      "role": "supplied_historical_result_evidence",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/data/spatial_cv_summary.csv",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "data/protocol_manifest.json",
+      "sha256": "e0b988af490f7f6ab94970d7f6f5a3d2d02a265af7b2a1e2a8834b9b937ff47e",
+      "role": "supplied_historical_result_evidence",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/data/protocol_manifest.json",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "data/cross_region_summary.csv",
+      "sha256": "c5aad2b669b2fe0e79e3e0037589810c4d17e6002654e73c006e1ec359270f2c",
+      "role": "supplied_historical_result_evidence",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/data/cross_region_summary.csv",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "python_reference/q1_appearance_summary.py",
+      "sha256": "c89a4f49358f2ea4429d70aa7dc22e6d10330a7efe8813a09aab83292f42b39e",
+      "role": "active_appearance_table_build",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/q1_appearance_summary.py",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "matlab/RUN_Q1_NATURE_FIGURES.m",
+      "sha256": "fa2a2043bd067808356f7d19f3c6b7ddbd9b8ba11f2a4787de52744fce6e1113",
+      "role": "active_final_six_MATLAB_figures",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/matlab/RUN_Q1_NATURE_FIGURES.m",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "matlab/RUN_Q1_CROSS_REGION_SUPPLEMENT.m",
+      "sha256": "1babdbcccbe5425e3298d9a665a04f711e9f000f476a6e72a241a1b5664ed630",
+      "role": "active_final_transfer_supplement_MATLAB_figure",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/matlab/RUN_Q1_CROSS_REGION_SUPPLEMENT.m",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": []
+    },
+    {
+      "path": "BUILD_Q1.ps1",
+      "sha256": "414e23b7cd0ea835eff937966be2716fb5dc0760a5c7c32d3246efc738ac433c",
+      "role": "active_document_figure_build",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/BUILD_Q1.ps1",
+      "byte_identical_origin": false,
+      "third_party_dependencies": [],
+      "local_dependencies": [
+        "python_reference/q1_appearance_summary.py",
+        "matlab/RUN_Q1_NATURE_FIGURES.m",
+        "matlab/RUN_Q1_CROSS_REGION_SUPPLEMENT.m"
+      ]
+    }
+  ],
+  "weights": [
+    {
+      "model": "RF22",
+      "path_relative_to_workspace": "APMCM_Q2_Official/models/rf22.joblib",
+      "sha256": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+      "source_file": "stage6_q1_features.py",
+      "execution": "historical provided Python checkpoint; no retraining in this provenance task",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/python_reference/rf_cooc.joblib"
+    },
+    {
+      "model": "ordinary_UNet",
+      "path_relative_to_workspace": "APMCM_Q2_Official/models/normalized_unet.pt",
+      "sha256": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+      "source_file": "stage5_network.py",
+      "execution": "historical provided Python checkpoint; no retraining in this provenance task",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/normalized_unet.pt"
+    },
+    {
+      "model": "area_UNet",
+      "path_relative_to_workspace": "APMCM_Q2_Official/models/area_unet.pt",
+      "sha256": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53",
+      "source_file": "stage5_network.py",
+      "execution": "historical provided Python checkpoint; no retraining in this provenance task",
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_A/results/stage5/training/area_unet.pt"
+    }
+  ],
+  "cv_6940": {
+    "status": "result_evidence_only_source_and_run_log_missing",
+    "metric": "pooled IoU percent",
+    "value": 69.4045034616243,
+    "result_path_relative_to_workspace": "APMCM_Q1_Overall_Official/data/spatial_cv_summary.csv",
+    "result_sha256": "982fda2099d920cf9475c5764e77aa331142dc1c1e182d8fde8a791bf83ed217",
+    "reported_design": "Stage7 train-only three buffered spatial folds, 183/184/184 validation tiles; exact generating script and fold membership source not recovered",
+    "distinction": "stage6_q1_repeat.py is three random seeds on the same 110 development tiles, NOT this spatial CV",
+    "searched": [
+      "APMCM_A/scripts and workspace Python/log names and matching text, excluding virtual environments",
+      "Q1_Aggregate_Official_MATLAB.zip",
+      "Q1_source_matlab.zip",
+      "APMCM_Q1_MATLAB_REPAIRED.zip",
+      "Q1_Figures_Integrated_Source.zip",
+      "Q1_MATLAB_Figures.zip",
+      "SEND_BACK_TO_CHATGPT.zip"
+    ],
+    "action": "Preserve supplied result evidence; recover original Stage7 source, fold assignments and run log before claiming an executable CV replay."
+  },
+  "rf22_training": {
+    "script": "stage6_q1_features.py",
+    "package_path": "C:/Users/34009/Downloads/Q1_Aggregate_Official_MATLAB.zip",
+    "package_sha256": "7f6a83e06ac07a1f74409ce81eb375333979fac7bf5398b333adfd555549aed2",
+    "zip_members_byte_identical": true,
+    "training_tiles": 551,
+    "sampled_pixels_per_tile": 192,
+    "sampling_seed": 20261128,
+    "random_forest_seed": 20261126,
+    "n_estimators": 16,
+    "max_depth": 12,
+    "min_samples_leaf": 10,
+    "max_features": "sqrt",
+    "selected_kind": "cooc (22 features)",
+    "evidence_status": "Original supplied script and serialized model retained; current-model training run log absent; Q2 replay confirms Q1 development metrics, not the full training trajectory"
+  },
+  "paired_unet_training": {
+    "script": "stage5_network.py",
+    "epochs": 12,
+    "crop": 96,
+    "batch": 8,
+    "seed": 20261126,
+    "parameters": 29857,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "lambda_by_model": {
+      "normalized_unet": 0,
+      "area_unet": 1
+    },
+    "normalization": "551 training tiles only, spatial stride4 in both axes (1/16 lattice), valid pixels, input /255, std floor .03",
+    "evidence_status": "Original CPU training info/history/run logs/environment retained; imported checkpoints reused without retraining; not MATLAB native formal checkpoints"
+  },
+  "execution": {
+    "source_copy_hash_checks": "Executed; see Q2/docs/SOURCE_MAP_AUDIT.json",
+    "historical_train_reexecuted": false,
+    "cv_reexecuted": false,
+    "original_module_imported": false,
+    "python_validation": "AST parsing only for originals; importing these historical top-level scripts can train/write files"
+  },
+  "layout_notes": [
+    "The original RF scripts derive ROOT from their parent directory, require ROOT/results/stage1/spatial_split.csv, read raw TIFF paths relative to ROOT.parent, and write ROOT/results/stage6_q1_feature_upgrade.",
+    "stage6_q1_features.py additionally loads ROOT/results/stage1/reference_rf.joblib for its legacy comparator; use the supplied Q1 reference_rf.joblib or original Stage1 checkpoint.",
+    "stage5_network.py requires ROOT/results/stage1/spatial_split.csv and --tar with exact members named in optical_path/sar_path/label_path; --out-dir must be a NEW directory.",
+    "Source copies are byte-identical historical references, not path-adapted wrappers. Do not execute them in a frozen official result directory; stage them in an isolated source-layout directory.",
+    "Q2 active inference needs only python/q2_models.py, python/run_q2.py, frozen models, local split and raw attachment tiles; it does not import training_reference."
+  ]
+}

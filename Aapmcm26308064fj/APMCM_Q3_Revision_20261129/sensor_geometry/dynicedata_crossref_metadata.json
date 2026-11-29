@@ -1,0 +1,650 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          31
+        ]
+      ],
+      "date-time": "2026-08-31T23:54:08Z",
+      "timestamp": 1788220448828,
+      "version": "build-2803163510"
+    },
+    "reference-count": 44,
+    "publisher": "Informa UK Limited",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              3
+            ]
+          ],
+          "date-time": "2023-07-03T00:00:00Z",
+          "timestamp": 1688342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "No. 2019YFE0105700"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "No. 2019YFE0105700"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "Strategic Priority Research Program of the Chinese Academy of Sciences",
+        "award": [
+          "No. XDA19070201"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "No. XDA19070201"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Innovative Research Program of the International Research Center of Big Data for Sustainable Development Goals",
+        "award": [
+          "No. CBAS2022IRP08"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "No. CBAS2022IRP08"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002367",
+        "name": "Chinese Academy of Sciences",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "No. 313GJHZ2022054MI"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "No. 313GJHZ2022054MI"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002367",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "www.tandfonline.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Big Earth Data"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1080/20964471.2023.2230714",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          3
+        ]
+      ],
+      "date-time": "2023-07-03T14:31:11Z",
+      "timestamp": 1688394671000
+    },
+    "page": "249-273",
+    "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+      "DynIceData: a gridded ice\u2013water classification dataset at short-time intervals based on observations from multiple satellites over the marginal ice zone"
+    ],
+    "prefix": "10.1080",
+    "volume": "8",
+    "author": [
+      {
+        "given": "Lin",
+        "family": "Huang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1313-6313",
+        "authenticated-orcid": false,
+        "given": "Yubao",
+        "family": "Qiu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yang",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shuwen",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "School of Resources and Geosciences, China University of Mining and Technology, Xuzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wanyang",
+        "family": "Zhong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Changyong",
+        "family": "Dou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Digital Earth Science, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China"
+          },
+          {
+            "name": "International Research Center of Big Data for Sustainable Development Goals, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "301",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          3
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_3_5_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-021-25257-4"
+      },
+      {
+        "key": "e_1_3_5_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-14-403-2020"
+      },
+      {
+        "key": "e_1_3_5_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1098/rsta.2021.0267"
+      },
+      {
+        "key": "e_1_3_5_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-14-709-2020"
+      },
+      {
+        "key": "e_1_3_5_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.gloenvcha.2022.102488"
+      },
+      {
+        "key": "e_1_3_5_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fenvs.2022.890787"
+      },
+      {
+        "key": "e_1_3_5_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-022-29810-7"
+      },
+      {
+        "key": "e_1_3_5_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.scib.2022.12.014"
+      },
+      {
+        "key": "e_1_3_5_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5061/dryad.79cnp5hz2"
+      },
+      {
+        "key": "e_1_3_5_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.13679/j.jdyj.20210018"
+      },
+      {
+        "key": "e_1_3_5_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/rs14184543"
+      },
+      {
+        "key": "e_1_3_5_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-6-1507-2012"
+      },
+      {
+        "key": "e_1_3_5_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2022JC018571"
+      },
+      {
+        "key": "e_1_3_5_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-9326/aae3ec"
+      },
+      {
+        "key": "e_1_3_5_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1525/elementa.2021.000089"
+      },
+      {
+        "key": "e_1_3_5_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.coldregions.2015.08.004"
+      },
+      {
+        "key": "e_1_3_5_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/EURONAV.2019.8714187"
+      },
+      {
+        "key": "e_1_3_5_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-21301-5_8"
+      },
+      {
+        "key": "e_1_3_5_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/adma.202102011"
+      },
+      {
+        "key": "e_1_3_5_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/nsr/nwaa047"
+      },
+      {
+        "key": "e_1_3_5_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.13878/j.cnki.dqkxxb.20201203003"
+      },
+      {
+        "key": "e_1_3_5_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-022-29663-0"
+      },
+      {
+        "key": "e_1_3_5_26_1",
+        "unstructured": "Meier W. N. Markus T. Josefino C. C. Alvaro I. & Jeffrey A. M. (2017). AMSR2 sea ice algorithm theoretical basis document."
+      },
+      {
+        "key": "e_1_3_5_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JSTARS.2017.2693120"
+      },
+      {
+        "key": "e_1_3_5_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TGRS.2017.2765248"
+      },
+      {
+        "key": "e_1_3_5_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TGRS.2018.2889381"
+      },
+      {
+        "key": "e_1_3_5_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-15-1551-2021"
+      },
+      {
+        "key": "e_1_3_5_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-9-2027-2015"
+      },
+      {
+        "key": "e_1_3_5_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s43247-022-00498-3"
+      },
+      {
+        "key": "e_1_3_5_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/rs12121957"
+      },
+      {
+        "key": "e_1_3_5_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IGARSS39084.2020.9323990"
+      },
+      {
+        "key": "e_1_3_5_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3233/FI-2000-411207"
+      },
+      {
+        "key": "e_1_3_5_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/tc-14-1971-2020"
+      },
+      {
+        "key": "e_1_3_5_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s13131-021-1768-4"
+      },
+      {
+        "key": "e_1_3_5_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2005JC003384"
+      },
+      {
+        "key": "e_1_3_5_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.13679/j.jdyj.20190054"
+      },
+      {
+        "key": "e_1_3_5_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3189/2015AoG69A615"
+      },
+      {
+        "key": "e_1_3_5_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/rs15041095"
+      },
+      {
+        "key": "e_1_3_5_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01431160802585355"
+      },
+      {
+        "key": "e_1_3_5_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jag.2022.102885"
+      },
+      {
+        "issue": "3",
+        "key": "e_1_3_5_45_1",
+        "first-page": "22",
+        "article-title": "Overview of Chinese first c band multi-polarization SAR satellite GF-3",
+        "volume": "18",
+        "author": "Zhang Q. J.",
+        "year": "2017",
+        "unstructured": "Zhang, Q. J., & Liu, Y. D. (2017). Overview of Chinese first c band multi-polarization SAR satellite GF-3. Aerospace China, 18(3), 22\u201331.",
+        "journal-title": "Aerospace China"
+      },
+      {
+        "key": "e_1_3_5_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/10095020.2022.2124129"
+      },
+      {
+        "key": "e_1_3_5_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JSTARS.2021.3122304"
+      },
+      {
+        "key": "e_1_3_5_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/nsr/nwac044"
+      }
+    ],
+    "container-title": [
+      "Big Earth Data"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.tandfonline.com/doi/pdf/10.1080/20964471.2023.2230714",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          3
+        ]
+      ],
+      "date-time": "2024-07-03T10:44:22Z",
+      "timestamp": 1720003462000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.tandfonline.com/doi/full/10.1080/20964471.2023.2230714"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          3
+        ]
+      ]
+    },
+    "references-count": 44,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1080/20964471.2023.2230714"
+    ],
+    "URL": "https://doi.org/10.1080/20964471.2023.2230714",
+    "relation": {},
+    "ISSN": [
+      "2096-4471",
+      "2574-5417"
+    ],
+    "issn-type": [
+      {
+        "value": "2096-4471",
+        "type": "print"
+      },
+      {
+        "value": "2574-5417",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          3
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+        "order": 1,
+        "name": "peerreview_statement",
+        "label": "Peer Review Statement"
+      },
+      {
+        "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tbed20",
+        "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tbed20",
+        "order": 2,
+        "name": "aims_and_scope_url",
+        "label": "Aim & Scope"
+      },
+      {
+        "value": "2023-03-14",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2023-06-25",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2023-07-03",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

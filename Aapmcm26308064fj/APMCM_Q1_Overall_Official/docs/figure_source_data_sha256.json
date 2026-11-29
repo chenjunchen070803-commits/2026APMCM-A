@@ -1,0 +1,20 @@
+{
+  "area_error_by_inundation_fraction.csv": "a962ccdf89b6c4e40ed68050973458962657f5442790d098caf81a4653112af1",
+  "boundary_f1_per_tile.csv": "3e9b221a6a1abeaa6a4a4b0f881ccfba923340a5154202c7505cadcd3cdbbc85",
+  "boundary_f1_summary.csv": "67cb62d6482a9995f0c7f1b85d9264de0690cebd5a1bc0c4147f096ad3620163",
+  "competitor_arithmetic_check.json": "1e0b32059969c395d72be1bd86c86963b3477300c7620ed014e5bb16cbaf799f",
+  "cross_region_summary.csv": "c5aad2b669b2fe0e79e3e0037589810c4d17e6002654e73c006e1ec359270f2c",
+  "development_rgb_strata_summary.csv": "c4977d5c4ffce68466ccf76e8c63abe6f0b0bffeeb3578c1039685264019afb9",
+  "development_summary.csv": "a9cf1ec217f5f76b2683eb48dd256e223e69d5ddf69bac9251db9a4daaeacc7d",
+  "development_tile_metrics.csv": "31d7c2ac47f3dd02cad37c8eb0616a14c246fd7729b4f6c47be35cfcd4c5210c",
+  "dev_spatial_block_bootstrap.csv": "eb98f3589e03efba62b7d553789bd4aa1fda8add56a49e7ff1feebf568375329",
+  "feature_importance.csv": "ccf575f25939b0dcdc794e2f846e534932ff7046e316076b072d33966138d3c9",
+  "protocol_manifest.json": "e0b988af490f7f6ab94970d7f6f5a3d2d02a265af7b2a1e2a8834b9b937ff47e",
+  "q1_examples_for_matlab.mat": "d2f58faac12789374ff19a0cc70b7296d4dd2bf44b832b1108bdffd018b4adad",
+  "q1_example_ids.csv": "d7f2a9e7a832cd515c710b6be4b19fe48bd41bdd1f09951d80aabb63463ce155",
+  "q1_independent_reaggregation.csv": "fe7f74c17733e58cb4bc17f32542d2c75ab447ca105867689ea9c1cfe83a9bed",
+  "sensitivity_summary.csv": "877a51c89d7c92e7904c89942a6657279ebf22a39b37f367014ce41c879ff6b2",
+  "spatial_cv_summary.csv": "982fda2099d920cf9475c5764e77aa331142dc1c1e182d8fde8a791bf83ed217",
+  "spatial_split.csv": "93ea587f22123bb592d298dfa26bcc7b3b142f6af50457fea9b7972d97a8ed40",
+  "three_seed_dev_summary.csv": "176c1bd278970ae096040de8ed740d380b9e22ce9e4ac041a672407fdd900b44"
+}

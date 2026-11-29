@@ -1,0 +1,15 @@
+{
+  "main_runs": 155,
+  "information_extra_runs": 72,
+  "sensitivity_runs": 126,
+  "total_runs": 353,
+  "lp_solves": 6890,
+  "runtime_sum_seconds": 21.115167199925054,
+  "max_mass_residual": 1.1368683772161603e-13,
+  "max_lp_violation": 3.637978807091713e-12,
+  "finite": true,
+  "zero_demand_zones": [
+    3
+  ],
+  "min_coverage_active_zones_only": true
+}

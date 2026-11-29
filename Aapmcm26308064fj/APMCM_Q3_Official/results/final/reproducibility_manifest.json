@@ -1,0 +1,53 @@
+{
+  "python": "3.10.10",
+  "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.11.0",
+    "rasterio": "1.4.4",
+    "pyproj": "3.6.1",
+    "geopandas": "0.14.4",
+    "scikit-learn": "1.7.2",
+    "opencv-python": "4.13.0.92"
+  },
+  "code": {
+    "01_intake_sar.py": "21580c9a03e96c34acb4a0069882d7e38fed031af75febbc20d4529a0514b17f",
+    "02_prepare_geography.py": "4036f64644e9635589aeae2052e804a3ac62dbd61aebea56413e8897c5fd134d",
+    "03_registration_audit.py": "747aaf6d851ca7053f841331e917c981cf2c9e7f6384d1f7312f30e662003ae8",
+    "04_water_and_change.py": "c9c821fde9cd21e0a6668af93571b3c32d7f8a5b86b3c688fe8ea7371de23637",
+    "05_geometry_crosscheck.py": "07b93e8c26170cb14229b30056af1e341f8df1bdb696006fc7cbddda6355b04a",
+    "06_encode_q2_transfer.py": "3d1e052bb3b0661da2ef87db6f88f40e34e8f368a4698254c838c0629c8e3106",
+    "07_mosaic_and_compare_q2.py": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5",
+    "08_export_final_interface.py": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a",
+    "09_verify_and_tables.py": "a5a9ad00d3526aa03a6a79965da150b9ed9b12f5a85c5eb15166e75cf48fa899",
+    "10_river_context_audit.py": "bb19344667a8a145fa8fddc3c64ea1e0bf81077396ed428b99bcf8d59dc3e8b6",
+    "11_intensity_diagnostics.py": "376f4412c16d90f8d6de1fb1eea034ffa372032e73d3032c12f4ec86ae0bc177",
+    "12_pdf_qa.py": "bd71fac19a9d5be9529a777352c7dbfea56f444432999bae0d26ad5b191592d2",
+    "13_near_event_support.py": "e0898cf0fa9917e359b7dd08b1c76b36308ae317a9b6e72019a726fc67809d62",
+    "14_delivery_package.py": "ddf0bed393e0de97d13439be0f77ad39238349f8f665599c2014ccd76c77f1fe",
+    "15_pdf_font_audit.py": "265b52260337f1adf07bd0300ff047606ba8386122430aaa824a79307f24e643"
+  },
+  "matlab": {
+    "Q3_CHANNEL_DIAGNOSTIC.m": "22ca3effb46d1afed6f069514b2d5eb0afbc4b3348c847760602bf17bbc7abe8",
+    "Q3_MAP_PREVIEW.m": "992db3214daafc7a3efa2d2d2850db91e78c95639e6169d432e5cd2ca64cf4b7",
+    "Q3_PLOT_ALL.m": "e29c3938b8f1b1e247e3c34b43321688c0bd9a38fe31da8550f4adce8a6bf608",
+    "Q3_PLOT_NEAR_EVENT.m": "0724d6330d642e6174fec0cb6c78cc1ee7f7c840d45557a7d6b5d8eaf870ceea",
+    "Q3_REEXPORT_PDFS.m": "0afed00db5200216984cf9093a346c755cf826c2160775d259bce6719cca7389",
+    "sample_canvas.m": "1cecfe752449af9987eec9e77aa372018d1a5f3159b84991904334533e98fb0e",
+    "sample_export.m": "a60cb39956694af9c3ff07a53814c7b8522072b7f3b6127df9889491af80b460",
+    "sample_theme.m": "5eb611f711d2c3f8f5be22fb5192e12b7fba2472675ddfd7f0c61cbf9ee07b0d"
+  },
+  "source_archives": {
+    "\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-after.zip": {
+      "bytes": 164053912,
+      "sha256": "54e435ec42a2badc68ccbc3c3af2d416cdd4b0de51f75e53661c51f5e4b92d6f"
+    },
+    "\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-before.zip": {
+      "bytes": 84882269,
+      "sha256": "128d2d7eaa88e915738118253a2bcef0f4c9f4b3171ebc0b9a0bd518e8fdfce4"
+    },
+    "\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09GF3B_after.zip": {
+      "bytes": 1506992556,
+      "sha256": "75aff745627d1ca0d1a77fc5d962d6e2baecfd6217af975a9cc76dd081e20f4e"
+    }
+  }
+}

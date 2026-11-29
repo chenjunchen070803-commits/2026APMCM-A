@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "files_hash_checked": 911,
+  "python_sources_syntax_checked": 113,
+  "matlab_sources": 25,
+  "five_question_entrypoints_present": true,
+  "frozen_models_present": true,
+  "q3_area_identities_pass": true,
+  "q5_paired_random_cases": 24,
+  "q5_weighted_backlog_reduction_percent": 11.45841409923091,
+  "secret_marker_scan_pass": true,
+  "scope": "Archive integrity, Python syntax and selected saved-result identities only. No retraining, fresh target-label accuracy or independent human review is claimed."
+}

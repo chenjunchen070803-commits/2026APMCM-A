@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "matlab_release": "2024a",
+  "main_fields": 133,
+  "shape": [
+    614,
+    418
+  ],
+  "baseline_core_km2": 1.222,
+  "coupled_core_km2": 1.8868,
+  "read_only": true,
+  "gpu_used": false
+}

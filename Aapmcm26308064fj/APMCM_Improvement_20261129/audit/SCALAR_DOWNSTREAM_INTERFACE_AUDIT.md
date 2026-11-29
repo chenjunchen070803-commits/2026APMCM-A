@@ -1,0 +1,9 @@
+# Q2 scalar correction and downstream interfaces
+
+**Numerical separation confirmed by code and frozen artifact hashes.** Q2 transfer inference reads the old selection's `map` and model hashes, calculates RF/NN fusion and thresholds it. It never reads or applies `area_estimator`. The `regional_area_calibration_applied=False` field is explicit. In contrast, Q2 attachment scalar evaluation applies `area_estimator` after the map total is formed.
+
+Q3 mosaics frozen pixel scores; `08_export_final_interface.py` intersects local candidates with `p_fused_water` and exports the primary mask. Q4 reads this geographic mask/classification and population rasters. Q5 builds its demand sectors from Q4's spatial aggregates. None of those computations imports the new Q2 scalar study or its fitted total-area coefficients. The original training extent thresholds referenced by Q4 are a separate frozen interface, not scalar-calibration coefficients.
+
+Therefore a new scalar sidecar can change **Q2 total-area and grade/uncertainty comparisons** while leaving the frozen Q3/Q4/Q5 numerical chain unchanged. This does not justify applying attachment-region scalar coefficients to Hengzhou or silently rescaling its mask. No Q3 accuracy improvement follows from a lower Q2 scalar error.
+
+**Provenance caveat:** the Q2 transfer record hashes the entire original `FROZEN_SELECTION.json`, not just its map fields. Replacing that JSON in place would change provenance even if the pixel formula stayed identical. Keep the new estimator under `APMCM_Improvement_20261129/Q2`; retain the original selection, model/encoding and geographic outputs. The accompanying JSON records source-line evidence and 13 protected-artifact SHA comparisons, all unchanged at this audit point. No downstream model was rerun by this check.

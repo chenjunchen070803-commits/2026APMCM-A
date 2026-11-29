@@ -1,0 +1,83 @@
+{
+  "protocol": "Reference2021 WorldCover v200 strata of frozenRF22 at0.5 on110dev; no train/tuning/historical",
+  "sources": {
+    "official_tile_grid.geojson": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/esa_worldcover_2020_grid.geojson",
+      "sha256": null,
+      "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+    },
+    "WorldCover_PUM_V2.0.pdf": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf",
+      "sha256": null,
+      "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+    },
+    "official_data_access.html": {
+      "url": "https://esa-worldcover.org/en/data-access",
+      "sha256": "44e2397a72cd970174e8e98921ba1908c40d5feba82a221b4ad00f4eb051bcd3",
+      "fetch_error": null
+    },
+    "official_download.py": {
+      "url": "https://raw.githubusercontent.com/ESA-WorldCover/esa-worldcover-datasets/main/scripts/download.py",
+      "sha256": null,
+      "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+    }
+  },
+  "dataset_record": {
+    "title": "ESA WorldCover 10 m 2021 v200",
+    "authors": "Daniele Zanaga et al. (16 authors; see references.tex)",
+    "release_date": "2022-10-28",
+    "reference_year": 2021,
+    "publisher": "Zenodo / ESA WorldCover consortium",
+    "doi": "10.5281/zenodo.7254221",
+    "url": "https://zenodo.org/records/7254221",
+    "license": "CC BY4.0"
+  },
+  "source_files": [
+    "run_reference_landcover.py",
+    "audit_reference_landcover.py",
+    "PLOT_REFERENCE_LANDCOVER.m",
+    "sections/reference_landcover.tex",
+    "references.tex",
+    "reference_landcover_main.tex"
+  ],
+  "raw_source_metadata": [
+    "crops\\east_N27E114_crop.json",
+    "crops\\west_N27E111_crop.json"
+  ],
+  "successful_pipeline_log": "run_64kb.log",
+  "network_failures": [
+    "run_failed_tls_01.log",
+    "run_failed_optional_source_02.log",
+    "run.log",
+    "run_fast_source.log"
+  ],
+  "completed": {
+    "status": "complete",
+    "tiles": 110,
+    "opened_split": "validation",
+    "reference_year": 2021,
+    "reference_version": "v200",
+    "attachment_acquisition_dates": "Not independently established; no contemporaneous land-cover claim",
+    "source_cache_sha256": "144ff903c3fdaa6287139dfd3550c5cf6c0eedda63772b9841a76f69cf21bbe9",
+    "frozen_rf_sha256": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "rf_threshold": 0.5,
+    "padding": "exclude jointly optical all4zero andSAR255",
+    "reference_grid": "Original SAR transform, exact split bounds",
+    "co_registration": "Optical/label geotransform center offsets measured; below0.5SAR pixel. No field-GCP accuracy claim.",
+    "baseline_iou": 0.4901314012870085,
+    "baseline_mae_km2": 0.07040753948987877,
+    "fp_km2": 9.360841029097884,
+    "fn_km2": 9.762306982150994,
+    "valid_pixels": 7177136,
+    "support_km2": 538.4061565819052,
+    "unclassified_pixels": 0,
+    "interior_valid_pixels": 5755560,
+    "analysis": "Conditional error association with reference-year map classes, not causal effects or verified contemporary truth",
+    "model_training": false,
+    "threshold_tuning": false,
+    "historical_set_opened": false
+  },
+  "independent_audit": "results/INDEPENDENT_AUDIT.json",
+  "qa": "results/FIGURE_PDF_QA.json",
+  "scope": "Only this independent supplement written; no oldQ1 main/results/RGB proxy/model or8page replay changed"
+}

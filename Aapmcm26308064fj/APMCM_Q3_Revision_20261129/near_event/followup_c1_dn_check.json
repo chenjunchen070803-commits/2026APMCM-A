@@ -1,0 +1,380 @@
+{
+  "metadata": [
+    {
+      "date": "2026-07-13",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260713T032413_L2A/product_metadata.xml",
+      "status": 200,
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\metadata\\s2_c1_2026-07-13_product.xml",
+      "sha256": "05332663a14edf9e0d82ebf00bbdef7bf750dc29dec8df1c056e21638168e2f6",
+      "quantification": [
+        "10000"
+      ],
+      "offset_values": [
+        "-1000"
+      ],
+      "baseline": [
+        "05.12"
+      ]
+    },
+    {
+      "date": "2026-07-12",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2A_T49QCF_20260712T031151_L2A/product_metadata.xml",
+      "status": 200,
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\metadata\\s2_c1_2026-07-12_product.xml",
+      "sha256": "6ec6f94259a4f45f3574d6e0c3879dc0b9c9c407f1967088279d6d7bf5089c15",
+      "quantification": [
+        "10000"
+      ],
+      "offset_values": [
+        "-1000"
+      ],
+      "baseline": [
+        "05.12"
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "id": "S2C_T49QCF_20260713T032413_L2A",
+      "datetime": "2026-07-13T03:31:38.464000Z",
+      "band": "green",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260713T032413_L2A/B03.tif",
+      "cloud": 24.10249,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:07Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\green_aoi.tif",
+      "sha256": "49d4034f95cf6b25212e53323de4163ee2e09a2a33439dbfa221ad62a7088999",
+      "size_bytes": 1663608,
+      "transferred_bytes": 6230660,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2C_T49QCF_20260713T032413_L2A",
+      "datetime": "2026-07-13T03:31:38.464000Z",
+      "band": "nir",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260713T032413_L2A/B08.tif",
+      "cloud": 24.10249,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:07Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\nir_aoi.tif",
+      "sha256": "ddaf2a071bec3085a12289c2875f9226a1e37e2bea8ccd0bfd624209de2e73ca",
+      "size_bytes": 1730112,
+      "transferred_bytes": 6602592,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2C_T49QCF_20260713T032413_L2A",
+      "datetime": "2026-07-13T03:31:38.464000Z",
+      "band": "swir16",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260713T032413_L2A/B11.tif",
+      "cloud": 24.10249,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 20,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:07Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\swir16_aoi.tif",
+      "sha256": "a9170c8e82440823e4611fe94d09325caa57b12c0c7248c6ebb5f6ea5a2cff4f",
+      "size_bytes": 445831,
+      "transferred_bytes": 1847009,
+      "native_pixel_spacing": [
+        20.0,
+        20.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        622,
+        425
+      ]
+    },
+    {
+      "id": "S2A_T49QCF_20260712T031151_L2A",
+      "datetime": "2026-07-12T03:21:58.238000Z",
+      "band": "green",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2A_T49QCF_20260712T031151_L2A/B03.tif",
+      "cloud": 21.945189,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:07Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\green_aoi.tif",
+      "sha256": "183c57c51f8fcc1b995e360387723ae79d354b7d53fd347e0b8cc9a14293727a",
+      "size_bytes": 437638,
+      "transferred_bytes": 2350966,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2A_T49QCF_20260712T031151_L2A",
+      "datetime": "2026-07-12T03:21:58.238000Z",
+      "band": "nir",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2A_T49QCF_20260712T031151_L2A/B08.tif",
+      "cloud": 21.945189,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 10,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:15Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\nir_aoi.tif",
+      "sha256": "9b88851af75796474d2671e077cc86b1f92c90dce60f41d3eaddb85ef8568ec4",
+      "size_bytes": 455497,
+      "transferred_bytes": 2400232,
+      "native_pixel_spacing": [
+        10.0,
+        10.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        1236,
+        843
+      ]
+    },
+    {
+      "id": "S2A_T49QCF_20260712T031151_L2A",
+      "datetime": "2026-07-12T03:21:58.238000Z",
+      "band": "swir16",
+      "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2A_T49QCF_20260712T031151_L2A/B11.tif",
+      "cloud": 21.945189,
+      "processing_level": null,
+      "tier": null,
+      "asset_band_metadata": [
+        {
+          "nodata": 0,
+          "data_type": "uint16",
+          "spatial_resolution": 20,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      ],
+      "utc_started": "2026-11-29T09:28:15Z",
+      "status": "downloaded",
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\swir16_aoi.tif",
+      "sha256": "565f86e106adad59b55b299d5a6a2b1ee46abc8f1e106a47d87437c409554a85",
+      "size_bytes": 116184,
+      "transferred_bytes": 788992,
+      "native_pixel_spacing": [
+        20.0,
+        20.0
+      ],
+      "native_crs": "EPSG:32649",
+      "shape": [
+        622,
+        425
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "date": "2026-07-13",
+      "band": "green",
+      "common_native_pixels": 1037794,
+      "c1_minus_legacy_dn_quantiles": [
+        838.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 0.9999971092528961,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\green_aoi.tif",
+      "legacy_sha256": "0fb27bde0238c9ad593d796caa0b39c65648206a22427f4ecc63a47eee6fa743",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\green_aoi.tif",
+      "c1_sha256": "49d4034f95cf6b25212e53323de4163ee2e09a2a33439dbfa221ad62a7088999",
+      "non_plus1000_count": 3,
+      "legacy_dn_at_exceptions_unique": [
+        1
+      ],
+      "c1_dn_at_exceptions_range": [
+        839.0,
+        994.0
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "band": "nir",
+      "common_native_pixels": 1037794,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\nir_aoi.tif",
+      "legacy_sha256": "e9978aae330916e62efcac6df4945017dac667223fc35dba8d676f9510194191",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\nir_aoi.tif",
+      "c1_sha256": "ddaf2a071bec3085a12289c2875f9226a1e37e2bea8ccd0bfd624209de2e73ca",
+      "non_plus1000_count": 0,
+      "legacy_dn_at_exceptions_unique": [],
+      "c1_dn_at_exceptions_range": []
+    },
+    {
+      "date": "2026-07-13",
+      "band": "swir16",
+      "common_native_pixels": 262260,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\swir16_aoi.tif",
+      "legacy_sha256": "0b2f14a8f0691df44da04944909a928584ec156581dc7aaf95c8a7c24eb5acbf",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2C_T49QCF_20260713T032413_L2A\\swir16_aoi.tif",
+      "c1_sha256": "a9170c8e82440823e4611fe94d09325caa57b12c0c7248c6ebb5f6ea5a2cff4f",
+      "non_plus1000_count": 0,
+      "legacy_dn_at_exceptions_unique": [],
+      "c1_dn_at_exceptions_range": []
+    },
+    {
+      "date": "2026-07-12",
+      "band": "green",
+      "common_native_pixels": 255128,
+      "c1_minus_legacy_dn_quantiles": [
+        874.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 0.9975188924775015,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\green_aoi.tif",
+      "legacy_sha256": "5697f6acf8c6c59eec373c6d47aca7c5a6dc7d0bfb9973a1b1d6271d7cd65250",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\green_aoi.tif",
+      "c1_sha256": "183c57c51f8fcc1b995e360387723ae79d354b7d53fd347e0b8cc9a14293727a",
+      "non_plus1000_count": 633,
+      "legacy_dn_at_exceptions_unique": [
+        1
+      ],
+      "c1_dn_at_exceptions_range": [
+        875.0,
+        1000.0
+      ]
+    },
+    {
+      "date": "2026-07-12",
+      "band": "nir",
+      "common_native_pixels": 255126,
+      "c1_minus_legacy_dn_quantiles": [
+        855.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 0.9976364619834905,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\nir_aoi.tif",
+      "legacy_sha256": "bd53ec66ad5aba6482dbe5bd48c8f44076e3718a2f66e3defe4edb749c01c62e",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\nir_aoi.tif",
+      "c1_sha256": "9b88851af75796474d2671e077cc86b1f92c90dce60f41d3eaddb85ef8568ec4",
+      "non_plus1000_count": 603,
+      "legacy_dn_at_exceptions_unique": [
+        1
+      ],
+      "c1_dn_at_exceptions_range": [
+        856.0,
+        1000.0
+      ]
+    },
+    {
+      "date": "2026-07-12",
+      "band": "swir16",
+      "common_native_pixels": 65125,
+      "c1_minus_legacy_dn_quantiles": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ],
+      "exact_plus1000_fraction": 1.0,
+      "exact_equal_fraction": 0.0,
+      "legacy_path": "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q3\\downloads\\S2A_49QCF_20260712_0_L2A\\swir16_aoi.tif",
+      "legacy_sha256": "e5fe09261c3e9aac8abda4f588ca16d87b2b03566a04cf50316da89d86f2128a",
+      "c1_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\downloads\\S2A_T49QCF_20260712T031151_L2A\\swir16_aoi.tif",
+      "c1_sha256": "565f86e106adad59b55b299d5a6a2b1ee46abc8f1e106a47d87437c409554a85",
+      "non_plus1000_count": 0,
+      "legacy_dn_at_exceptions_unique": [],
+      "c1_dn_at_exceptions_range": []
+    }
+  ],
+  "scope": "Same-date source-DN/metadata transformation audit only; source values determine interpretation, not candidate area. Prior alternative results retained as historical encoding sensitivity."
+}

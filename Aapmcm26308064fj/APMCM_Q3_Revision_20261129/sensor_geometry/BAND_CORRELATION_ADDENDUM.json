@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-11-29T09:08:19.517694+00:00",
+  "scope": "Additional empirical metadata crosscheck, before computing channel correlations. Not provider metadata verification.",
+  "experiment": "All4 July13MUX channels vsall3 July13S2 falsecolorchannels(NIR/red/green) onfixedstablelandandS2strictclear, zero shift main; all12 Spearman correlations retained. No selecting band order, calibration or mainmask from these coefficients.",
+  "known_geometry": "Jul13MUX/S2 provisionalrelative translation10m; originalunshiftedarrays usedforcorrelations.",
+  "interpretation": "Spectral response consistency can support plausibility but cannot prove storage-to-physical mapping or absolute radiometry."
+}

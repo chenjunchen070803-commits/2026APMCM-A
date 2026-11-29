@@ -1,0 +1,68 @@
+{
+  "protocol_id": "Q2_scalar_bias_20261129_v1",
+  "status": "Frozen before any new candidate fit or OOF calculation",
+  "scope": "Scalar area calibration only. Original Grid_area probabilities, threshold, binary masks and Q3 inference interface remain unchanged.",
+  "source_root": "D:/APMCM_A_Full_Project/APMCM_Q2_Official",
+  "source_selection": "results/FROZEN_SELECTION.json",
+  "source_map": {"model": "Grid_area", "alpha": 0.2857142857142857, "threshold": 0.5166666666666666},
+  "roles": {
+    "fit": "Exactly the existing 57 calibration rows marked fusion_fit; only these rows enter new fitting, OOF scoring and final coefficient fitting.",
+    "residual": "The other existing 57 calibration rows marked residual_only are used only after selection/coefficient freeze to construct residual banks and uncertainty draws.",
+    "development": "110 previously observed tiles; no new fitting, threshold/weight setting or candidate selection. Evaluated only after signed freeze.",
+    "historical": "157 previously inspected tiles; no fitting or selection and not a new blind test. Evaluated only after signed freeze."
+  },
+  "spatial_cv": {
+    "folds": 3,
+    "rule": "Within each original region, numerically sort the three fusion-fit grid columns. Fold k holds out the kth column in each region together; the other two columns per region train. Every fusion-fit tile has exactly one OOF prediction.",
+    "east_columns": [29,31,33],
+    "west_columns": [31,33,35],
+    "train_test_counts_each_fold": [38,19],
+    "buffer_note": "Existing fit columns are separated by untouched residual-only columns. No held-out fit column is used for training; no new buffer/label-based exclusion is introduced."
+  },
+  "affine_family": {
+    "formula": "Ahat=clip(a*A_Grid_map+b*S,0,S)",
+    "slope_bounds": [0,3],
+    "support_fraction_intercept_bounds": [-0.2,0.2],
+    "bounded_fit_rule": "All new recipes additionally constrain 0<=a*x_i+b*S_i<=S_i on their fitting rows. This makes fitted zero-sum equality refer to actual bounded totals. Prediction on OOF/new rows is still clipped; zero OOF/new-set bias is not guaranteed.",
+    "penalty_objective": "sum_i abs(a*x_i+b*S_i-y_i) + 0.5*abs(sum_i(a*x_i+b*S_i-y_i))",
+    "zero_sum_constraint": "sum_i(a*x_i+b*S_i-y_i)=0",
+    "regional_rule": "Regional recipes solve separately per original region; the penalty/equality applies within each region. Pooled recipes fit all fitting rows jointly."
+  },
+  "candidates": [
+    {"id":"original_regional_L1","regional":true,"bounded_fit":false,"penalty":0.0,"zero_sum":false,"parameters":4,"purpose":"Existing recipe anchor; final comparison uses original frozen coefficients."},
+    {"id":"pooled_L1_bounded","regional":false,"bounded_fit":true,"penalty":0.0,"zero_sum":false,"parameters":2},
+    {"id":"regional_L1_bounded","regional":true,"bounded_fit":true,"penalty":0.0,"zero_sum":false,"parameters":4},
+    {"id":"pooled_bias05_bounded","regional":false,"bounded_fit":true,"penalty":0.5,"zero_sum":false,"parameters":2},
+    {"id":"regional_bias05_bounded","regional":true,"bounded_fit":true,"penalty":0.5,"zero_sum":false,"parameters":4},
+    {"id":"pooled_zero_sum_bounded","regional":false,"bounded_fit":true,"penalty":0.0,"zero_sum":true,"parameters":2},
+    {"id":"regional_zero_sum_bounded","regional":true,"bounded_fit":true,"penalty":0.0,"zero_sum":true,"parameters":4}
+  ],
+  "selection": {
+    "unit": "km2 per tile",
+    "score": "pooled_OOF_MAE + 0.5*abs(pooled_OOF_mean_signed_error) + 0.5*unweighted_mean_region(abs(region_OOF_mean_signed_error))",
+    "rationale": "One MAE term retains typical tile accuracy; equal additional weights penalize overall and regional imbalance, reducing reliance on regional cancellation. All weights are fixed before new results.",
+    "tie_break": "score rounded to 12 decimals, then OOF_MAE, then number of affine parameters, then candidate ID",
+    "failed_candidate": "Any LP failure or nonfinite OOF result makes that candidate ineligible; retain failure evidence. Do not change candidate definitions to force a winner.",
+    "no_improvement_rule": "Retain the existing recipe if it wins. A selected candidate is an OOF compromise; development/historical Pareto tradeoffs are reported without reselection or further tuning."
+  },
+  "freeze_sequence": [
+    "Write protocol and SHA256 before any new fit.",
+    "Extract original map totals and reference/support on 57 fusion-fit rows, save exact IDs and folds.",
+    "Calculate all fixed candidates' three-fold OOF predictions and scores; choose winner solely from this table.",
+    "Fit all recipes once on all 57 fusion-fit rows. For existing anchor retain original frozen full-fit coefficients and record numerical solver parity.",
+    "Write signed FROZEN_SELECTION.json containing all candidate coefficients, winner and input/source hashes before evaluating new development/historical candidate results.",
+    "Evaluate all frozen candidates on development/historical for diagnostic transparency; selection remains unchanged.",
+    "Use residual-only 57 for winner residual banks and apply the unchanged 2000-draw sampler to original calibration baseline and selected estimator for matched descriptive uncertainty comparisons."
+  ],
+  "uncertainty": {
+    "seed": 20261129,
+    "draws": 2000,
+    "sampler": "Within each original region each draw chooses one residual spatial column block uniformly, then target tiles sample signed fractional residuals with replacement from that bank. Shared block is the common component.",
+    "interval": [0.05,0.95],
+    "grade_thresholds": "Unchanged training-only boundaries from original EXPERIMENT_PROTOCOL.json.",
+    "flag_rule": "maximum grade probability<0.8 or lower/upper envelope grades differ",
+    "claim": "Empirical residual envelopes, not guaranteed 90% coverage. Same fixed seed and banks' block order are used for matched original/selected comparisons; original published intervals remain separately identified."
+  },
+  "required_outputs": ["run_log.txt","fit_and_fold_membership.csv","oof_per_tile.csv","oof_candidate_summary.csv","oof_per_fold.csv","FROZEN_SELECTION.json","candidate_coefficients.json","all_candidate_final_metrics.csv","final_per_tile.csv","selected_joint_area_draws.npz","uncertainty_per_tile.csv","uncertainty_summary.csv","SOURCE_HASHES.json","README.md"],
+  "reporting": "For each set and region report count, reference/predicted area sums, MAE, RAE=sum(abs(error))/sum(reference), signedBias=mean(pred-ref), totalBias=sum(pred-ref), positive/negative tile error sums. Preserve all candidates and adverse metrics. Do not interpret a scalar area change as improved segmentation or as validated transfer to Hengzhou."
+}

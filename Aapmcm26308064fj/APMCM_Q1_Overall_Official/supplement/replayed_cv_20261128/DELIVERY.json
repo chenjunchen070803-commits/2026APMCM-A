@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "e09c0d4c356f7cd94f3974a5570eb7b1d4fbac42d2c72a69b2162e77f869ed3d",
+  "archive_bytes": 10462376,
+  "archive_members": 52,
+  "combined_pdf_sha256": "775b8dcf6d033e877cb3211a3e55dd1985dbfc59b8e1c7a6a2805ca16412bf34",
+  "actual_run_wall_seconds": 95.56299999999464,
+  "all_checks": "New CV/audit/figure/one-page appendix passed; full original LaTeX wrapper produced8pages with all eight correct headers, resolved references and unchanged original files; ZIP members SHA/CRC passed"
+}

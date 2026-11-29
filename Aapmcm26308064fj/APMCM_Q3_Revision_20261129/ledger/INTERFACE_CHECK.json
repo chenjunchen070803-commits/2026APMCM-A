@@ -1,0 +1,327 @@
+{
+  "status": "PASS",
+  "main_mask_byte_identity": true,
+  "central_reason_only_correction": true,
+  "original_files_replaced": false,
+  "population_crosscheck": {
+    "core": 159.11606098331458,
+    "unresolved": 412.49869348222336
+  },
+  "q4_reason_masks_on_classification_unresolved_identical": true,
+  "q4_q5_recomputation_required_for_retained_core": false,
+  "explanation": "Legacy reason flags covered loose diagnostic new water; new auxiliary layer restricts reasons to central raw-new partition. Q4 originally intersects reasons with unknown; each such mask is exactly unchanged. New scenario candidates must never overwrite these inputs without separate downstream recomputation.",
+  "protected_downstream_files": [
+    {
+      "file": "APMCM_Q4_Official/results/assessment_maps.mat",
+      "sha256": "e86689883bd1f4d830fcbfd7bd6182439908a24940bbd1c7722c12599a9ab39b"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_summary.json",
+      "sha256": "655a364e018963246ad19ae7d9f0444e1e94b77212d1cf3a36e37441b896ed5a"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "sha256": "97c358272ae9a02e027120ccb3f589e7420a20b0960a608621e846f5a51f4925"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_unit_id.tif",
+      "sha256": "76ebeb4d1048c2fc42a592b52e1f2ac224c3a5db00b723b546bc61c1d92e3583"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/boundary_sensitivity.csv",
+      "sha256": "7d876ea1781deb7ac0d97a2d3d8d751215d21bd5ba806184351e6d66350f36d2"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/entropy_weights.csv",
+      "sha256": "0cce115cb9e3240228e97536f3fecd332bc7001293d3dbec39cb9af4179de3f3"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/facilities_in_aoi.csv",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/gis_inventory.json",
+      "sha256": "bddf535496d9ec7bb663c3827aadf4b32efc6f84ca439ea3d0d06827f4c705f2"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/grade_sensitivity.csv",
+      "sha256": "4620db92e72b07291d9f2a1db8d94202eb43ffc74357906228b19144d36f2cfa"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/new_fraction_observed.tif",
+      "sha256": "434a108142357a7b65aa328e35d1acfdff6bb3bebda0b82ffebc51f16576d77f"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_conservation.json",
+      "sha256": "d1f0478480824c947f4d023934daf8bc57450ab0dde3fab150cd2e496d4f5dd6"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_people.tif",
+      "sha256": "b9280a173dd512d98fffff3c604ec3faf32022d678bea490d1e31aaa1c3c1946"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_primary_exposure.tif",
+      "sha256": "0f95a38e9c556bf2eaf7b1713e748f1ff270128512849df15beb986d8a6d6376"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_support_fraction.tif",
+      "sha256": "ae5122ea4a85c81696cdfb1ad1b1c1bb07b7bf805ad0a7f267254b61646176bc"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/priority_score.tif",
+      "sha256": "513d9641536bafda82be0ac36fa1bcc7f9cf7503d8503dca0ca0ce9a88720e25"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/priority_top15.csv",
+      "sha256": "f6ce5c22106d1a9066d4389bf5b9c0fffab311dc2b8f3683dcb20204840fb8f8"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "sha256": "0ab16ddfd93ec0a7da7313f2418b2213575e7574bad4c89efb4e2236f0288989"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sector_id.tif",
+      "sha256": "c7fe123595f0e54b5f5edf19eb5a445d85122bda607fea4a9773ba35b6f94ef1"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/road_samples.csv",
+      "sha256": "5677bfd737029b036859576dfd4f56d01e5e8fffa0fb88af57016db8b171bc4f"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/road_water_samples.csv",
+      "sha256": "e16e374bc344febe22a6a5ced87f40e014c1b1d042c09ef5bde7837a9d546e6e"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/source_manifest.json",
+      "sha256": "6b21f6faeead90472424b49222b2ae0c95d719843849a78916e466083152dd92"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/static_maps.mat",
+      "sha256": "758e3bbdaff7fc761af7d7acafa53a797634d435a8c73ae067db64d1bcd48dd3"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/uncertainty_support.csv",
+      "sha256": "b4da2c6ecdbb7d6d4a42781a8714405876fdccbbec4c91faabde56325db14412"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/units_2km.csv",
+      "sha256": "f6e999077924e6e593f0e411464bf9d3315d148e24f0fd50f8130f0a539d1bc5"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/units_static.csv",
+      "sha256": "2af456c058b781aaa8875ffb43f5e3257da6bf514c908510dd95bc1f58d3b57d"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/verification.json",
+      "sha256": "7e3e938258d2f5005e8d8924c30c0d0cd5759ca48f350d3b29374e559f77a6f7"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/weight_sensitivity.csv",
+      "sha256": "27abe339133cf01b1e01975d81e3360cae0e9ce3034456363b6a7d7cabf9d798"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/assessment_summary.json",
+      "sha256": "865851a07290d85f56f1340435a307b58aca98e03e152125b915b6aada0d5dd8"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/assessment_units.csv",
+      "sha256": "5b3a4a93b2cb026fa5d63fa9dfce5c441e2eb1f7c0f270b83fed134c3d07ce67"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/boundary_sensitivity.csv",
+      "sha256": "40869feab5f863d15247b936d40d803d9c2176c9f473f035cce18164d00d77e2"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/entropy_weights.csv",
+      "sha256": "35d76c5724a437b31e6de34f818433fad92c59146e3fba9673af7c11613cce16"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/facilities_in_aoi.csv",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/gis_inventory.json",
+      "sha256": "bddf535496d9ec7bb663c3827aadf4b32efc6f84ca439ea3d0d06827f4c705f2"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/grade_sensitivity.csv",
+      "sha256": "741aea584e511b38276e35e5f556726507d751cbfdc8c4a72a3ad90971f0f18e"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/population_conservation.json",
+      "sha256": "d1f0478480824c947f4d023934daf8bc57450ab0dde3fab150cd2e496d4f5dd6"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/priority_top15.csv",
+      "sha256": "0109f1d489f39cae74f0c4f3b8dfc1de0d05ec99dc56cdc54191056c35b8fcf9"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/rescue_sectors.csv",
+      "sha256": "543f2de5bd00050d8f15c7d9e7d5ec7820e9864ca621ae932a816938221f4978"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/road_samples.csv",
+      "sha256": "5677bfd737029b036859576dfd4f56d01e5e8fffa0fb88af57016db8b171bc4f"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/road_water_samples.csv",
+      "sha256": "e16e374bc344febe22a6a5ced87f40e014c1b1d042c09ef5bde7837a9d546e6e"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/source_manifest.json",
+      "sha256": "6b21f6faeead90472424b49222b2ae0c95d719843849a78916e466083152dd92"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/uncertainty_support.csv",
+      "sha256": "7d13e00a248c9c90fad51c5721a719057f2c53dd9a8164ca92c5fdf5e07a27e8"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/units_2km.csv",
+      "sha256": "5d1fefa8a46daf853a588fa17ee9e4b5cf69eeca6865c230a85e31f38455ef53"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/units_static.csv",
+      "sha256": "2af456c058b781aaa8875ffb43f5e3257da6bf514c908510dd95bc1f58d3b57d"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/verification.json",
+      "sha256": "96f5d8dbf3393f7cd57569635906618b367a505a4a8776df8ccd49a30990393c"
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/weight_sensitivity.csv",
+      "sha256": "9bd1eb518693c5e942d8c83a07762911c483447c816eceb2507536b2c3950583"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/controller_trace.csv",
+      "sha256": "94c01f5ae94a57088a913d6ebe12a5c0552bd7d03eeaffb5f12e9352b9146b1f"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/dispatch_trace.csv",
+      "sha256": "6d9ce6fcc7f19a908921d46ba19925d245e93a573a10731d6d259d1216bcfd8f"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/information_factorial_runs.csv",
+      "sha256": "3c5be8d6499742730b649fc41af2b335b468471241105b3abbb2ea60413dd44e"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/information_stress_summary.csv",
+      "sha256": "13b17aba588d2484682082e9e79e1268831e24b798f88edd7806ba1cf9d7a3fd"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/network_maps.mat",
+      "sha256": "94987be72a224bf9d558ab670678dd5367e79e8d5614d8f8b1cbe9191b59fe11"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/network_protocol.json",
+      "sha256": "8daff3395a20e9b167806131780e5ec92b15461ec0d2c9fdd3138346a5dd5fc6"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/paired_information_effects.csv",
+      "sha256": "5b913259d7ec52e8511261af3e8935762eb6ea3a3a40fe637a4fab26d3da471b"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/paired_policy_effects.csv",
+      "sha256": "0b858aed6b57cde32197aae24b55b325960ad8ec6011b3fca2f739e2b4bce71b"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "sha256": "5ffbc92b022cb8b6ba15634239669b6eca731717bf18266256ff8d231cc80fbf"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_summary.csv",
+      "sha256": "ac313c25c4ad4eba98a31a9ae1893af6e3fe1c9e853fc79c2449805b68f89762"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/road_network_vertices.csv",
+      "sha256": "1fd244512cdb5e6e4d527854529b4891cc216182d7dc8f6f48b13139705e704c"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/route_vertices.csv",
+      "sha256": "5788df3e38f7c73ee8459ee9cd6a2f391d3cbf8b3374a73c271918c1951a36c3"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/sensitivity_runs.csv",
+      "sha256": "7f29c93399e409f57643b349eebaf1cc90c2d278d13784f5a4781bf8f6a19280"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/sensitivity_summary.csv",
+      "sha256": "d6ac55246ec5c51a4e52634df0842ade99cb0589e6d83e1dbcf9f3d7d97b6576"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/staging_nodes.csv",
+      "sha256": "1d4a11dadc10cb97748d50366bc86a3b5f33c1ca673f8ac9f99b3591bcb1469c"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/transport_routes.csv",
+      "sha256": "26eae58d1d058a90dc7399798c0ffd57f39f6d53b63a2ad1d25928f654d4ab43"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/verification.json",
+      "sha256": "2cc766276ea1858d0ab004893b877ba596cc356d779e4e7d9fdba0b2ead55a92"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/controller_trace.csv",
+      "sha256": "61592c1a5c4cb1b069b857133b5353907cf6103e846e331c483d000f6287dac7"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/dispatch_trace.csv",
+      "sha256": "027c5643ed50a6cfb8f02c7734fa7645c452696813a3df1f5712fd2c53e33323"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/information_factorial_runs.csv",
+      "sha256": "7dde119e2d4377767324cc27bb0e0d91d8598041a68aadc5652de14dd9921d08"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/information_stress_summary.csv",
+      "sha256": "deacc8f12d09552743d0d75a0bc1983c1f4eb98f62160b9b1d5d0ee461e5ab03"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/network_protocol.json",
+      "sha256": "8daff3395a20e9b167806131780e5ec92b15461ec0d2c9fdd3138346a5dd5fc6"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/paired_information_effects.csv",
+      "sha256": "d44fb9d4f35ad237f32bce6030eb0aad146d925803ace621c7d3e3c8d6d152ea"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/paired_policy_effects.csv",
+      "sha256": "d9a4a59d124bfc6c7d1e676f0967725042b773a25cfbfbb72b6037e7466b8439"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/policy_runs.csv",
+      "sha256": "094abb8c54b0ac52774d9b22e41814b0789c8b66a837e56de7def48279daacbc"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/policy_summary.csv",
+      "sha256": "6b08014858c73ff3c2de57ea213b0a6d1e1967b924dbaf4c30b5347a93696b53"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/road_network_vertices.csv",
+      "sha256": "1fd244512cdb5e6e4d527854529b4891cc216182d7dc8f6f48b13139705e704c"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/route_vertices.csv",
+      "sha256": "5788df3e38f7c73ee8459ee9cd6a2f391d3cbf8b3374a73c271918c1951a36c3"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/sensitivity_runs.csv",
+      "sha256": "5ebda4b621425a5a02e27c509fd275dd4d3f70fadbb0385cbf930b74428e1c51"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/sensitivity_summary.csv",
+      "sha256": "ad885b845418e603ad25c7ba69d72e25480567b7519311d6775f4cc917034fa5"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/staging_nodes.csv",
+      "sha256": "1d4a11dadc10cb97748d50366bc86a3b5f33c1ca673f8ac9f99b3591bcb1469c"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/transport_routes.csv",
+      "sha256": "26eae58d1d058a90dc7399798c0ffd57f39f6d53b63a2ad1d25928f654d4ab43"
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/verification.json",
+      "sha256": "e6c28bd44e84e5803a4df10292aace00c0e4d4f69b3cbcb33174d1d8743393a9"
+    }
+  ]
+}

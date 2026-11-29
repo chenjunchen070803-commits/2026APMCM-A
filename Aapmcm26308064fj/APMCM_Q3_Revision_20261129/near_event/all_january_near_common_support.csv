@@ -1,0 +1,19 @@
+indicator,date,support_km2,january_water_on_support_km2,near_water_on_support_km2,both_water_km2,january_water_near_nonwater_km2,january_nonwater_near_water_km2,both_nonwater_km2,unknown_aoi_km2,claim
+L8_Jul01_QA,2026-07-01,36.152,1.4564,1.2916,1.062,0.3944,0.2296,34.466,63.81,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+L8_Jul01_spectral,2026-07-01,36.1476,1.4564,1.3664,1.1092,0.3472,0.2572,34.434000000000005,63.814400000000006,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+S2_Jul03_SCL,2026-07-03,49.1144,0.38,0.1736,0.1104,0.2696,0.0632,48.6712,50.8476,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+S2_Jul03_item_flag,2026-07-03,49.1144,0.38,0.1084,0.066,0.314,0.0424,48.692,50.8476,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+S2_Jul03_asset_offset,2026-07-03,44.6892,0.3512,0.2264,0.112,0.2392,0.1144,44.223600000000005,55.2728,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+S2_Jul03_C1_XML,2026-07-03,49.1144,0.38,0.1084,0.066,0.314,0.0424,48.692,50.8476,"Fixed-support algorithmic water comparison; January-only/near-only differences combine season, reference and geometry effects"
+S1_20260627_fixed_vv_all,2026-06-27,99.962,3.6292,3.1580000000000004,2.3872,1.242,0.7708,95.562,0.0,
+S1_20260627_fixed_vv_slope5,2026-06-27,48.9908,3.1300000000000003,2.5780000000000003,2.142,0.988,0.436,45.424800000000005,50.9712,
+S1_20260627_fixed_both_all,2026-06-27,99.962,3.6292,0.4852,0.418,3.2112000000000003,0.0672,96.2656,0.0,
+S1_20260627_fixed_both_slope5,2026-06-27,48.9908,3.1300000000000003,0.4268,0.3804,2.7496,0.0464,45.8144,50.9712,
+S1_20260627_gmm_low_p90_all,2026-06-27,99.962,3.6292,3.5084,2.5492,1.08,0.9592,95.3736,0.0,
+S1_20260627_gmm_low_p90_slope5,2026-06-27,48.9908,3.1300000000000003,2.7984,2.2728,0.8572000000000001,0.5256000000000001,45.3352,50.9712,
+S1_20260704_fixed_vv_all,2026-07-04,99.962,3.6292,3.1596,2.2732,1.356,0.8864000000000001,95.4464,0.0,
+S1_20260704_fixed_vv_slope5,2026-07-04,48.9908,3.1300000000000003,2.5172000000000003,2.0176000000000003,1.1124,0.4996,45.3612,50.9712,
+S1_20260704_fixed_both_all,2026-07-04,99.962,3.6292,0.9804,0.7964,2.8328,0.184,96.1488,0.0,
+S1_20260704_fixed_both_slope5,2026-07-04,48.9908,3.1300000000000003,0.8424,0.7236,2.4064,0.1188,45.742,50.9712,
+S1_20260704_gmm_low_p90_all,2026-07-04,99.962,3.6292,3.6864,2.5536000000000003,1.0756,1.1328,95.2,0.0,
+S1_20260704_gmm_low_p90_slope5,2026-07-04,48.9908,3.1300000000000003,2.8884000000000003,2.2708,0.8592000000000001,0.6176,45.2432,50.9712,

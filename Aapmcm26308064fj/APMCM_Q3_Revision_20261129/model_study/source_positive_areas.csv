@@ -1,0 +1,10 @@
+variant,branch,model_positive_km2
+pre_cdf_hh,p_rf,23.3476
+pre_cdf_hh,p_nn,20.3204
+pre_cdf_hh,p_fused,20.9172
+pre_linear_hh,p_rf,1.3308
+pre_linear_hh,p_nn,1.3888
+pre_linear_hh,p_fused,1.102
+pre_cdf_hv,p_rf,25.779200000000003
+pre_cdf_hv,p_nn,24.464000000000002
+pre_cdf_hv,p_fused,23.8852

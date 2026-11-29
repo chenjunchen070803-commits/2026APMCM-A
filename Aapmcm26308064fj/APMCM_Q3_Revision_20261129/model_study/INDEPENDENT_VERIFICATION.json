@@ -1,0 +1,1453 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "all recorded sources unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shared fitting sample RNG exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sample coordinates correspond to valid pixels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "component weights sum1/k2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "water component independent mean rule/k2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k2/c0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k2/c1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "BIC from archived parameters/k2",
+      "passed": true,
+      "detail": 429099.57622475206
+    },
+    {
+      "name": "posterior density reconstruction/k2",
+      "passed": true,
+      "detail": 2.9802099343889665e-08
+    },
+    {
+      "name": "canonical raw definition/k2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nested source sets/k2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "component weights sum1/k3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "water component independent mean rule/k3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k3/c0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k3/c1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k3/c2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "BIC from archived parameters/k3",
+      "passed": true,
+      "detail": 426331.36071318155
+    },
+    {
+      "name": "posterior density reconstruction/k3",
+      "passed": true,
+      "detail": 2.980225688453686e-08
+    },
+    {
+      "name": "canonical raw definition/k3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nested source sets/k3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "component weights sum1/k4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "water component independent mean rule/k4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k4/c0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k4/c1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k4/c2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive covariance/k4/c3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "BIC from archived parameters/k4",
+      "passed": true,
+      "detail": 417608.9286664613
+    },
+    {
+      "name": "posterior density reconstruction/k4",
+      "passed": true,
+      "detail": 2.980231095239816e-08
+    },
+    {
+      "name": "canonical raw definition/k4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nested source sets/k4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central baseline exact/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central baseline exact/new_raw_central",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central baseline exact/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central baseline exact/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k2/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k2/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k2/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k2/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k3/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k3/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k3/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k3/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k4/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k4/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k4/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/gmm_k4/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_Q2_screen/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_Q2_screen/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_Q2_screen/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_Q2_screen/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_buffer/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_buffer/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_buffer/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_buffer/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_clearland_C24/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_clearland_C24/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_clearland_C24/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_clearland_C24/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_pre_subtraction/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_pre_subtraction/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_pre_subtraction/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_pre_subtraction/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_slope/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_slope/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_slope/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_slope/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_post_and_local_component_filter/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_post_and_local_component_filter/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_post_and_local_component_filter/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_post_and_local_component_filter/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_SAR_membership/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_SAR_membership/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_SAR_membership/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/drop_SAR_membership/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_40/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_40/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_40/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_40/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_120/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_120/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_120/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_buffer_120/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.7/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.7/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.7/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.7/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.9/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.9/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.9/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_threshold_0.9/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_5/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_5/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_5/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_5/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_15/post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_15/raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_15/local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario area/onefactor_slope_15/core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "loose diagnostic not central",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_Q2_screen/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_SAR_membership/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_buffer/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_clearland_C24/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_post_and_local_component_filter/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_pre_subtraction/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/drop_slope/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k2/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k3/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/gmm_k4/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_fused/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_nn/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hh_p_rf/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_fused/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_nn/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_cdf_hv_p_rf/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_fused/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_nn/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/k3_pre_linear_hh_p_rf/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_120/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_buffer_40/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_15/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_slope_5/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.7/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/baseline_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/baseline_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/baseline_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/scenario_only/lulc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/scenario_only/Janwater_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference strata partition/onefactor_threshold_0.9/scenario_only/built_distance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hh/11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_linear_hh/11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consistent overlap/pre_cdf_hv/11",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "executed_script_hashes": {
+    "scripts\\00_freeze_baseline.py": "a558e481d0f1f4043f73e9fe1957875b9c6a1c6562580ddc25ef78624268aacc",
+    "scripts\\01_central_ledger.py": "be4eba6ed9e172da69cc33cca6e4a31f726c6ee1f34d3d0fc12c0441487af426",
+    "scripts\\02_prepare_publication_data.py": "5cd62120cd58fe37b5a8fcb6d7b7e4e646e2eddb8fc2f5d5a754fb035fcbd37b",
+    "scripts\\build_sensor_geometry_report.py": "cc30e5be552837be954ee357f96d2bb60ee319c95f3436979e70307a1f7e9056",
+    "scripts\\coupled_dn_convention.py": "0bc0f02a4f8bdea9050149e4ddbb3df1191352e3a2af87a73cba155da26fee49",
+    "scripts\\fullchain_shift_stress.py": "ad41789fb4bb5a69777f796fef7846adbe30e49fdc56962a65ecbefa80786ed1",
+    "scripts\\geometry_contact_sheet.py": "0c799d175e7bf77fde98e210eba8853978648840f56dcb19e38175cb492b4fbc",
+    "scripts\\geometry_controls.py": "974e5b411754f8926e31c99afc39fc6f8ad5bfa360d3254bb119d2ef89cf0c30",
+    "scripts\\model_study.py": "ea4e8a5d5babfc91eda38bd8db3c7bfe64f070648e0f91bff0fad4ffe741183e",
+    "scripts\\NEAR_01_acquire.py": "5deb883f3cee7406daa8005fcec9d76a95a6561259181717df05967eb058b65e",
+    "scripts\\NEAR_02_compare.py": "ed81424632a8e7b6ab7f3a2019c5dfdcc78c4f8d98fa6cc79f8108c8b5a04487",
+    "scripts\\NEAR_03_c1_offset_check.py": "be1db512762afbfb9b8141f2899bcf8d4d6e7453bfbf022d2deec861367cdea0",
+    "scripts\\NEAR_04_sar_compare.py": "a24f26c78a726a8529ae4c99cdbb817c2580087f47d7e5733e718c476e4e107c",
+    "scripts\\NEAR_05_followup_offsets.py": "c998ed62d68631ef4790517e913da8f9252a8354496db82c91a9c1f5f71680d8",
+    "scripts\\NEAR_06_delivery.py": "0d5dd77cf4283b0feb9ab6d2bc2ef049e952f8545e3bef091c1f33f5bb99bc82",
+    "scripts\\NEAR_FETCH_UTIL.py": "a052c380b7a0c41481df0176623a5d99036ca82b5092bbdf83b1da18a1d993d4",
+    "scripts\\replay_frozen_q2_models.py": "5dc75542146768fe947d5aa4869344b61d4ea5f0862a9c3389c75af36184f35c",
+    "scripts\\sensor_semantics.py": "40abf57bf287477f2dec02ca45dd9f806057c487d99f22b90d2d0192954aa73d",
+    "scripts\\verify_model_study.py": "78fe65f7a387923f4611038fc81fe1b0eb8434b981e3f71b5585145e32f2d2d4",
+    "scripts\\verify_structural_stresses.py": "93e9604109c7c11851c99d2853744a1bdf269d1eb0bbd16cf56c38d364408496"
+  },
+  "scope": "No refitting, threshold change, model selection or independent target accuracy"
+}

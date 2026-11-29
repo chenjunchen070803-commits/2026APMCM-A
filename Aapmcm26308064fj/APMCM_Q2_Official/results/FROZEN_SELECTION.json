@@ -1,0 +1,79 @@
+{
+  "map": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "area_estimator": {
+    "name": "Map_hard_regional_affine",
+    "kind": "Map_hard",
+    "params": {
+      "east": [
+        0.9844345188650051,
+        -0.0007311463685239795
+      ],
+      "west": [
+        0.5348154135306328,
+        0.005441798645856771
+      ]
+    }
+  },
+  "base_rf22_development": {
+    "model": "RF22",
+    "phase": "development",
+    "region": "all",
+    "tiles": 110,
+    "threshold": 0.5,
+    "iou": 0.4901314012870085,
+    "f1": 0.6578364845726866,
+    "recall": 0.6533085902296736,
+    "mae_km2": 0.07040753948987877,
+    "RAE": 0.2748768987452168,
+    "median_relative_error": 0.3377963032854678,
+    "small_area_mae_km2": 0.041545461477563425,
+    "fp_km2": 9.360841029097882,
+    "fn_km2": 9.762306982150994,
+    "zero_reference_tiles": 0,
+    "zero_reference_mean_fp_km2": NaN
+  },
+  "selected_development_map": {
+    "model": "Grid_area",
+    "phase": "development",
+    "region": "all",
+    "tiles": 110,
+    "threshold": 0.5166666666666666,
+    "iou": 0.518592966935101,
+    "f1": 0.6829913982569679,
+    "recall": 0.6583025377678947,
+    "mae_km2": 0.06272619492084136,
+    "RAE": 0.2448882897322014,
+    "median_relative_error": 0.2711951348720595,
+    "small_area_mae_km2": 0.025937652961639,
+    "fp_km2": 7.576946147194454,
+    "fn_km2": 9.619703590765138,
+    "zero_reference_tiles": 0,
+    "zero_reference_mean_fp_km2": NaN,
+    "spatial_constraint_met": true
+  },
+  "selected_development_area": {
+    "estimator": "Map_hard_regional_affine",
+    "region": "all",
+    "tiles": 110,
+    "mae_km2": 0.06189796665366247,
+    "RAE": 0.24165481759008817,
+    "median_relative_error": 0.32162262715462797,
+    "small_area_mae_km2": 0.0201889293342702,
+    "signed_bias_km2": -0.04411003959487164
+  },
+  "protocol_sha256": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+  "model_sha256": {
+    "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+    "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+  },
+  "warning": "Development-selected; not independent evidence. Calibrated total is not a changed segmentation boundary."
+}

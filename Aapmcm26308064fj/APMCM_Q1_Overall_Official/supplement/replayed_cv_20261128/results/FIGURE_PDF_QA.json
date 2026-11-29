@@ -1,0 +1,10 @@
+{
+  "appendix_pages": 1,
+  "combined_pages": 8,
+  "minimum_actual_pdf_text_font_pt": 8.308080673217773,
+  "overfull_warnings": false,
+  "visual_check": "Final MATLAB figure visually inspected: only pooled labels annotated to avoid collisions. Final one-page appendix rendered; no clipping or overlap.",
+  "model_outcomes_changed_by_plotting": false,
+  "combined_build_mode": "Full LaTeX source wrapper",
+  "all_eight_headers": "Page i of 8, i=1..8, actual PDF text checked"
+}

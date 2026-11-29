@@ -1,0 +1,49 @@
+{
+  "protocol_id": "Q3_frozen_baseline_model_diagnostics_20261129_v1",
+  "scope": "Recompute fixed GMM and frozen-Q2 diagnostics; all new masks are scenarios, never replacements of baseline or independent flood truth. No parameter optimization, training-label use or source weight changes.",
+  "inputs": {"local_arrays":"APMCM_Q3_Official/results/registration/registered_arrays.npz","canonical":"baseline/canonical_masks.npz","original_change":"APMCM_Q3_Official/results/change/change_arrays.npz","source_model":"APMCM_Q2_Official/results/FROZEN_SELECTION.json"},
+  "gmm": {
+    "k": [2,3,4],"seed":20261128,"n_init":3,"max_iter":300,"reg_covar":0.00001,"covariance_type":"full","threads":2,
+    "features":"3x3 reflect uniform means of linear relative HH/HV DN-power on original20m grid, then10log10. Median/IQR standardization over original SAR-valid ROI; IQR floor0.001. Exact original arithmetic precision retained.",
+    "fit_sample":"Sorted rng.default_rng(20261128).choice of min(100000,nSARvalid) row-major SAR-valid pixels without replacement; one common sample for allk. Save indices/coordinates and hash.",
+    "water_component":"argmin of summed original-log-DN component means over HH+HV; no area/landcover/labels determine the component.",
+    "statistics":"BIC on identical fitting rows, component means/covariances/weights, all posterior component maps, convergence and iterations. BIC is descriptive under spatially correlated pixel sampling, not independent-event precision evidence.",
+    "reference_primary_k":3
+  },
+  "local_masks": {
+    "pre":"Original Jan8 C24=(storageDN2-DN4)/max(DN2+DN4,1e-6)>0; 8-connected component minimum5; common support restricts reported area.",
+    "post":"8-connected min5 on posterior>=0.8 AND original common support AND slope<=10degrees.",
+    "canonical_raw":"post AND NOT pre. Explicitly not legacyD.rawnew(.5posterior/slope15) whose3.0908km2 is a loose diagnostic.",
+    "local":"8-connected min5 of canonical_raw AND prewater-distance>80m AND C24<-.05.",
+    "core":"local AND frozen pre_cdf_hh fused score>0.5166666666666666.",
+    "area":"Every working-grid cell20x20m=.0004km2; original EPSG32649 transform preserved."
+  },
+  "frozen_q2": {
+    "variants":["pre_cdf_hh","pre_linear_hh","pre_cdf_hv"],
+    "model_branches":["p_rf","p_nn","p_fused"],
+    "inference":"Replay existing frozen inference CLI using exactly archived uint8patches+encoding manifests into new model_study outputs. Verify input/manifest/checkpoint hashes and compare archived patch predictions. CPUonly, no new fitting/encoding or threshold selection.",
+    "fusion":"q=RF+(2/7)*(areaNN-RF)=(5RF+2areaNN)/7; fused positive iff q>0.5166666666666666, RF/areaNN positive iff>0.5. Check float32 formula equivalence and threshold masks.",
+    "mosaic":"Original12 overlapping256patches, same origins andmax(Hanning product,.05) positive weights. Common support for all comparisons.",
+    "ablation":"For each encoding and branch record source-positive area, intersection with eachk local mask, and differences relativek3 CDFHHfused canonical core. Source class is not total-water truth.",
+    "CDF_justification":"Evaluate channel/temporal-role/training-cdf provenance and encoding saturation/distribution diagnostics independent of candidate area. No claim CDF-HH is independently best-performing; target label-free marginal matching cannot establish joint/radiometric/semantic transfer validity."
+  },
+  "module_drop_cases":["drop_Q2_screen","drop_buffer","drop_clearland_C24","drop_pre_subtraction","drop_slope","drop_post_and_local_component_filter","drop_SAR_membership"],
+  "module_notes":"All module drops hold prewater baseline and common support fixed, change only the named gate, and recompute downstream min-component filters unless that filter is dropped. Redundancy between pre-subtraction, buffer and clear-land gates is reported rather than interpreted as no scientific role.",
+  "one_factor_scenarios": {
+    "buffer_m":[40,80,120],"posterior":[0.7,0.8,0.9],"slope_deg":[5,10,15],
+    "rule":"Only one factor changes at a time withk3,.8posterior,80mbuffer,10deg slope otherwise fixed; no cross-product search and no best-case selection."
+  },
+  "shift_stress": {
+    "component_m":[40,80,120],"directions":"8cardinal/diagonal directions plus0",
+    "operation":"Integer shift Janprewater,C24 and Janvalid together. Recompute distance and local gates against fixed JulSAR posterior; compare scenario and unshifted local/core only on intersection of original and shifted support. FrozenQ2screen remains fixed.",
+    "interpretation":"Optical-baseline-gate-only stress, not an end-to-end re-encoded network replay, GCP accuracy estimate or confidence interval. Diagonal displacement length is sqrt2 timescomponent."
+  },
+  "spatial_context": {
+    "landcover":"Original shared-grid2025 supplied LULC numeric codes; code5cropland/code7built follow documented existingQ4 mapping. Other code names remain numeric unless source legend explicitly verifies them.",
+    "shoreline":"Distance to Jan8 detectedprewater; bands0-40,40-80,80-120,>120m. Gate-induced patterns are partly mechanical, not validation.",
+    "settlement":"Built code7 footprint and distances0,0-100,100-500,>500m; optionally shared-grid existing modeledpopulation/support. These are context associations, not verified inundation/damage/causal evidence.",
+    "difference_locations":"Export scenario-only/baseline-only row,col,UTM andlonlat pluscontext fields; no per-pixel independent hypothesis tests. Summaries are descriptive area/support accounting."
+  },
+  "outputs":["source_hashes.json","fit_sample.npz","fit_sample.csv","gmm_components.csv","gmm_models.json","gmm_masks.npz","gmm_scenarios.csv","encoding_branch_ablation.csv","module_ablation.csv","one_factor_sensitivity.csv","paired_support_shift.csv","difference_context.csv","difference_locations.csv","scenario_geotiffs/","model_study_bundle.mat","METHODS_EN.tex","FINDINGS_ZH.md","VERIFICATION.json"],
+  "stop_rule":"All specified cases run once, retain adverse results and baseline unchanged. No tuning for smaller/larger area or claims of independently verified accuracy."
+}

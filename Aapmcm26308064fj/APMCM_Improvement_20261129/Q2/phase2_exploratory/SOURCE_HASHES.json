@@ -1,0 +1,17 @@
+{
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\PROTOCOL.json": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\UNCERTAINTY_AMENDMENT.json": "29baa53fe15ed791ff7302de7d0c69424fc4f1aefb51999a172e35ad05e72434",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\run_phase2.py": "735a4ece502aa921df24fda8265b8a3efcf90c2392183f71fb4c1df7c7130ff8",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\run_scalar_study.py": "b7fb58705c5c31c970fe49ee50be9451e15f6b363e36bfb9d0d383c43ea4c5d0",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\FROZEN_SELECTION.json": "59419c203afc7a2f2d9b946508022f8ea7a0f285295030c57bc525791e2ba97b",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\oof_per_tile.csv": "67ebcd0abff551af48cb1f6af561a048cf7a7d7785cc90c555b8a664aaf25c97",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\fusion_fit_scalar_inputs.csv": "eeb93a8ccc8a90332b3e48e9e3433240e1a95663c1d22cf91997f5f55a5ee7a4",
+  "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\PROTOCOL.json": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\results\\FROZEN_SELECTION.json": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\calibration.npz": "c54444a6e18064d32b1aca72967b096564f17b129437dc8c8d2694df01832244",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\development_area_units.csv": "5836bafd94904c04376bc9b635329bbce6c4cb7d16f48211470e891bf2a6df45",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\development_joint_area_draws.npz": "969cb587e8a4823622158e1be283e62e532bebca0b0fa6e291217cd26155fb06",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\historical_area_units.csv": "db58f7dc9a5173b6199c75acbb38884530e452c73f9514c37cf40adda3852d85",
+  "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\historical_joint_area_draws.npz": "3bd5bb52e982d2273a4129cf0d1e4268a99e1a46ab5321d31a9d406c16accb91"
+}

@@ -1,0 +1,13 @@
+code,class_name,reference_year,version
+0,Unclassified / NoData,2021,v200
+10,Tree cover,2021,v200
+20,Shrubland,2021,v200
+30,Grassland,2021,v200
+40,Cropland,2021,v200
+50,Built-up,2021,v200
+60,Bare / sparse vegetation,2021,v200
+70,Snow and ice,2021,v200
+80,Permanent water,2021,v200
+90,Herbaceous wetland,2021,v200
+95,Mangroves,2021,v200
+100,Moss and lichen,2021,v200

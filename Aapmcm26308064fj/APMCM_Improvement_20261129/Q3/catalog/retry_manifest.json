@@ -1,0 +1,80 @@
+[
+  {
+    "name": "asf_grd_near",
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?processingLevel=GRD_HD&bbox=109.22%2C22.88%2C109.3%2C22.99&start=2026-07-06T00%3A00%3A00Z&end=2026-07-09T23%3A59%3A59Z&output=geojson&maxResults=250",
+    "utc": "2026-11-28T19:41:11.283786+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 55,
+    "sha256": "0e48e00525b7d02b53a0cbade537868bcc0fb3450f5131a9591516e37d3cb181",
+    "pagination_links": []
+  },
+  {
+    "name": "asf_grd_wide",
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?processingLevel=GRD_HD&bbox=109.22%2C22.88%2C109.3%2C22.99&start=2026-06-15T00%3A00%3A00Z&end=2026-07-14T23%3A59%3A59Z&output=geojson&maxResults=250",
+    "utc": "2026-11-28T19:41:12.116959+00:00",
+    "status": 502,
+    "error": "HTTP Error 502: Bad Gateway",
+    "error_body": "{\"message\": \"Internal server error\"}"
+  },
+  {
+    "name": "cmr_HLSL30",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=HLSL30&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+    "utc": "2026-11-28T19:41:12.725621+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 310,
+    "sha256": "f9090d7b84a456c9f892de2aca7f393610b0de928748953eb773d04abb57b657",
+    "pagination_links": []
+  },
+  {
+    "name": "cmr_HLSS30",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=HLSS30&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+    "utc": "2026-11-28T19:41:13.735352+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 310,
+    "sha256": "fc890b848d311a265fc98476d99511e61c6f7c83555a28a23098b6e6ad166b12",
+    "pagination_links": []
+  },
+  {
+    "name": "cmr_MCDWD_L3_NRT",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=MCDWD_L3_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+    "utc": "2026-11-28T19:41:14.704422+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 316,
+    "sha256": "ae2784b4aefd8a7eb6d1fd9f651fe10ccdd05384c15d378e4f736aaf7a8387f1",
+    "pagination_links": []
+  },
+  {
+    "name": "cmr_MCDWD_L3_F2_NRT",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=MCDWD_L3_F2_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+    "utc": "2026-11-28T19:41:15.406224+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 319,
+    "sha256": "72f83371823887fc479287930bdad58c76a4a10c09e022a56a4e9b6612982cf0",
+    "pagination_links": []
+  },
+  {
+    "name": "cmr_VCDWD_L3_NRT",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VCDWD_L3_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+    "utc": "2026-11-28T19:41:16.399029+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 316,
+    "sha256": "f3ce58ea825f360752fc7b5e6ce6841be02a05f60b5132e92c04298af614f96f",
+    "pagination_links": []
+  },
+  {
+    "name": "asf_all_s1_levels_near",
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?platform=Sentinel-1&bbox=109.22%2C22.88%2C109.30%2C22.99&start=2026-07-06T00%3A00%3A00Z&end=2026-07-09T23%3A59%3A59Z&output=geojson&maxResults=250",
+    "utc": "2026-11-28T19:41:17.297988+00:00",
+    "status": 200,
+    "count": 0,
+    "bytes": 55,
+    "sha256": "0e48e00525b7d02b53a0cbade537868bcc0fb3450f5131a9591516e37d3cb181",
+    "pagination_links": []
+  }
+]

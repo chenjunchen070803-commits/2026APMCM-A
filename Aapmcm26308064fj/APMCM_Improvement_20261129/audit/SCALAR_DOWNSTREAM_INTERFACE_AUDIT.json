@@ -1,0 +1,244 @@
+{
+  "status": "NUMERICALLY_SEPARATE_IF_FROZEN_MAP_AND_GEOGRAPHIC_ARTIFACTS_ARE_PRESERVED",
+  "code_evidence": [
+    {
+      "file": "APMCM_Q2_Official/python/predict_q2_npz.py",
+      "sha256": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577",
+      "key_lines": [
+        {
+          "line": 22,
+          "text": " ids=D['ids'] if 'ids' in D else np.arange(len(x));frozen=json.loads((ROOT/'results/FROZEN_SELECTION.json').read_text(encoding='utf-8'));config=frozen['map'];assert config['branch'] in ['ordinary','area']"
+        },
+        {
+          "line": 34,
+          "text": " R=np.stack(R);N=np.stack(N);Q=R+config['alpha']*(N-R)"
+        },
+        {
+          "line": 35,
+          "text": " np.savez_compressed(path,ids=ids,valid=v,p_rf=R,p_nn=N,p_fused=Q,hard_rf=(R>.5)&v,hard_nn=(N>.5)&v,hard_fused=(Q>config['threshold'])&v,branch_disagreement=abs(R-N))"
+        },
+        {
+          "line": 36,
+          "text": " record=dict(input_file=str(Path(a.input).resolve()),input_sha256=sha(a.input),encoding=manifest,encoding_sha256=sha(a.encoding_json),frozen_selection_sha256=sha(ROOT/'results/FROZEN_SELECTION.json'),model_sha256=frozen['model_sha256'],fusion=config,network_mean=mu.tolist(),network_std=sd.tolist(),patches=len(x),seconds=time.monotonic()-start,regional_area_calibration_applied=False,absolute_coregistration_status=absolute_status,local_validity='Unproven under sensor, quantization and acquisition-date shift. Common grid is not GCP validation. Output is a transfer score, not verified new inundation.')"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q2_Official/python/run_q2.py",
+      "sha256": "f512874960ede73cf69d7fe2a235373dd0afef3186c6ba0d2c81790924efac93",
+      "key_lines": [
+        {
+          "line": 118,
+          "text": " js(ROOT/'data/EXPERIMENT_PROTOCOL.json',protocol)"
+        },
+        {
+          "line": 146,
+          "text": " frozen=dict(map=selected,area_estimator=estimator,base_rf22_development=base.to_dict(),selected_development_map=winner.to_dict(),selected_development_area=best.to_dict(),protocol_sha256=sha(ROOT/'data/EXPERIMENT_PROTOCOL.json'),model_sha256=dict(rf=sha(RF_FILE),ordinary=sha(NET_FILES[0]),area=sha(NET_FILES[1])),warning='Development-selected; not independent evidence. Calibrated total is not a changed segmentation boundary.')"
+        },
+        {
+          "line": 174,
+          "text": " config=frozen['map'];q=D['rf']+config['alpha']*(D[config['branch']]-D['rf']);hard,reference,support=areas(D,q,config['threshold']);prob=(D['w'][:,:,None]*q*D['v']).sum((1,2));e=frozen['area_estimator']"
+        },
+        {
+          "line": 184,
+          "text": " roles=pd.read_csv(ROOT/'data/calibration_roles.csv');assert np.array_equal(roles.id,C['ids']);mask=roles.role.to_numpy()=='residual_only';blocks=roles.spatial_block.to_numpy();protocol=json.loads((ROOT/'data/EXPERIMENT_PROTOCOL.json').read_text(encoding='utf-8'));at=np.asarray(protocol['area_thresholds_km2']);rt=np.asarray(protocol['fraction_thresholds'])"
+        },
+        {
+          "line": 185,
+          "text": " t0,s0=metrics(H,H['rf'],.5,'RF22','historical_inspected');t1,s1=metrics(H,q,frozen['map']['threshold'],frozen['map']['model'],'historical_inspected');pd.concat([t0,t1],ignore_index=True).to_csv(ROOT/'data/historical_per_tile.csv',index=False);pd.concat([s0,s1],ignore_index=True).to_csv(ROOT/'data/historical_summary.csv',index=False)"
+        },
+        {
+          "line": 194,
+          "text": " checks={};protocol=json.loads((ROOT/'data/EXPERIMENT_PROTOCOL.json').read_text(encoding='utf-8'));frozen=json.loads((ROOT/'results/FROZEN_SELECTION.json').read_text(encoding='utf-8'))"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "sha256": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5",
+      "key_lines": [
+        {
+          "line": 40,
+          "text": "        fusedwater=export['p_fused_water'];evidence=np.zeros((H,W),np.uint8);evidence[D['newcentral'].astype(bool)&common&~fusedwater]=2;evidence[D['newcentral'].astype(bool)&fusedwater]=1;evidence[D['newcentral'].astype(bool)&~common]=3"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "sha256": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a",
+      "key_lines": [
+        {
+          "line": 8,
+          "text": "main=D['newcentral'].astype(bool)&Q['p_fused_water'].astype(bool)"
+        },
+        {
+          "line": 9,
+          "text": "lower=D['newlower'].astype(bool)&Q['p_fused_water'].astype(bool)"
+        },
+        {
+          "line": 21,
+          "text": "reason=np.zeros(main.shape,np.uint8);reason[D['rawnew'].astype(bool)&~D['newcentral'].astype(bool)]=1;reason[D['newcentral'].astype(bool)&Q['valid'].astype(bool)&~Q['p_fused_water'].astype(bool)]=2;reason[D['newcentral'].astype(bool)&~Q['valid'].astype(bool)]=3"
+        },
+        {
+          "line": 25,
+          "text": "shutil.copy2(OUT/'q3_newwater_main.tif',OUT/'primary_core.tif')"
+        },
+        {
+          "line": 26,
+          "text": "area=.0004;manifest=dict(version='Q3_REAL_PREOPT_CONSENSUS_v2',primary='q3_newwater_main.tif',primary_alias='primary_core.tif',crs='EPSG:32649',resolution_m=20,shape=list(main.shape),primary_area_km2=float(main.sum()*area),consensus_lower_area_km2=float(lower.sum()*area),local_area_km2={k:float(D[key].sum()*area) for k,key in [('lower','newlower'),('central','newcentral'),('upper','newupper')]},dates={'baseline':'2026-01-08','sar_event_observation':'2026-07-07','optical_model_input':'2026-01-08','followup_context':'2026-07-13'},roi_wgs84=[109.22,22.88,109.30,22.99],roi_area_km2=float(D['roi'].sum()*area),valid_local_km2=float(D['common'].sum()*area),valid_model_km2=float(Q['valid'].sum()*area),main_rule='Q2 improved RF/area-UNet frozen fusion preOpt CDF-HH model-positive score>.5166667 AND local conservative newly observed water core',q2_alpha=2/7,q2_threshold=.5166666666666666,target_training='none; label-free CDF encoder only',probability_semantics='Q2 source-domain score and local uncalibrated memberships; not calibrated target flood probabilities',classification_semantics={'0':'uncertain/excluded classification, not universally missing observations','1':'dry','2':'persistent local water','3':'main consensus candidate','4':'retreat'},uncertainty_reason={'0':'none','1':'boundary/terrain/core screen','2':'model disagreement','3':'main pre-optical/post-SAR model input unavailable'},causal_scope='Newly observed open-water candidates relative to January baseline; flood attribution, seasonality, canopy and dam operations not independently resolved',transfer_semantics='Q2 output is source model-positive class, not total water; Jan8 pre-optical andJul7 post-SAR preserve source temporal roles; seasonal/coding/scale shift prohibit direct target accuracy claims',source_metadata=['../change/metadata.json','../q2_transfer/pre_cdf_hh_predictions.json','../q2_transfer/transfer_comparison.csv'],files={})"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q4_Official/python/assess_flood.py",
+      "sha256": "865db5383c0409ce56a4d99e43d8cdaa3bbe24148998507c96919ddf561ed5cf",
+      "key_lines": [
+        {
+          "line": 23,
+          "text": " with rasterio.open(final/'primary_core.tif') as d:new=(d.read(1)>0)&roi"
+        },
+        {
+          "line": 37,
+          "text": " T=pd.DataFrame(records).drop(columns=['Index'],errors='ignore');protocol=json.loads((ROOT.parent/'APMCM_Q2_Official/data/EXPERIMENT_PROTOCOL.json').read_text('utf8'));thresholds=np.array(protocol['fraction_thresholds']);T['relative_extent_level']=1+np.sum(T.new_fraction_observed.to_numpy()[:,None]>=thresholds,axis=1);eligible=T.assessed.to_numpy();T['hazard']=0.;T['exposure']=0.;T['vulnerability']=0.;T['priority']=np.nan;T['entropy_priority']=np.nan"
+        },
+        {
+          "line": 67,
+          "text": " S['assessment_score']=[float(np.sum(priority_map[(sector==j)&new]*P[(sector==j)&new])/max(P[(sector==j)&new].sum(),1e-12)) for j in range(1,9)];S['priority']=1+2*S.assessment_score;S.to_csv(OUT/'rescue_sectors.csv',index=False)"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q4_Official/python/build_report_tables.py",
+      "sha256": "71d192bf47e31b12a529ad654bc9733438fe0d27cb4b492900b844b6e206e4fa",
+      "key_lines": [
+        {
+          "line": 29,
+          "text": " for p in [R.parent/'APMCM_Q3_Official/results/final/metadata.json',R.parent/'APMCM_Q3_Official/results/final/primary_core.tif',R.parent/'shared_external/worldpop/worldpop_2025_hengzhou_100m.tif',R.parent/'APMCM_Q2_Official/data/EXPERIMENT_PROTOCOL.json']:inputs[str(p)]=hashlib.sha256(p.read_bytes()).hexdigest()"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q5_Official/python/prepare_network.py",
+      "sha256": "3cc1d8005b7a22567076e3ab0d21774aeeacb86868541b39a0bfe58f2d584d17",
+      "key_lines": [
+        {
+          "line": 11,
+          "text": " S=pd.read_csv(Q4/'results/rescue_sectors.csv');lines=[];roi=shape(json.loads((Q4/'data/study_aoi_utm49.geojson').read_text('utf8'))['features'][0]['geometry']);domain=roi.buffer(5000)"
+        },
+        {
+          "line": 36,
+          "text": " R=pd.DataFrame(rows);R.to_csv(O/'transport_routes.csv',index=False);pd.DataFrame(routes).to_csv(O/'route_vertices.csv',index=False);S.to_csv(ROOT/'data/demand_sectors.csv',index=False)"
+        }
+      ]
+    },
+    {
+      "file": "APMCM_Q5_Official/python/run_rescue.py",
+      "sha256": "ee3734c58cdf60208c0c482b39447116c30d32705669dcbe145afcf45b3d3eb5",
+      "key_lines": [
+        {
+          "line": 11,
+          "text": "S=pd.read_csv(ROOT/'data/demand_sectors.csv');R=pd.read_csv(O/'transport_routes.csv');COST=R.pivot(index='supplier',columns='zone',values='unit_cost').to_numpy();LEAD=R.pivot(index='supplier',columns='zone',values='lead_periods').to_numpy().astype(int);ctl.COST=COST"
+        },
+        {
+          "line": 12,
+          "text": "BASE=.25*S.exposed_people_central.to_numpy();PRIOR=.25*S[['exposed_people_lower','exposed_people_central','exposed_people_upper']].to_numpy().T;WEIGHT=S.priority.to_numpy();SHAPE=np.array([.7,.85,1.,1.1,1.15,1.2,1.15,1.1,1.,.95,.9,.9]);TOTAL=BASE.sum()*SHAPE.sum();I0=np.array([.08,.08])*TOTAL;S0=BASE*.12;REPL=np.zeros((T,M));REPL[[2,5,8],:]=TOTAL*.55/6;SHIP=np.array([.07,.07])*TOTAL;CAP=np.ones((T,M,J))*TOTAL*.07;BUDGET=float(TOTAL*.65*np.quantile(COST,.65));PI=np.array([.25,.5,.25])"
+        },
+        {
+          "line": 61,
+          "text": " protocol=dict(seed=SEED,period_hours=6,periods=T,horizon=5,scenario_weights=PI.tolist(),alpha=.8,gamma=.6,risk=.35,demand_rations_per_exposed_person_per_period=.25,temporal_shape=SHAPE.tolist(),baseline_demand_total=TOTAL,initial_depot_stock=I0.tolist(),initial_local_stock=S0.tolist(),replenishment=REPL.tolist(),dispatch_capacity=SHIP.tolist(),budget=BUDGET,cost='assumed 1 + mapped-road and last-mile km per ration',demand_semantics='Simulated relief requirements driven by Q4 modeled population on Jan-to-Jul newly observed water candidates; not observed evacuation counts',information_timing='dispatch before current demand; previous period demand available with feedback_lag=1; current supply/capacity observed at dispatch',future_dispatch='shared across scenarios; scenario-specific local issue',training='no learning or tuning on simulator evaluation seeds',main_seeds=list(range(301,325)),sensitivity_seeds=list(range(201,207)),source_sectors_sha256=hashlib.sha256((ROOT/'data/demand_sectors.csv').read_bytes()).hexdigest())"
+        }
+      ]
+    }
+  ],
+  "protected_hash_checks": [
+    {
+      "file": "APMCM_Q2_Official/results/FROZEN_SELECTION.json",
+      "expected": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+      "current": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q2_Official/data/calibration_roles.csv",
+      "expected": "3fee347b67c81e1e98d13325f180d08e6449a8f808b6e936de8b20cbfea7233d",
+      "current": "3fee347b67c81e1e98d13325f180d08e6449a8f808b6e936de8b20cbfea7233d",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q2_Official/python/predict_q2_npz.py",
+      "expected": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577",
+      "current": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "expected": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5",
+      "current": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "expected": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a",
+      "current": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "expected": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+      "current": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "expected": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+      "current": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "expected": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c",
+      "current": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "expected": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f",
+      "current": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "expected": "97c358272ae9a02e027120ccb3f589e7420a20b0960a608621e846f5a51f4925",
+      "current": "97c358272ae9a02e027120ccb3f589e7420a20b0960a608621e846f5a51f4925",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "expected": "0ab16ddfd93ec0a7da7313f2418b2213575e7574bad4c89efb4e2236f0288989",
+      "current": "0ab16ddfd93ec0a7da7313f2418b2213575e7574bad4c89efb4e2236f0288989",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q5_Official/data/demand_sectors.csv",
+      "expected": "cd3c422373b8d4db523bda4a19b625367fd62549fa7d48429659373ff0b40fcc",
+      "current": "cd3c422373b8d4db523bda4a19b625367fd62549fa7d48429659373ff0b40fcc",
+      "equal": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "expected": "5ffbc92b022cb8b6ba15634239669b6eca731717bf18266256ff8d231cc80fbf",
+      "current": "5ffbc92b022cb8b6ba15634239669b6eca731717bf18266256ff8d231cc80fbf",
+      "equal": true
+    }
+  ],
+  "conclusion": "New Q2 scalar totals may be evaluated in a separate sidecar without rerunning or changing Q3 pixel fusion or Q4/Q5 geographic inputs. This is an implementation dependency conclusion, not a claim that arbitrary file edits preserve provenance.",
+  "provenance_caution": "predict_q2_npz reads frozen map/model fields but records the SHA of the whole old FROZEN_SELECTION.json. Never replace that file in place with a scalar-only update.",
+  "affected_outputs": [
+    "Q2 calibrated scalar totals, Bias/MAE/RAE, grade points and residual envelopes if explicitly recomputed"
+  ],
+  "unaffected_outputs_when_inputs_frozen": [
+    "source RF/NN probabilities and binary masks",
+    "Q3 physical/model consensus rasters",
+    "Q4 mask/population overlays and priorities",
+    "Q5 demand-sector values and frozen policy results"
+  ]
+}

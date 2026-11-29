@@ -1,0 +1,534 @@
+{
+  "protocol_sha256": "bb5b2a34800896733e84c193060a987aac0a54a8ead98ab00e07117f47e0a4a5",
+  "original_product_metadata": [
+    {
+      "role": "before",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+      "shape": [
+        6179,
+        6000
+      ],
+      "count": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": null,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -63.9999999,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "units": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "colorinterp": [
+        "red",
+        "green",
+        "blue",
+        "undefined"
+      ],
+      "nodata": null,
+      "rpc_present": true,
+      "product_fields": {
+        "SatelliteID": "CB04A",
+        "SensorID": "MUX",
+        "ProductLevel": "LEVEL1A",
+        "Bands": "4",
+        "ImageGSD": "",
+        "WidthInPixels": "6000",
+        "HeightInPixels": "6179",
+        "WidthInMeters": "6000",
+        "HeightInMeters": "6179",
+        "CloudPercent": "0",
+        "UsedGCPNo": "0",
+        "StartTime": "2026-01-08 11:06:14",
+        "EndTime": "2026-01-08 11:06:33",
+        "RadiometricMethod": "",
+        "GainMode": "2,2,2,2",
+        "IntegrationLevel": "1,1,1,1"
+      }
+    },
+    {
+      "role": "after",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+      "shape": [
+        4670,
+        6000
+      ],
+      "count": 4,
+      "dtypes": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "crs": null,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -63.9999999,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "units": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "colorinterp": [
+        "red",
+        "green",
+        "blue",
+        "undefined"
+      ],
+      "nodata": null,
+      "rpc_present": true,
+      "product_fields": {
+        "SatelliteID": "CB04A",
+        "SensorID": "MUX",
+        "ProductLevel": "LEVEL1A",
+        "Bands": "4",
+        "ImageGSD": "",
+        "WidthInPixels": "6000",
+        "HeightInPixels": "4670",
+        "WidthInMeters": "6000",
+        "HeightInMeters": "4670",
+        "CloudPercent": "1",
+        "UsedGCPNo": "0",
+        "StartTime": "2026-07-13 10:57:35",
+        "EndTime": "2026-07-13 10:57:50",
+        "RadiometricMethod": "",
+        "GainMode": "2,2,2,2",
+        "IntegrationLevel": "1,1,1,1"
+      }
+    },
+    {
+      "role": "sar_HH",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HH_L20001476793.tiff",
+      "shape": [
+        29148,
+        26790
+      ],
+      "count": 1,
+      "dtypes": [
+        "uint16"
+      ],
+      "crs": "PROJCS[\"Projection Name = UTMUnits = Meter\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"unnamed\",6378252.30232239,298.262556170899],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",23.2485631988805],PARAMETER[\"central_meridian\",109.636082498532],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",400000],PARAMETER[\"false_northing\",100000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        5.0,
+        0.0,
+        330683.8180893484,
+        0.0,
+        -5.0,
+        172348.4756630127,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": null,
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "units": [
+        null
+      ],
+      "XML_parameters": {
+        "QualifyValue": 11156.106445,
+        "CalibrationConst": 33.0899
+      },
+      "XML_product_level": "LEVEL2A",
+      "XML_product_type": "GEC",
+      "XML_resolution_m": "10.0",
+      "XML_pixel_spacing": [
+        "5.000000",
+        "5.000000"
+      ],
+      "XML_radiometric_model": "0",
+      "XML_suppression": "0"
+    },
+    {
+      "role": "sar_HV",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HV_L20001476793.tiff",
+      "shape": [
+        29148,
+        26790
+      ],
+      "count": 1,
+      "dtypes": [
+        "uint16"
+      ],
+      "crs": "PROJCS[\"Projection Name = UTMUnits = Meter\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"unnamed\",6378252.30232239,298.262556170899],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",23.2485631988805],PARAMETER[\"central_meridian\",109.636082498532],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",400000],PARAMETER[\"false_northing\",100000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        5.0,
+        0.0,
+        330683.8180893484,
+        0.0,
+        -5.0,
+        172348.4756630127,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": null,
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "units": [
+        null
+      ],
+      "XML_parameters": {
+        "QualifyValue": 1291.74292,
+        "CalibrationConst": 32.2114
+      },
+      "XML_product_level": "LEVEL2A",
+      "XML_product_type": "GEC",
+      "XML_resolution_m": "10.0",
+      "XML_pixel_spacing": [
+        "5.000000",
+        "5.000000"
+      ],
+      "XML_radiometric_model": "0",
+      "XML_suppression": "0"
+    }
+  ],
+  "RPC_diagnostic": [
+    {
+      "role": "before",
+      "diagnostic_easting_m": 321000.0,
+      "diagnostic_northing_m": 2537000.0,
+      "RPC_elevation_m": 100.0,
+      "ground20m_native_pixel_deltas": [
+        [
+          -0.20866827738700522,
+          1.212542201060387
+        ],
+        [
+          -0.946075165260936,
+          -0.27024292670785144
+        ]
+      ],
+      "approx_native_GSD_m": [
+        16.255322722875885,
+        20.326951468222095
+      ],
+      "height_offsets_m": [
+        -30.0,
+        0.0,
+        30.0,
+        100.0
+      ],
+      "RPC_height_response_ground_displacements_m": [
+        [
+          0.5871235783865412,
+          -0.13551617733577725
+        ],
+        [
+          0.0,
+          -0.0
+        ],
+        [
+          -0.5871798387962736,
+          0.13552853582505614
+        ],
+        [
+          -1.9574849651647452,
+          0.45180985685349084
+        ]
+      ],
+      "caveat": "Local RPC derivatives; no verified DEM vertical error distribution or absolute ground control. RPC height datum is not specified in these sidecars."
+    },
+    {
+      "role": "after",
+      "diagnostic_easting_m": 321000.0,
+      "diagnostic_northing_m": 2537000.0,
+      "RPC_elevation_m": 100.0,
+      "ground20m_native_pixel_deltas": [
+        [
+          -0.21197505463533162,
+          1.2115439588505978
+        ],
+        [
+          -0.9450057691719849,
+          -0.27465106188265054
+        ]
+      ],
+      "approx_native_GSD_m": [
+        16.26084948620103,
+        20.322966870189237
+      ],
+      "height_offsets_m": [
+        -30.0,
+        0.0,
+        30.0,
+        100.0
+      ],
+      "RPC_height_response_ground_displacements_m": [
+        [
+          1.4194030383049392,
+          -0.28048036652225605
+        ],
+        [
+          0.0,
+          -0.0
+        ],
+        [
+          -1.419537959368419,
+          0.2805109862620604
+        ],
+        [
+          -4.73231799944781,
+          0.9351557219995875
+        ]
+      ],
+      "caveat": "Local RPC derivatives; no verified DEM vertical error distribution or absolute ground control. RPC height datum is not specified in these sidecars."
+    }
+  ],
+  "SAR_quantization_parameters": {
+    "HH": {
+      "QualifyValue": 11156.106445,
+      "CalibrationConst": 33.0899
+    },
+    "HV": {
+      "QualifyValue": 1291.74292,
+      "CalibrationConst": 32.2114
+    }
+  },
+  "SAR_DN_diagnostics": [
+    {
+      "pol": "HH",
+      "AOI_native_samples": 4252770,
+      "DN0_samples": 0,
+      "DN65535_samples": 0,
+      "DNvalid_quantiles": [
+        3.0,
+        19.0,
+        96.0,
+        357.0,
+        19913.0
+      ],
+      "assumed_amplitude_scale_dB": -48.4691130873839,
+      "formula_status": "Conditional amplitude/65535 convention only; not verified as the GF3B LEVEL2A provider calibration formula."
+    },
+    {
+      "pol": "HV",
+      "AOI_native_samples": 4252770,
+      "DN0_samples": 0,
+      "DN65535_samples": 0,
+      "DNvalid_quantiles": [
+        10.0,
+        74.0,
+        374.0,
+        1145.0,
+        41593.0
+      ],
+      "assumed_amplitude_scale_dB": -66.31734427789289,
+      "formula_status": "Conditional amplitude/65535 convention only; not verified as the GF3B LEVEL2A provider calibration formula."
+    }
+  ],
+  "confirmed": "MUX four uint8 stored channels withRPC/noCRS;GF3B16bit detectedGEC geocoded HH/HV with5m sample and10mnominal resolution. Local metadata lacks an explicit amplitude-versus-power unit descriptor or full calibration equation.",
+  "unconfirmed": [
+    "MUX storage1..4 tosensorB5..8 is an assumption; official sensors haveB/G/R/NIR butlocalXMLdoesnotmapthem.",
+    "MUX productXMLCloudPercent0 doesnot establish absence ofpixelcloud/shadow.",
+    "GF3B LEVEL2A cannot inherit anSLC32767 divisor or detected65535/amplitude calibration solely byanalogy.",
+    "XMLRadiometricModel0/CalibrationConst do not bythemselves establish sigma0units.",
+    "RPCDEMheightdatum andindependentabsoluteSARopticalaccuracy remainunverified."
+  ],
+  "additive_calibration_invariance": {
+    "assumed_dB_offsets": [
+      -48.4691130873839,
+      -66.31734427789289
+    ],
+    "maximum_standardized_feature_difference": 0.0,
+    "CDF_rank_identity": true,
+    "scope": "Any positiveperchannelconstantgain of presumedpower changes logfeatures byconstant, cancelsmedianIQR andrankCDF;doesnotjustifyphysicalcalibration."
+  },
+  "DN_exponent_sensitivity": [
+    {
+      "DN_exponent": 2,
+      "interpretation": "assumed amplitude ->DN-squared power proxy",
+      "post_km2": 2.9932000000000003,
+      "local_km2": 1.3804,
+      "frozen_model_intersection_km2": 1.222,
+      "fixed_GMM_BIC": 426331.36071318155,
+      "water_component": 1,
+      "means_in_feature_units": [
+        [
+          40.735032063093755,
+          52.78252871036843
+        ],
+        [
+          38.41896371768806,
+          49.67296324318039
+        ],
+        [
+          45.339509540866594,
+          52.8008185824046
+        ]
+      ],
+      "max_probability_difference_vs_saved_original": 0.0,
+      "semantics": "Sensitivity only; no target labels or calibration interpretation selected by overlap."
+    },
+    {
+      "DN_exponent": 1,
+      "interpretation": "assumed intensity ->linearDN power proxy",
+      "post_km2": 4.8348,
+      "local_km2": 2.504,
+      "frozen_model_intersection_km2": 1.7988000000000002,
+      "fixed_GMM_BIC": 408447.66826044477,
+      "water_component": 2,
+      "means_in_feature_units": [
+        [
+          21.173230414528685,
+          25.867507011478114
+        ],
+        [
+          20.018346789761026,
+          26.19642260651066
+        ],
+        [
+          18.818614597228436,
+          23.70885312592043
+        ]
+      ],
+      "max_probability_difference_vs_saved_original": 1.0,
+      "semantics": "Sensitivity only; no target labels or calibration interpretation selected by overlap."
+    }
+  ],
+  "reason_map_audit": {
+    "old_flagged_km2": 1.8688,
+    "central_unresolved_km2": 0.3884,
+    "excess_old_flagged_km2": 1.4804000000000002,
+    "old_rawnew_km2": 3.0908,
+    "central_rawnew_km2": 1.6104,
+    "central_reason_union_exact": true,
+    "old_excess_overlap_with_central_otherclasses": {
+      "0": 0.0,
+      "1": 1.4804000000000002,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "Q4_interface": "Q4 uses class0/common for unknown exposure and sector demand. It also reads reason for uncertainty_support.csv: reason-specific area/population intersect class0 and remain correct; auxiliary all_reason_area_km2 includes the loose extra flags. Original Q4 inputs remain unchanged."
+  },
+  "source_files": [
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.xml",
+      "bytes": 3409,
+      "sha256": "12a803fa88c053729ade4227273ee562297f541992cae8db0d4b44e2fe4c47f1"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\order.xml",
+      "bytes": 2761,
+      "sha256": "80c56d81ea4d64682adb3e9a0ac09d3940dbf8184b29e4dfb813f1a9979c8239"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.rpb",
+      "bytes": 2716,
+      "sha256": "28bfcb901a8f7db0328d8d53612a5131f960744b456b09e23e6c5b3a0d32724e"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+      "bytes": 148395300,
+      "sha256_status": "Large unchanged source TIFF; header read only. Original intake hash available."
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.xml",
+      "bytes": 3405,
+      "sha256": "b27732b17511cd7e63212012f031011c760f6f0c41856abcedc7bfaf4dda2354"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\order.xml",
+      "bytes": 2762,
+      "sha256": "92942cd5b24ffb6456405a447abed10977adc5555f6bd3a04a30c77024e64b0d"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.rpb",
+      "bytes": 2715,
+      "sha256": "aa0ae59cb63c393db3be6ce43c9ddbb6e8e46673398717e210c6d7f9ef6aa954"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+      "bytes": 112155156,
+      "sha256_status": "Large unchanged source TIFF; header read only. Original intake hash available."
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.meta.xml",
+      "bytes": 94991,
+      "sha256": "04e51602a48dcc668dd860f39ce8623b6e244048ffed1acc4047aecb9fd276b2"
+    },
+    {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.incidence.xml",
+      "bytes": 666168,
+      "sha256": "d768392ff593dffd912563dff1a3f08badab5b2a50417db77f1ffafaec7370c1"
+    }
+  ],
+  "source_unchanged_checks": {
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\primary_core.tif": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\baseline\\canonical_masks.npz": "e0c9eb4ed148a017c052cf5b6b305dc3c696e30bb66f1a1ee552af0189589356"
+  }
+}

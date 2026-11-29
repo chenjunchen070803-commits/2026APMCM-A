@@ -1,0 +1,185 @@
+{
+  "experiment": "NEW train-only coordinate-column thirds CV 20261128",
+  "old_stage7_cv_reproduced": false,
+  "old_cv_result_kept": {
+    "path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/data/spatial_cv_summary.csv",
+    "sha256": "982fda2099d920cf9475c5764e77aa331142dc1c1e182d8fde8a791bf83ed217"
+  },
+  "protocol": "results/protocol.json",
+  "actual_run": "run.log",
+  "completion": "results/COMPLETE.json",
+  "independent_audit": "results/INDEPENDENT_AUDIT.json",
+  "new_forest_files": [
+    {
+      "path": "results/models/fold0_RF22.joblib",
+      "sha256": "8945ada61756771efc258668bb3a504d2059255faecc2168c4b9f9ca7a02f56e"
+    },
+    {
+      "path": "results/models/fold0_RF7.joblib",
+      "sha256": "63b310d79f35936e230f3a276c1ce6323baa4f8b28f45a6134e9361d8bef9a4c"
+    },
+    {
+      "path": "results/models/fold1_RF22.joblib",
+      "sha256": "87fd540a98c8ab3ccd75cb25828645a8758c22feeaafce2e02d25f0050821ff6"
+    },
+    {
+      "path": "results/models/fold1_RF7.joblib",
+      "sha256": "36528d444672b4339ee5862aab99e9dd9c9633b6ad21474a9523f5f73a0e633e"
+    },
+    {
+      "path": "results/models/fold2_RF22.joblib",
+      "sha256": "bd7221ac1368f382adf040721536c8afcdeaf4d721cee6de12e93d038d3d0cf9"
+    },
+    {
+      "path": "results/models/fold2_RF7.joblib",
+      "sha256": "0b5e7dd6c3bac05c876f3a7fa160ea176cefcc8bcc18270feff07902a1f30104"
+    }
+  ],
+  "files": [
+    {
+      "path": "run_cv.py",
+      "sha256": "0b5afc3e5aa650e117ce1de9091b52de6cbe85a10c84af5784e7c7e204b5b771",
+      "role": "New train-only buffered RF7/RF22 fold training and held-out evaluation",
+      "local_dependencies": [
+        "q2_models.py",
+        "spatial_split.csv"
+      ],
+      "external_dependencies": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "joblib",
+        "tifffile",
+        "torch"
+      ]
+    },
+    {
+      "path": "q2_models.py",
+      "sha256": "4610d64a462e48a8ee165f759ece42ee032d70c748423aa3b8988b6ba98b8727",
+      "role": "Byte-identical Q2 feature definitions; only make_features used",
+      "local_dependencies": [],
+      "external_dependencies": [
+        "numpy",
+        "scipy",
+        "torch"
+      ],
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q2_Official/python/q2_models.py"
+    },
+    {
+      "path": "audit_cv.py",
+      "sha256": "b8231e0cac6a8a3ed48f83586de2907c10df5e0a55ad849168b15e0208680eea",
+      "role": "Independent geometry/sampling/accounting and saved-model replay checks",
+      "local_dependencies": [
+        "q2_models.py",
+        "results/"
+      ],
+      "external_dependencies": [
+        "numpy",
+        "pandas",
+        "tifffile",
+        "joblib",
+        "torch"
+      ]
+    },
+    {
+      "path": "PLOT_REPLAYED_CV.m",
+      "sha256": "f1e199f90d3f9cab95e511745b4d034e10b165c1612e9d41f1d4e147a67bea36",
+      "role": "One native MATLAB supplemental results figure",
+      "local_dependencies": [
+        "results/summary.csv"
+      ],
+      "external_dependencies": [
+        "MATLAB R2024a"
+      ]
+    },
+    {
+      "path": "BUILD_REPLAY.ps1",
+      "sha256": "b4063931a15d496af815cbd68a2f62d5e06d56e68dbc2c665503c667bf99262b",
+      "role": "MATLAB, temporary TEXINPUTS, two-pass appendix compile and original-PDF-preserving assembly",
+      "local_dependencies": [
+        "PLOT_REPLAYED_CV.m",
+        "appendix_main.tex",
+        "build_full_q1.py"
+      ],
+      "external_dependencies": [
+        "PowerShell",
+        "pdflatex",
+        "MATLAB",
+        "system Python PyMuPDF"
+      ]
+    },
+    {
+      "path": "assemble_appendix.py",
+      "sha256": "d4be8e194313a98d14c9f6bb2760e9734a744e694e0daefc608fdaac2efaa440",
+      "role": "Historical inactive PDF concatenation utility; active build now compiles original LaTeX source",
+      "local_dependencies": [
+        "appendix_main.pdf",
+        "../../main.pdf"
+      ],
+      "external_dependencies": [
+        "PyMuPDF==1.27.2.3"
+      ]
+    },
+    {
+      "path": "appendix_main.tex",
+      "sha256": "6d7c22514783db7260fe20ce2f47a08922a1fd8a964ef6e22e67e748d8907756",
+      "role": "Standalone one-page supplement document",
+      "local_dependencies": [
+        "sections/replayed_cv.tex",
+        "../../apmcmthesis.cls",
+        "../../apmcmthesis.cfg",
+        "../../texdeps/"
+      ],
+      "external_dependencies": [
+        "LaTeX"
+      ]
+    },
+    {
+      "path": "sections/replayed_cv.tex",
+      "sha256": "595885f471db88e44c05df8e6441c762262fd8c27c27aa537ec24e18187197c8",
+      "role": "Include-ready new supplement body",
+      "local_dependencies": [
+        "results/Replay_CV_20261128.pdf"
+      ],
+      "external_dependencies": [
+        "LaTeX float/booktabs"
+      ]
+    },
+    {
+      "path": "spatial_split.csv",
+      "sha256": "93ea587f22123bb592d298dfa26bcc7b3b142f6af50457fea9b7972d97a8ed40",
+      "role": "Unchanged official 1000-tile role manifest; only551train opened",
+      "local_dependencies": [],
+      "external_dependencies": [],
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q1_Overall_Official/data/spatial_split.csv"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "66fa906372f4390d97d5ba9ba98ddbb03b70e2b7966d9dee6a165706d388b1d2",
+      "role": "Unchanged Q2 pinned Python3.12 runtime used for actual RF replay",
+      "local_dependencies": [],
+      "external_dependencies": [],
+      "origin_path": "D:/APMCM_A_Full_Project/APMCM_Q2_Official/requirements.lock.txt"
+    },
+    {
+      "path": "build_full_q1.py",
+      "sha256": "573995140588c62d3dd21eaf8436f39eb0c55e0b97cb8716d54bece47928b7f3",
+      "role": "Active original-LaTeX wrapper generation and unified8page header/hash/reference verification",
+      "local_dependencies": [
+        "../../main.tex",
+        "../../main_with_replay.tex",
+        "../../main_with_replay.pdf"
+      ],
+      "external_dependencies": [
+        "PyMuPDF==1.27.2.3"
+      ]
+    }
+  ],
+  "scope": "Only new supplement plus separate Q1_Chapter_With_Replay.pdf written; original Q1/Q2 models and Q1 main/old results retained",
+  "full_source_wrapper": {
+    "path": "../../main_with_replay.tex",
+    "sha256": "8382d2d054e80ad362aa9a31341c1dfe460c2f3de356beb4fad14b6239ac6d94",
+    "build": "Two-pass pdflatex from Q1 root; original main.tex/pdf not modified"
+  }
+}

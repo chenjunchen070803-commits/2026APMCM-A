@@ -1,0 +1,19 @@
+{
+  "topology_tolerance_m": 5,
+  "buffer_m": 5000,
+  "full_graph_nodes": 2218,
+  "components": 2,
+  "main_component_nodes": 1801,
+  "main_component_edges": 1800,
+  "speed_road_kmh_assumed": 20,
+  "speed_lastmile_kmh_assumed": 5,
+  "period_hours": 6,
+  "staging": "two assumed northern/southern extremes, not observed warehouses",
+  "lastmile": "straight connector to mapped road node; feasibility not field verified",
+  "road_source": "NCDC event base GIS county/national/provincial/highway vector layers",
+  "distance_range_km": [
+    3.3885418175345605,
+    25.453887512112665
+  ],
+  "max_lastmile_km": 3.473100001761757
+}

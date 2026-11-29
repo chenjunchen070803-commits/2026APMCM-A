@@ -1,0 +1,16 @@
+[
+  {
+    "phase": "development",
+    "seed": 20261128,
+    "maximum_draw_abs_difference_km2": 4.440892098500626e-16,
+    "modal_grade_exact": true,
+    "coverage_flags_exact": true
+  },
+  {
+    "phase": "historical",
+    "seed": 20261128,
+    "maximum_draw_abs_difference_km2": 4.718447854656915e-16,
+    "modal_grade_exact": true,
+    "coverage_flags_exact": true
+  }
+]

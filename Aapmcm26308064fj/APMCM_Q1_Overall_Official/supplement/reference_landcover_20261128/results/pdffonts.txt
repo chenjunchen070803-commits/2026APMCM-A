@@ -1,0 +1,3 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EAAAAA+TimesNewRomanPSMT             CID TrueType      Identity-H       yes yes yes     32  0

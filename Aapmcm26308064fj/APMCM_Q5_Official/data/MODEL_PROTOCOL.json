@@ -1,0 +1,145 @@
+{
+  "seed": 20261128,
+  "period_hours": 6,
+  "periods": 12,
+  "horizon": 5,
+  "scenario_weights": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "alpha": 0.8,
+  "gamma": 0.6,
+  "risk": 0.35,
+  "demand_rations_per_exposed_person_per_period": 0.25,
+  "temporal_shape": [
+    0.7,
+    0.85,
+    1.0,
+    1.1,
+    1.15,
+    1.2,
+    1.15,
+    1.1,
+    1.0,
+    0.95,
+    0.9,
+    0.9
+  ],
+  "baseline_demand_total": 477.34818294994375,
+  "initial_depot_stock": [
+    38.1878546359955,
+    38.1878546359955
+  ],
+  "initial_local_stock": [
+    0.003381230080993506,
+    0.04285759584942087,
+    0.0,
+    0.021657211849760646,
+    0.03303712775817054,
+    3.521234207221149,
+    0.11067092905021937,
+    1.0406435276897235
+  ],
+  "replenishment": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      43.756916770411515,
+      43.756916770411515
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      43.756916770411515,
+      43.756916770411515
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      43.756916770411515,
+      43.756916770411515
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "dispatch_capacity": [
+    33.41437280649607,
+    33.41437280649607
+  ],
+  "budget": 5789.870575738311,
+  "cost": "assumed 1 + mapped-road and last-mile km per ration",
+  "demand_semantics": "Simulated relief requirements driven by Q4 modeled population on Jan-to-Jul newly observed water candidates; not observed evacuation counts",
+  "information_timing": "dispatch before current demand; previous period demand available with feedback_lag=1; current supply/capacity observed at dispatch",
+  "future_dispatch": "shared across scenarios; scenario-specific local issue",
+  "training": "no learning or tuning on simulator evaluation seeds",
+  "main_seeds": [
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324
+  ],
+  "sensitivity_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+  ],
+  "source_sectors_sha256": "cd3c422373b8d4db523bda4a19b625367fd62549fa7d48429659373ff0b40fcc",
+  "decision_start_assumed": "2026-07-14T08:00:00+08:00",
+  "primary_sensor_roles": "Jan8 pre-event optical + Jul7 post-event SAR; Jul13 auxiliary role-shift stress only",
+  "uncertainty_scope": "prespecified within-three-component-mixture paths, not an envelope of all model structures or sensor encodings",
+  "forecast_variant_role": "Det-Fair is the baseline adaptive MPC; Risk-Fair is an a-priori fixed stress variant, not selected from evaluation seeds",
+  "unknown_support_scenario": "primary exposed population plus disjoint classification-unresolved support population; forecast retains primary prior",
+  "local_only_scenario": "physical local-only central water core replaces primary consensus exposure in plant only"
+}

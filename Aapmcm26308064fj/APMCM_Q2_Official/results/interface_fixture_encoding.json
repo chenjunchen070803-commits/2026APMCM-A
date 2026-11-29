@@ -1,0 +1,9 @@
+{
+  "encoding_adapter_applied": true,
+  "spatial_alignment_verified": true,
+  "optical_transform": "Identity on supplied encoded attachment storage1:3; interface test only",
+  "sar_transform": "Identity on supplied uint8 SAR; no radiometric reinterpretation",
+  "source_dates": "Attachment acquisition dates unverified",
+  "source_sensors": "Attachment RGB storage plus SAR storage",
+  "local_validation_status": "Not Hengzhou; native-domain fixture, no local validation claim"
+}

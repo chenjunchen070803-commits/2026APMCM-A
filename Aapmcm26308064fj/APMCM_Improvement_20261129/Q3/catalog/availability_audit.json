@@ -1,0 +1,318 @@
+{
+  "created_utc": "2026-11-28T19:30:32.394524+00:00",
+  "protocol_sha256": "9e7981af355d7101afd4bbdab950410351cdb4a2e77315cc1c36b37f1bbc999d",
+  "frozen_core_sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad",
+  "core_unchanged": true,
+  "bbox": [
+    109.22,
+    22.88,
+    109.3,
+    22.99
+  ],
+  "near_window": "2026-07-06T00:00:00Z/2026-07-09T23:59:59Z",
+  "wide_window": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+  "requests": [
+    {
+      "name": "earthsearch_collections",
+      "url": "https://earth-search.aws.element84.com/v1/collections",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:30.847927+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 160390,
+      "sha256": "83567a96ec293dd347d24db65bf930cc41f0d563cc0027d27fe25d0074f5cd3e"
+    },
+    {
+      "name": "pc_collections",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:30.847927+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 2725626,
+      "sha256": "dee21fb0b3b8c446190043b2d0e4f073c459db8dfb9ad778f1af1359e75d35fc"
+    },
+    {
+      "name": "asf_grd_near",
+      "url": "https://api.daac.asf.alaska.edu/services/search/param?processingLevel=GRD_HD&bbox=109.22%2C22.88%2C109.3%2C22.99&start=2026-07-06T00%3A00%3A00Z&end=2026-07-09T23%3A59%3A59Z&output=geojson&maxResults=250",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:30.848430+00:00",
+      "status": 500,
+      "error": "HTTP Error 500: Internal Server Error",
+      "seconds": 0.625
+    },
+    {
+      "name": "asf_grd_wide",
+      "url": "https://api.daac.asf.alaska.edu/services/search/param?processingLevel=GRD_HD&bbox=109.22%2C22.88%2C109.3%2C22.99&start=2026-06-15T00%3A00%3A00Z&end=2026-07-14T23%3A59%3A59Z&output=geojson&maxResults=250",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:30.849149+00:00",
+      "status": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "seconds": 0.734
+    },
+    {
+      "name": "earthsearch_sentinel-1-grd",
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "sentinel-1-grd"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.569881+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 32975,
+      "sha256": "ca8005ba4b0e4f72e1a9db08cdbb4e57fafff9bc7b244d95e482872bb2c8b3c9"
+    },
+    {
+      "name": "earthsearch_landsat-c2-l2",
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "landsat-c2-l2"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.573788+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 176390,
+      "sha256": "ea2b880cf51b420ba2e5b200865e7d48d74303eeeed3039ecf8ec40ef31978b7"
+    },
+    {
+      "name": "earthsearch_sentinel-2-l2a",
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "sentinel-2-l2a"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.569881+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 655377,
+      "sha256": "e22059f113d5540375e0f26402d145c05531b9d362f82e7e8c3c3462b99738e1"
+    },
+    {
+      "name": "pc_sentinel-1-rtc",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "sentinel-1-rtc"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.574155+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 20670,
+      "sha256": "6997d1281bdd8e25f8ba89a5a039017da5dc7dc934b81348bed9778d5047db28"
+    },
+    {
+      "name": "earthsearch_sentinel-2-c1-l2a",
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "sentinel-2-c1-l2a"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.569881+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 484737,
+      "sha256": "897d1d2b54431a6aa650217f9453b28c794c975b22ebb98c8382e53876f4d2fc"
+    },
+    {
+      "name": "pc_hls2-l30",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "hls2-l30"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.584888+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 12610,
+      "sha256": "986026fa07ef58f87164aae0d2301bc8bc9c20909462cf3fbeeb4ec685f5041a"
+    },
+    {
+      "name": "pc_landsat-c2-l2",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "landsat-c2-l2"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.582039+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 161260,
+      "sha256": "779b88ccc553a2ac441394e984c3eb10651e7cadc28998c8d952a5183d5f1c5a"
+    },
+    {
+      "name": "pc_sentinel-2-l2a",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "sentinel-2-l2a"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.581045+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 406295,
+      "sha256": "03db8380a30902d6384322fe8150bd35f725c247bca6f2a3794ca52e6279d760"
+    },
+    {
+      "name": "pc_hls2-s30",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "method": "POST",
+      "query": {
+        "collections": [
+          "hls2-s30"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "limit": 200
+      },
+      "utc": "2026-11-28T19:30:31.585430+00:00",
+      "status": "cached",
+      "seconds": 0,
+      "bytes": 67504,
+      "sha256": "86a17977b13edb0d5640450baa6b25df230a59f2b2442e016b76c770fcb71a3b"
+    },
+    {
+      "name": "cmr_HLSS30",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=HLSS30&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:31.600305+00:00",
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request",
+      "seconds": 0.719
+    },
+    {
+      "name": "cmr_MCDWD_L3_NRT",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=MCDWD_L3_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:31.600305+00:00",
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request",
+      "seconds": 0.735
+    },
+    {
+      "name": "cmr_HLSL30",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=HLSL30&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:31.585430+00:00",
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request",
+      "seconds": 0.765
+    },
+    {
+      "name": "cmr_VCDWD_L3_NRT",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VCDWD_L3_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:31.642855+00:00",
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request",
+      "seconds": 0.734
+    },
+    {
+      "name": "cmr_MCDWD_L3_F2_NRT",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=MCDWD_L3_F2_NRT&bounding_box=109.22%2C22.88%2C109.3%2C22.99&temporal=2026-07-06T00%3A00%3A00Z%2C2026-07-09T23%3A59%3A59Z&page_size=200&sort_key=start_date",
+      "method": "GET",
+      "query": null,
+      "utc": "2026-11-28T19:30:31.600305+00:00",
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request",
+      "seconds": 0.782
+    }
+  ],
+  "item_rows": 68,
+  "near_rows": 5,
+  "note": "Errors/missing collections are not zero-observation claims. Catalog geometries are not pixel-valid coverage. Inspect raw entries and pagination before final absence conclusions."
+}

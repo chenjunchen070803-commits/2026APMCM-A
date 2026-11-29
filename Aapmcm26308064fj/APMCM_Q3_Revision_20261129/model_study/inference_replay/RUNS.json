@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "pre_cdf_hh",
+    "started_at": "2026-11-29T17:14:14.266754+08:00",
+    "command": [
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\.venv\\Scripts\\python.exe",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\python\\predict_q2_npz.py",
+      "--input",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_cdf_hh_patches.npz",
+      "--output",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\model_study\\inference_replay\\pre_cdf_hh_predictions.npz",
+      "--encoding-json",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_cdf_hh_encoding.json"
+    ],
+    "returncode": 0,
+    "input_sha256": "141806b95d0eaecec1604453c2790a863d6c26d8615358fbc5a2a2db77d80363",
+    "encoding_sha256": "1ee8f5568743a5a16e12dcd59a0fb930e522d8e8c788ff0d53097a0fb15586df",
+    "source_script_sha256": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577"
+  },
+  {
+    "variant": "pre_linear_hh",
+    "started_at": "2026-11-29T17:14:28.493821+08:00",
+    "command": [
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\.venv\\Scripts\\python.exe",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\python\\predict_q2_npz.py",
+      "--input",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_linear_hh_patches.npz",
+      "--output",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\model_study\\inference_replay\\pre_linear_hh_predictions.npz",
+      "--encoding-json",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_linear_hh_encoding.json"
+    ],
+    "returncode": 0,
+    "input_sha256": "113d9cd2d445972bc01049b37aa3db887e2599f81f6ab64c2bd384ede7c096cf",
+    "encoding_sha256": "a60b683e7d0e11122589a5a10408c9c920ebaefc6a1e53c9d3353c48db9871a7",
+    "source_script_sha256": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577"
+  },
+  {
+    "variant": "pre_cdf_hv",
+    "started_at": "2026-11-29T17:14:33.352529+08:00",
+    "command": [
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\.venv\\Scripts\\python.exe",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\python\\predict_q2_npz.py",
+      "--input",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_cdf_hv_patches.npz",
+      "--output",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\model_study\\inference_replay\\pre_cdf_hv_predictions.npz",
+      "--encoding-json",
+      "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\q2_transfer\\pre_cdf_hv_encoding.json"
+    ],
+    "returncode": 0,
+    "input_sha256": "de75acc7a2ad1a99391b9765c37e29a743f0679749b01c96245f18fa489a82a3",
+    "encoding_sha256": "e4986bb4e6740f9675d6cf02f72a951756d1d9dd9f344e29f0e5a6b0d7929a9e",
+    "source_script_sha256": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577"
+  }
+]

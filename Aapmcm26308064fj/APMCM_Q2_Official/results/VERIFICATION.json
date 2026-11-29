@@ -1,0 +1,16 @@
+{
+  "development": {
+    "tiles": 110,
+    "max_area_identity_error": 8.881784197001252e-16,
+    "grade_probabilities_sum_to_one": true
+  },
+  "historical": {
+    "tiles": 157,
+    "max_area_identity_error": 4.0592529337857286e-16,
+    "grade_probabilities_sum_to_one": true
+  },
+  "source_models_unchanged": true,
+  "calibration_roles_disjoint": true,
+  "search_equal_budget": true,
+  "passed": true
+}

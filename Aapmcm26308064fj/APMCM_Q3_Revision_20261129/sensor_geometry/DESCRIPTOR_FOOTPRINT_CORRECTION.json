@@ -1,0 +1,6 @@
+{
+  "created_at_utc": "2026-11-29T09:10:05.700962+00:00",
+  "reason": "Implementation correction: fixed3pixel erosion only checked keypoint centres; ensure conservative scale-dependent descriptor supports remain on eligible stableland.",
+  "change": "Require distance_to_ineligible>3*keypoint.size before mutual matching, applied identically to all8pairs. No threshold tuning or bestattemptselection. Firstattempt preserved separately.",
+  "effect": "Final results will supersede centre-only counts, regardless of strength."
+}

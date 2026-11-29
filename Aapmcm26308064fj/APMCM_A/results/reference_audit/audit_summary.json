@@ -1,0 +1,252 @@
+{
+  "audit_utc": "2026-11-26T14:37:28.269931+00:00",
+  "archive_name": "Attachment 1 Model Training Dataset.tar",
+  "archive_bytes": 397041664,
+  "archive_sha256": "e120bae499d868e486bdec8033db8f21ab80407d7a00d1913fafb043b5ccbff0",
+  "tar_regular_files": 3000,
+  "sum_member_bytes": 394690930,
+  "paired_samples": 1000,
+  "id_min": 1001,
+  "id_max": 2000,
+  "files_by_kind": {
+    "label": 1000,
+    "sar": 1000,
+    "optical": 1000
+  },
+  "unexpected_files": [],
+  "missing_pairs": {},
+  "shapes_by_kind": {
+    "label": {
+      "256x256x1": 1000
+    },
+    "sar": {
+      "256x256x1": 1000
+    },
+    "optical": {
+      "256x256x4": 1000
+    }
+  },
+  "dtypes_by_kind": {
+    "label": {
+      "uint8": 1000
+    },
+    "sar": {
+      "uint8": 1000
+    },
+    "optical": {
+      "uint8": 1000
+    }
+  },
+  "label_value_counts": {
+    "0": 53088990,
+    "1": 12447010
+  },
+  "label_1_ratio": 0.18992630004882813,
+  "all_zero_label_ids": [
+    1028,
+    1029,
+    1032,
+    1088,
+    1094,
+    1140,
+    1250,
+    1301,
+    1352,
+    1432,
+    1436,
+    1455,
+    1809,
+    1861,
+    1893
+  ],
+  "all_one_label_ids": [],
+  "optical_extra_samples_tags": {
+    "[2]": 1000
+  },
+  "optical_fourth_channel_std_min_max": [
+    5.6601415990030395,
+    78.28416311503622
+  ],
+  "geographic_type_geokey_by_kind": {
+    "label": {
+      "32767": 466,
+      "4326": 534
+    },
+    "sar": {
+      "4326": 1000
+    },
+    "optical": {
+      "4326": 1000
+    }
+  },
+  "crs_interpretation_by_kind": {
+    "label": {
+      "User-defined code 32767; stored name, ellipsoid, degree units and Greenwich prime meridian match WGS84 (interpretation, not an explicit EPSG code)": 466,
+      "Explicit EPSG:4326": 534
+    },
+    "sar": {
+      "Explicit EPSG:4326": 1000
+    },
+    "optical": {
+      "Explicit EPSG:4326": 1000
+    }
+  },
+  "gdal_nodata_tags_by_kind": {
+    "label": {
+      "(absent)": 466,
+      "255": 534
+    },
+    "sar": {
+      "(absent)": 1000
+    },
+    "optical": {
+      "(absent)": 1000
+    }
+  },
+  "nodata_match_pixels_by_kind": {
+    "label": 0,
+    "sar": 0,
+    "optical": 0
+  },
+  "raster_type_by_kind": {
+    "label": {
+      "1": 1000
+    },
+    "sar": {
+      "1": 1000
+    },
+    "optical": {
+      "1": 1000
+    }
+  },
+  "optical_sar_max_corner_offset_px_min_median_max": [
+    0.2739114493016468,
+    0.2739114493016468,
+    0.4712020227674336
+  ],
+  "coordinate_comparison_limit": "Corner offsets and pixel-scale ratios compare stored coordinate grids. They do not measure observed feature registration; user-defined label CRS has been retained as code 32767 with a separate WGS84 metadata interpretation.",
+  "label_sar_gt_one_percent_scale_difference": [
+    {
+      "id": 1038,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999284348262648
+    },
+    {
+      "id": 1093,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999220408313793
+    },
+    {
+      "id": 1148,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999284083856987
+    },
+    {
+      "id": 1200,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999220614783823
+    },
+    {
+      "id": 1250,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999283819665655
+    },
+    {
+      "id": 1301,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999220821467972
+    },
+    {
+      "id": 1352,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999283555688436
+    },
+    {
+      "id": 1404,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999221028366406
+    },
+    {
+      "id": 1455,
+      "x_ratio": 0.9494673846022463,
+      "y_ratio": 1.0002265001513877,
+      "max_corner_offset_sar_px": 12.999283291925547
+    }
+  ],
+  "exact_pixel_duplicate_group_sizes": {
+    "label": [
+      15,
+      2
+    ],
+    "sar": [],
+    "optical": []
+  },
+  "spatial_screening": {
+    "method": "Only SAR footprints are used; all SAR GeoKeys explicitly specify EPSG:4326. North-up rectangle intersection / smaller footprint area in degree coordinates is a spatial-screening diagnostic, not a physical flood-area estimate.",
+    "bbox_wgs84": [
+      112.68815896000001,
+      28.40953024000001,
+      116.93432243999999,
+      29.296994740000002
+    ],
+    "pair_count_overlap_fraction_gt_1e_6": 0,
+    "pair_count_overlap_fraction_gt_0_01": 0,
+    "pair_count_overlap_fraction_gt_0_10": 0,
+    "samples_with_overlap_gt_0_01": 0,
+    "overlap_components_at_1_percent": 1000,
+    "largest_overlap_component_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "maximum_overlap_fraction_between_distinct_samples": 1.6654011529837251e-13,
+    "nearest_center_haversine_m_min_median_max": [
+      2068.8835216761454,
+      2073.1894262385736,
+      2086.187375845349
+    ],
+    "pair_count_footprint_edge_gap_lt_1_m": 3531,
+    "samples_with_footprint_edge_gap_lt_1_m": 1000,
+    "overlap_examples": [],
+    "split_policy": "No split assigned in Stage0. Group overlapping and nearby footprints before partitioning; choose a spatial buffer and assess site/date dependence. Filename order is not evidence of independent scenes."
+  },
+  "previews": [
+    "preview_1028.png",
+    "preview_1038.png",
+    "preview_1481.png",
+    "preview_1921.png"
+  ],
+  "interpretation_limits": [
+    "No documentation in archive confirms fourth optical channel semantics.",
+    "TIFF ExtraSamples=2 is present, but the scientific intent of channel 4 is unverified.",
+    "SAR byte values are not assumed calibrated backscatter or dB.",
+    "The meaning of label 1, especially all water versus newly inundated area, is not established by the stored binary values.",
+    "No label resampling, training or train/test split was performed."
+  ],
+  "run": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "matplotlib": "3.10.8",
+    "runtime_seconds": 10.573,
+    "status": "completed",
+    "matlab_executed": false
+  }
+}

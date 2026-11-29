@@ -1,0 +1,9 @@
+{
+  "name": "asf_grd_wide",
+  "url": "https://api.daac.asf.alaska.edu/services/search/param?processingLevel=GRD_HD&bbox=109.22%2C22.88%2C109.3%2C22.99&start=2026-06-15T00%3A00%3A00Z&end=2026-07-14T23%3A59%3A59Z&output=geojson&maxResults=250",
+  "method": "GET",
+  "query": null,
+  "utc": "2026-11-28T19:30:30.849149+00:00",
+  "status": 502,
+  "error": "HTTP Error 502: Bad Gateway"
+}

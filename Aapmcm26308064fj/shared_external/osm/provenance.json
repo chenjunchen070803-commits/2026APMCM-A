@@ -1,0 +1,14 @@
+{
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "snapshot_requested": "2026-07-07T00:00:00Z",
+  "query": "[out:json][timeout:40][date:\"2026-07-07T00:00:00Z\"];\n(nwr[\"amenity\"~\"^(hospital|clinic|doctors|school|kindergarten|community_centre|police|fire_station)$\"](22.55,109.05,23.50,109.90);\nnwr[\"emergency\"~\"^(shelter|assembly_point)$\"](22.55,109.05,23.50,109.90););\nout meta center;",
+  "license": "ODbL, OpenStreetMap contributors",
+  "retrieved_at_utc": "2026-11-28T10:46:33Z",
+  "elements": 32,
+  "features": 32,
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T10:44:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "raw_sha256": "441c4568f19a52bedb96f575a4a70b44340fb2b2074bd5b303a52ddf6737e113"
+}

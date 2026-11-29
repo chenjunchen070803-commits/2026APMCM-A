@@ -1,0 +1,20 @@
+{
+  "seed": 20261128,
+  "descriptor_matches": 54,
+  "fit_matches": 36,
+  "validation_matches": 18,
+  "fit_inliers": 20,
+  "validation_inliers": 9,
+  "raw_validation_median_pixels": 4.421592972885345,
+  "translation_validation_median_pixels": 1.309604481950702,
+  "validation_inlier_rmse_pixels": 0.531690661592792,
+  "translation_dx_pixels": 2.7856216430664062,
+  "translation_dy_pixels": -2.0705108642578125,
+  "translation_dx_m": 55.712432861328125,
+  "translation_dy_m": 41.41021728515625,
+  "affine_diagnostic_scale": 1.0011290110941102,
+  "affine_diagnostic_rotation_deg": 0.07734281578431078,
+  "accepted": true,
+  "applied_to": "follow-up July13 optical only",
+  "interpretation": "relative stable-land optical check; not independent SAR absolute-position validation"
+}

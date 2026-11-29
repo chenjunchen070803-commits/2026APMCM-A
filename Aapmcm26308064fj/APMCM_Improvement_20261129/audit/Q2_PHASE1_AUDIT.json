@@ -1,0 +1,210 @@
+{
+  "status": "METHOD_PROTOCOL_PASS_EXTERNAL_BIAS_IMPROVEMENT_NOT_SUPPORTED",
+  "checked_at_utc": "2026-11-28T19:36:50.985064+00:00",
+  "protocol_sha256": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+  "selected_file_sha256": "59419c203afc7a2f2d9b946508022f8ea7a0f285295030c57bc525791e2ba97b",
+  "selected": "regional_zero_sum_bounded",
+  "fit_rows": 57,
+  "residual_rows": 57,
+  "folds": 3,
+  "per_fold_train": 38,
+  "per_fold_test": 19,
+  "maximum_raw_cache_total_difference": 8.881784197001252e-16,
+  "maximum_independent_OOF_prediction_difference": 1.3322676295501878e-15,
+  "maximum_independent_coefficient_difference": 1.7763568394002505e-15,
+  "maximum_bounded_zero_sum_fitting_residual": 5.509481759702339e-15,
+  "maximum_external_metric_reaggregation_error": 1.0658141036401503e-14,
+  "independent_OOF_checks": [
+    {
+      "candidate": "original_regional_L1",
+      "OOF_MAE": 0.06896200670271067,
+      "OOF_signed_bias": 0.011968400895543409,
+      "OOF_score": 0.08363711320912412,
+      "parameters": 4,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "candidate": "pooled_L1_bounded",
+      "OOF_MAE": 0.07349368164716125,
+      "OOF_signed_bias": 0.027279523279329383,
+      "OOF_score": 0.10067316288467607,
+      "parameters": 2,
+      "score_rounded": 0.100673162885
+    },
+    {
+      "candidate": "regional_L1_bounded",
+      "OOF_MAE": 0.06896200670271063,
+      "OOF_signed_bias": 0.011968400895543324,
+      "OOF_score": 0.083637113209124,
+      "parameters": 4,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "candidate": "pooled_bias05_bounded",
+      "OOF_MAE": 0.07416171923920367,
+      "OOF_signed_bias": -8.13364338598431e-06,
+      "OOF_score": 0.08305283982995595,
+      "parameters": 2,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "candidate": "regional_bias05_bounded",
+      "OOF_MAE": 0.07076492062317363,
+      "OOF_signed_bias": 0.00447911406970537,
+      "OOF_score": 0.07535551077982244,
+      "parameters": 4,
+      "score_rounded": 0.07535551078
+    },
+    {
+      "candidate": "pooled_zero_sum_bounded",
+      "OOF_MAE": 0.07416171923920367,
+      "OOF_signed_bias": -8.13364338598431e-06,
+      "OOF_score": 0.08305283982995595,
+      "parameters": 2,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "candidate": "regional_zero_sum_bounded",
+      "OOF_MAE": 0.06726781274250626,
+      "OOF_signed_bias": -0.0002610866872802038,
+      "OOF_score": 0.06778208305596321,
+      "parameters": 4,
+      "score_rounded": 0.067782083056
+    }
+  ],
+  "external_old_vs_selected": [
+    {
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 110,
+      "reference_sum_km2": 28.175628360335004,
+      "prediction_sum_km2": 23.323524004899127,
+      "mae_km2": 0.0618979666536624,
+      "RAE": 0.2416548175900882,
+      "signedBias_km2": -0.0441100395948716,
+      "totalBias_km2": -4.8521043554358805,
+      "positive_tile_error_sum_km2": 0.9783359882334962,
+      "negative_tile_error_magnitude_km2": 5.830440343669376,
+      "overestimated_tiles": 32,
+      "underestimated_tiles": 78,
+      "zero_reference_tiles": 0,
+      "selected_by_fit_OOF": false,
+      "diagnostic_post_freeze": true
+    },
+    {
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 110,
+      "reference_sum_km2": 28.175628360335004,
+      "prediction_sum_km2": 22.18956560163671,
+      "mae_km2": 0.0698517787683541,
+      "RAE": 0.2727071625964475,
+      "signedBias_km2": -0.0544187523518026,
+      "totalBias_km2": -5.986062758698295,
+      "positive_tile_error_sum_km2": 0.8488164529103321,
+      "negative_tile_error_magnitude_km2": 6.8348792116086265,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 82,
+      "zero_reference_tiles": 0,
+      "selected_by_fit_OOF": true,
+      "diagnostic_post_freeze": true
+    },
+    {
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 157,
+      "reference_sum_km2": 28.623333475426755,
+      "prediction_sum_km2": 28.69269234675668,
+      "mae_km2": 0.0721766048558565,
+      "RAE": 0.3958912392960036,
+      "signedBias_km2": 0.000441776250509,
+      "totalBias_km2": 0.0693588713299231,
+      "positive_tile_error_sum_km2": 5.700542916849702,
+      "negative_tile_error_magnitude_km2": 5.63118404551978,
+      "overestimated_tiles": 125,
+      "underestimated_tiles": 32,
+      "zero_reference_tiles": 4,
+      "selected_by_fit_OOF": false,
+      "diagnostic_post_freeze": true
+    },
+    {
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 157,
+      "reference_sum_km2": 28.623333475426755,
+      "prediction_sum_km2": 27.04828035158499,
+      "mae_km2": 0.0687267501443668,
+      "RAE": 0.3769686637626931,
+      "signedBias_km2": -0.0100321855021768,
+      "totalBias_km2": -1.5750531238417629,
+      "positive_tile_error_sum_km2": 4.607523324411913,
+      "negative_tile_error_magnitude_km2": 6.182576448253675,
+      "overestimated_tiles": 104,
+      "underestimated_tiles": 52,
+      "zero_reference_tiles": 4,
+      "selected_by_fit_OOF": true,
+      "diagnostic_post_freeze": true
+    }
+  ],
+  "protected_artifacts": [
+    {
+      "file": "APMCM_Q2_Official/results/FROZEN_SELECTION.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/data/calibration_roles.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q2_Official/python/predict_q2_npz.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/data/demand_sectors.csv",
+      "unchanged": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "unchanged": true
+    }
+  ],
+  "interpretation": "Selection complies with fit-only spatial OOF and old-anchor refitting. The selected zero-sum recipe improves fit-OOF balance but worsens development MAE and absolute bias and historical absolute bias; it should not be presented as a demonstrated external bias fix. Historical MAE improvement is retained as its specific positive result.",
+  "data_reuse": "The existing pixel model was selected using historical development data; this follow-up does not make the whole pipeline blind or externally independent.",
+  "scope": "Independent arithmetic and LP re-solves from frozen scalar inputs; no original model import, image retraining or manuscript edit."
+}

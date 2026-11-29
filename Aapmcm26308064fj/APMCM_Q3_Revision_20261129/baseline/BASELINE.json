@@ -1,0 +1,972 @@
+{
+  "status": "FROZEN",
+  "grid": {
+    "crs": "EPSG:32649",
+    "transform": [
+      20.0,
+      0.0,
+      317400.0,
+      0.0,
+      -20.0,
+      2543520.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "shape": [
+      614,
+      418
+    ],
+    "resolution_m": [
+      20.0,
+      20.0
+    ]
+  },
+  "area_km2": {
+    "common": 99.962,
+    "pre": 3.6292,
+    "post": 2.9932000000000003,
+    "persistent": 1.3828,
+    "new_raw_central": 1.6104,
+    "retreat": 2.2464,
+    "local": 1.3804,
+    "core": 1.222,
+    "unresolved": 0.3884
+  },
+  "identities": {
+    "pre_partition": true,
+    "post_partition": true,
+    "new_partition": true,
+    "core_subset_new": true,
+    "partitions_disjoint": true,
+    "net_identity": true
+  },
+  "source_files": [
+    {
+      "file": "APMCM_Q3_Official/code/01_intake_sar.py",
+      "snapshot": "baseline/original/code/01_intake_sar.py",
+      "bytes": 2117,
+      "sha256": "21580c9a03e96c34acb4a0069882d7e38fed031af75febbc20d4529a0514b17f"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/02_prepare_geography.py",
+      "snapshot": "baseline/original/code/02_prepare_geography.py",
+      "bytes": 7373,
+      "sha256": "4036f64644e9635589aeae2052e804a3ac62dbd61aebea56413e8897c5fd134d"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/03_registration_audit.py",
+      "snapshot": "baseline/original/code/03_registration_audit.py",
+      "bytes": 4251,
+      "sha256": "747aaf6d851ca7053f841331e917c981cf2c9e7f6384d1f7312f30e662003ae8"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/04_water_and_change.py",
+      "snapshot": "baseline/original/code/04_water_and_change.py",
+      "bytes": 10681,
+      "sha256": "c9c821fde9cd21e0a6668af93571b3c32d7f8a5b86b3c688fe8ea7371de23637"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/05_geometry_crosscheck.py",
+      "snapshot": "baseline/original/code/05_geometry_crosscheck.py",
+      "bytes": 2755,
+      "sha256": "07b93e8c26170cb14229b30056af1e341f8df1bdb696006fc7cbddda6355b04a"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/06_encode_q2_transfer.py",
+      "snapshot": "baseline/original/code/06_encode_q2_transfer.py",
+      "bytes": 4701,
+      "sha256": "3d1e052bb3b0661da2ef87db6f88f40e34e8f368a4698254c838c0629c8e3106"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "snapshot": "baseline/original/code/07_mosaic_and_compare_q2.py",
+      "bytes": 5689,
+      "sha256": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "snapshot": "baseline/original/code/08_export_final_interface.py",
+      "bytes": 5626,
+      "sha256": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/09_verify_and_tables.py",
+      "snapshot": "baseline/original/code/09_verify_and_tables.py",
+      "bytes": 5257,
+      "sha256": "a5a9ad00d3526aa03a6a79965da150b9ed9b12f5a85c5eb15166e75cf48fa899"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/10_river_context_audit.py",
+      "snapshot": "baseline/original/code/10_river_context_audit.py",
+      "bytes": 1464,
+      "sha256": "bb19344667a8a145fa8fddc3c64ea1e0bf81077396ed428b99bcf8d59dc3e8b6"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/11_intensity_diagnostics.py",
+      "snapshot": "baseline/original/code/11_intensity_diagnostics.py",
+      "bytes": 2960,
+      "sha256": "376f4412c16d90f8d6de1fb1eea034ffa372032e73d3032c12f4ec86ae0bc177"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/12_pdf_qa.py",
+      "snapshot": "baseline/original/code/12_pdf_qa.py",
+      "bytes": 1712,
+      "sha256": "bd71fac19a9d5be9529a777352c7dbfea56f444432999bae0d26ad5b191592d2"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/13_near_event_support.py",
+      "snapshot": "baseline/original/code/13_near_event_support.py",
+      "bytes": 2725,
+      "sha256": "e0898cf0fa9917e359b7dd08b1c76b36308ae317a9b6e72019a726fc67809d62"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/14_delivery_package.py",
+      "snapshot": "baseline/original/code/14_delivery_package.py",
+      "bytes": 7233,
+      "sha256": "ddf0bed393e0de97d13439be0f77ad39238349f8f665599c2014ccd76c77f1fe"
+    },
+    {
+      "file": "APMCM_Q3_Official/code/15_pdf_font_audit.py",
+      "snapshot": "baseline/original/code/15_pdf_font_audit.py",
+      "bytes": 3761,
+      "sha256": "265b52260337f1adf07bd0300ff047606ba8386122430aaa824a79307f24e643"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/intensity_diagnostics.csv",
+      "snapshot": "baseline/original/results/final/intensity_diagnostics.csv",
+      "bytes": 1558,
+      "sha256": "48277e075e8e104a5f91ced26ac01b00c04d225927ab774a4546137fb0bdb16b"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/intensity_metadata.json",
+      "snapshot": "baseline/original/results/final/intensity_metadata.json",
+      "bytes": 893,
+      "sha256": "b0a7bdea07ee5a140bf95f282542bffa228609cd4268ea0e4902c2dadc45de47"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "snapshot": "baseline/original/results/final/metadata.json",
+      "bytes": 4807,
+      "sha256": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/optical_role_comparison.csv",
+      "snapshot": "baseline/original/results/final/optical_role_comparison.csv",
+      "bytes": 634,
+      "sha256": "b66437b5302e9a2c57738d4886185d13637cc59d18f0e45aa4e2ed60d1dfb19d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "snapshot": "baseline/original/results/final/primary_core.tif",
+      "bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_after_valid.tif",
+      "snapshot": "baseline/original/results/final/q3_after_valid.tif",
+      "bytes": 2721,
+      "sha256": "4fa3992ab3312de0664c5255429c2b5cbf34b6327a846436a14ebed0ab3d1c10"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_before_valid.tif",
+      "snapshot": "baseline/original/results/final/q3_before_valid.tif",
+      "bytes": 2715,
+      "sha256": "bc4c868493dbfda3eecb0206a5dd5eff3584f3e181459047d286418277f965cd"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "snapshot": "baseline/original/results/final/q3_change_class.tif",
+      "bytes": 8347,
+      "sha256": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_common_valid.tif",
+      "snapshot": "baseline/original/results/final/q3_common_valid.tif",
+      "bytes": 2702,
+      "sha256": "439d84ba120621c7656e682d0528aeedd03da901c24b763fc441498cfc225e4d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_consensus_lower.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_consensus_lower.tif",
+      "bytes": 2758,
+      "sha256": "450c38cf0b0120f7f12a1e7d6dc7fd7ca7ab5a367e6142e55bbd01efd0c2bfd3"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_central.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_local_central.tif",
+      "bytes": 3520,
+      "sha256": "afe4a0fc56e3650ce5fa951e3aa069eb4e49e4f51908ec863e4ffd1039451edc"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_lower.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_local_lower.tif",
+      "bytes": 2902,
+      "sha256": "059088d5c905cabeb44430603160bcc547fcfda98692ab09a84cdaa5c2c9cde9"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_upper.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_local_upper.tif",
+      "bytes": 5920,
+      "sha256": "08a9bb93dd79d1930f22ced14558e8852f8528e479504ae7844869760290bcf5"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_main.tif",
+      "bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_membership.tif",
+      "snapshot": "baseline/original/results/final/q3_newwater_membership.tif",
+      "bytes": 892726,
+      "sha256": "49b840a4fce5e89ee94e4d42decdd1b47057d468820cc7b128f22d05fe1065c4"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_postwater_mask.tif",
+      "snapshot": "baseline/original/results/final/q3_postwater_mask.tif",
+      "bytes": 4995,
+      "sha256": "f686d9124e39e7c64d6d2f1815c93b2bf6b90fd81762188d61a304007ffad48b"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_postwater_membership.tif",
+      "snapshot": "baseline/original/results/final/q3_postwater_membership.tif",
+      "bytes": 889899,
+      "sha256": "6d6caa0474a56c9ddd696ee25bbf6f8f68ba0395e3fc5c7796beb7a8f95747ef"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_prewater_mask.tif",
+      "snapshot": "baseline/original/results/final/q3_prewater_mask.tif",
+      "bytes": 4041,
+      "sha256": "65a92d2ab199a26efdceb39e2658e6447dfc5e55855bf900fd3f885a311288f1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_prewater_membership.tif",
+      "snapshot": "baseline/original/results/final/q3_prewater_membership.tif",
+      "bytes": 932434,
+      "sha256": "944c1ab0380136687f707d23c37edeea8a6f888869eeb01f07602fcf183c667a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_uncertainty_reason.tif",
+      "snapshot": "baseline/original/results/final/q3_uncertainty_reason.tif",
+      "bytes": 6740,
+      "sha256": "edc5d68894ee36090151baf5bdb04221a4698e388ff25605e3a6fa6672edcbf6"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_valid_local.tif",
+      "snapshot": "baseline/original/results/final/q3_valid_local.tif",
+      "bytes": 2704,
+      "sha256": "aa002eaf68a35879bbbaa4aece0f5025bd294d155d648c2b0e7327f7d64ce02f"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_valid_model.tif",
+      "snapshot": "baseline/original/results/final/q3_valid_model.tif",
+      "bytes": 2755,
+      "sha256": "a5fdc06bcd4253b81882183caa7ad6b72aeaf9646a37b8b27d9e713a2ddb4253"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/reproducibility_manifest.json",
+      "snapshot": "baseline/original/results/final/reproducibility_manifest.json",
+      "bytes": 3327,
+      "sha256": "8aea286473917c54f00e463063a8f78b8ffc166056c4ff6c64c24ae5e40d11a9"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/scenario_interface.csv",
+      "snapshot": "baseline/original/results/final/scenario_interface.csv",
+      "bytes": 151,
+      "sha256": "0f1f72c5816c4cbe52f39a4f48563f684320739afb5f037f578a9f14802bd418"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/verification.json",
+      "snapshot": "baseline/original/results/final/verification.json",
+      "bytes": 715,
+      "sha256": "445c0146a8e3928b8774826cd3076317ed1c10ecbc8e7f2d33930b32d27a83da"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/after_valid.tif",
+      "snapshot": "baseline/original/results/change/after_valid.tif",
+      "bytes": 2721,
+      "sha256": "4fa3992ab3312de0664c5255429c2b5cbf34b6327a846436a14ebed0ab3d1c10"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/area_scenarios.csv",
+      "snapshot": "baseline/original/results/change/area_scenarios.csv",
+      "bytes": 582,
+      "sha256": "de34db61d70cafd6ec6db43c55f3b22625c31bdbc313bdfd6d2db6d4eff0bf74"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/before_c24.tif",
+      "snapshot": "baseline/original/results/change/before_c24.tif",
+      "bytes": 896946,
+      "sha256": "75620cc220898576d54df72951c8c136cbebc5c10369c0826ffd4b784e2ec49b"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/before_valid.tif",
+      "snapshot": "baseline/original/results/change/before_valid.tif",
+      "bytes": 2715,
+      "sha256": "bc4c868493dbfda3eecb0206a5dd5eff3584f3e181459047d286418277f965cd"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/change_arrays.npz",
+      "snapshot": "baseline/original/results/change/change_arrays.npz",
+      "bytes": 17526507,
+      "sha256": "ead5cb0c811ca38ff5cb791acd31e01b551447d0f10464282767dd85bcd49a5d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/change_class.tif",
+      "snapshot": "baseline/original/results/change/change_class.tif",
+      "bytes": 8344,
+      "sha256": "5c6bac078dc7b2219fefab06935fe38a2a12a2b67e430e8cd7dc7f49189bb795"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/common_valid.tif",
+      "snapshot": "baseline/original/results/change/common_valid.tif",
+      "bytes": 2702,
+      "sha256": "439d84ba120621c7656e682d0528aeedd03da901c24b763fc441498cfc225e4d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_cloud_candidate.tif",
+      "snapshot": "baseline/original/results/change/followup_cloud_candidate.tif",
+      "bytes": 2759,
+      "sha256": "ce534dd9e699c7fbb518c55784ee4a1280845d3110cd318dc80260b02b49668e"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_numerical_clear_candidate.tif",
+      "snapshot": "baseline/original/results/change/followup_numerical_clear_candidate.tif",
+      "bytes": 3963,
+      "sha256": "4f6b311bf0d1bff0346ddc7ae0bb12064c2c66c3853bff1b485a703c4c55ca57"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_water_candidate.tif",
+      "snapshot": "baseline/original/results/change/followup_water_candidate.tif",
+      "bytes": 2987,
+      "sha256": "029851ddf537307fb077926b728bf1d80aca30112e0fd7e1e4a6b31cccb46a4d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/geometric_shift_sensitivity.csv",
+      "snapshot": "baseline/original/results/change/geometric_shift_sensitivity.csv",
+      "bytes": 2496,
+      "sha256": "0faae0c0746b8167d12d505ee2144ad30e902553a5c0451fbe5660d3c5d89e9a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/metadata.json",
+      "snapshot": "baseline/original/results/change/metadata.json",
+      "bytes": 15982,
+      "sha256": "64e2f2f69bd7d079a424d4bcaec7f81abfd068bd266e5fbe5c4d5ce0cc5cabd7"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/model_sensitivity.csv",
+      "snapshot": "baseline/original/results/change/model_sensitivity.csv",
+      "bytes": 744,
+      "sha256": "1396ff87c511b017b4d7728d2bc366a838bdd72503b4858c184e85c5fc5c40f8"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_central.tif",
+      "snapshot": "baseline/original/results/change/newwater_central.tif",
+      "bytes": 3539,
+      "sha256": "64bdc8c8536abd8475ca8961494b85e30f97b273619ca0b67e1104705c6476ad"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_central_before_buffer.tif",
+      "snapshot": "baseline/original/results/change/newwater_central_before_buffer.tif",
+      "bytes": 4022,
+      "sha256": "4cb37bf32d3100ad9aef5128bcf422bb7760f73a0a34250cad31120364562b7b"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_lower.tif",
+      "snapshot": "baseline/original/results/change/newwater_lower.tif",
+      "bytes": 2919,
+      "sha256": "69e49f6b9ce811ba80c07a9ff94260b8f1a3ff8327e9fa77cb29b6f6c5abcb1f"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_membership.tif",
+      "snapshot": "baseline/original/results/change/newwater_membership.tif",
+      "bytes": 892726,
+      "sha256": "49b840a4fce5e89ee94e4d42decdd1b47057d468820cc7b128f22d05fe1065c4"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_raw_unbuffered.tif",
+      "snapshot": "baseline/original/results/change/newwater_raw_unbuffered.tif",
+      "bytes": 6451,
+      "sha256": "5c1f6e1c3135912edd536270a012f783b8eaa000e18bfa34669a4206456ff156"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_upper.tif",
+      "snapshot": "baseline/original/results/change/newwater_upper.tif",
+      "bytes": 5937,
+      "sha256": "0d872dc791db16a1d26a034b6bb832fce41fe4058655f9b1e4f2323c4de3dda1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/postwater_mask.tif",
+      "snapshot": "baseline/original/results/change/postwater_mask.tif",
+      "bytes": 4995,
+      "sha256": "f686d9124e39e7c64d6d2f1815c93b2bf6b90fd81762188d61a304007ffad48b"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/postwater_membership.tif",
+      "snapshot": "baseline/original/results/change/postwater_membership.tif",
+      "bytes": 889899,
+      "sha256": "6d6caa0474a56c9ddd696ee25bbf6f8f68ba0395e3fc5c7796beb7a8f95747ef"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_distance_m.tif",
+      "snapshot": "baseline/original/results/change/prewater_distance_m.tif",
+      "bytes": 293639,
+      "sha256": "efef468fa09bcbcd00f83c4a2f67a91129259a4e5c4789c9b7d82ec03842083c"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_mask.tif",
+      "snapshot": "baseline/original/results/change/prewater_mask.tif",
+      "bytes": 4041,
+      "sha256": "65a92d2ab199a26efdceb39e2658e6447dfc5e55855bf900fd3f885a311288f1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_membership.tif",
+      "snapshot": "baseline/original/results/change/prewater_membership.tif",
+      "bytes": 932434,
+      "sha256": "944c1ab0380136687f707d23c37edeea8a6f888869eeb01f07602fcf183c667a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/mux_followup_registered_channels.tif",
+      "snapshot": "baseline/original/results/registration/mux_followup_registered_channels.tif",
+      "bytes": 3520480,
+      "sha256": "e956f7f53284381d8b9a0a9ee8fd78169445f2a1eef4e73ee00b87070020d8e5"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/registered_arrays.npz",
+      "snapshot": "baseline/original/results/registration/registered_arrays.npz",
+      "bytes": 16427351,
+      "sha256": "de8a5e749d25706fe8033e7e07edab653969000cbaf2a256c61edfe66360a3f1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/registration_summary.json",
+      "snapshot": "baseline/original/results/registration/registration_summary.json",
+      "bytes": 795,
+      "sha256": "0690adb79382d754ad8057092404c6b529b6576f41f4ee487af484ec712dbc87"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/stable_land_matches.csv",
+      "snapshot": "baseline/original/results/registration/stable_land_matches.csv",
+      "bytes": 6396,
+      "sha256": "0678cbc46e08b14d172f73ea19d70376626b19fd96fd2f6006e5063fb14bcab6"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/aligned_arrays.npz",
+      "snapshot": "baseline/original/results/geography/aligned_arrays.npz",
+      "bytes": 12979773,
+      "sha256": "861ea2d9a8e6fcc25950452c0c0197fbbb2791e85321fb62f2e22041a38403af"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/dem_m.tif",
+      "snapshot": "baseline/original/results/geography/dem_m.tif",
+      "bytes": 841146,
+      "sha256": "c8552c3672805ab5c5ccdc0532654789ae9794f7f8bba893abdbee84839c3e2f"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/grid_metadata.json",
+      "snapshot": "baseline/original/results/geography/grid_metadata.json",
+      "bytes": 11587,
+      "sha256": "e22de9f89df04428cd66b88caf9b8acf1c47fe37587bc60c456dd5a795f2c525"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/lulc_2025_code.tif",
+      "snapshot": "baseline/original/results/geography/lulc_2025_code.tif",
+      "bytes": 12583,
+      "sha256": "7fe017074da73281a07942cfbd7d32237c5324e0bd9ec2af02e5f93db2228c60"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_after_geometric_valid.tif",
+      "snapshot": "baseline/original/results/geography/mux_after_geometric_valid.tif",
+      "bytes": 2157,
+      "sha256": "167149586c4acc7ba64ff8ff7745693f092642453cccfc5f21022b8cf17f4599"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_after_rpc_dem_channels.tif",
+      "snapshot": "baseline/original/results/geography/mux_after_rpc_dem_channels.tif",
+      "bytes": 3476524,
+      "sha256": "c1d50a69043b7be7eff99e5be18d7c40c74e531f6e0089961085855c1f6cf075"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_before_geometric_valid.tif",
+      "snapshot": "baseline/original/results/geography/mux_before_geometric_valid.tif",
+      "bytes": 2157,
+      "sha256": "167149586c4acc7ba64ff8ff7745693f092642453cccfc5f21022b8cf17f4599"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_before_rpc_dem_channels.tif",
+      "snapshot": "baseline/original/results/geography/mux_before_rpc_dem_channels.tif",
+      "bytes": 3438066,
+      "sha256": "68ff63277dc45e2f321249eb20e80f4ea5c423957f733e60bf61f4b783f9c6a6"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/roi_valid.tif",
+      "snapshot": "baseline/original/results/geography/roi_valid.tif",
+      "bytes": 2157,
+      "sha256": "167149586c4acc7ba64ff8ff7745693f092642453cccfc5f21022b8cf17f4599"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/sar_hh_logdn_power.tif",
+      "snapshot": "baseline/original/results/geography/sar_hh_logdn_power.tif",
+      "bytes": 865756,
+      "sha256": "9d7625579e8ece6a2e2d819cdbf33fb84f0c9267580be2eb1d2907794107e276"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/sar_hv_logdn_power.tif",
+      "snapshot": "baseline/original/results/geography/sar_hv_logdn_power.tif",
+      "bytes": 856182,
+      "sha256": "a65447e5094cbda0a61995dd20f4f1b7a059ae19e8dcaacd714c95bbc25eef08"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/slope_deg.tif",
+      "snapshot": "baseline/original/results/geography/slope_deg.tif",
+      "bytes": 884122,
+      "sha256": "edbd6f753715fc2c4f88f2841920855590a17bf53bd270663ee95f64728c6702"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_encoding.json",
+      "bytes": 1500,
+      "sha256": "7f38ef83d89a157f4fb21adfdf97bc0ee721b929d26c0f340eb3988c38150cd1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_predictions.json",
+      "bytes": 3170,
+      "sha256": "d85d3e7e848c2c2bfa8f9fa839dd0ec915cb6aa7092fde88a2cab91246bac070"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_fused.tif",
+      "bytes": 901380,
+      "sha256": "4337373c83c9a3601ab1892dc63aa5c95ebacf15f6443edb1b513978d36113fb"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_fused_newcore.tif",
+      "bytes": 12116,
+      "sha256": "86e41c559c564d450fb37994ba4d0679b6659dd56d4ad6a534f616898055fef1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_fused_water.tif",
+      "bytes": 17550,
+      "sha256": "5ac456fae4d29579a1dcc6f7b1b375eff90c9b94a5fd86c45ab51ea398f54932"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_nn.tif",
+      "bytes": 887985,
+      "sha256": "45ac9348a022e4d2a4a5f57522ec2d73a1bf2155b64bfe21698015ef556fd098"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_nn_newcore.tif",
+      "bytes": 11762,
+      "sha256": "7718cc2a5d677a8c6f0c526dcb581d83343027b2ab676a896af741ef1b63c9dd"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_nn_water.tif",
+      "bytes": 14605,
+      "sha256": "61439464ac87b5fd96a82f1a0b24dddc7fedff4c356ec1621528fcd43d1afc94"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_rf.tif",
+      "bytes": 888389,
+      "sha256": "d5d5ea1be71a8beb771a798dbe55599c7547001c1c565dbf42b94e996e147aba"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_rf_newcore.tif",
+      "bytes": 12956,
+      "sha256": "564fdf608c3d3c71c202d42df6cf7f265c9e6d5dd14bcc41a988c73258d1f831"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hh_p_rf_water.tif",
+      "bytes": 19751,
+      "sha256": "a20162a19e1f7b1262ceb1e7ad6f35ef991b4303bd1fd1d0433fcecf7601fbdf"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_encoding.json",
+      "bytes": 1500,
+      "sha256": "8314eb6066b7bfdf0557f925316134ddb966316944aaf3322ba89b464a87919a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_predictions.json",
+      "bytes": 3170,
+      "sha256": "fc1a1588f16445f1ee50bdc1c5844d00e804b04c9e48de3b79dd679e4156e508"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_fused.tif",
+      "bytes": 901612,
+      "sha256": "52a97bcc9bbd63e50833c4eb5f6209ac9db4816d692111f3885cbdf657c59955"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_fused_newcore.tif",
+      "bytes": 13268,
+      "sha256": "11f9911ce8e420f66695a4d573bd716f9db31d6ac5c03c65c01386465bc769b3"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_fused_water.tif",
+      "bytes": 18800,
+      "sha256": "40a3486d19099ec6cc379ce5199d8507d03c130efe076c96c49b189f1cb690aa"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_nn.tif",
+      "bytes": 887585,
+      "sha256": "eb107ab53be4fe0991f12f55757ed8eeb836793526122a95dc3f93438fe04af5"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_nn_newcore.tif",
+      "bytes": 12498,
+      "sha256": "db10e74167190fc68b1e88b84450bc0e24d8642ffbcb636fda38ea6af871407d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_nn_water.tif",
+      "bytes": 15667,
+      "sha256": "89515fb6db2f2029b14bd1b24630205f3f01c8fe0eb0c0af3f8b9329ba79583a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_rf.tif",
+      "bytes": 887999,
+      "sha256": "f1799c89a84fcda58ebdce5c37f0e7b0c7e293f0c3fb4a9ec5c5d17915a5e90d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_rf_newcore.tif",
+      "bytes": 14180,
+      "sha256": "d3b576c323b570110fb5a07453a74841d96d7d16f1dc5b2de6a18fd2cfef191c"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/cdf_hv_p_rf_water.tif",
+      "bytes": 20559,
+      "sha256": "eb7b3df2619d47a3604c0b92f4f4a44015cd9041be91329e2022a72605aac34d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/encoding_quantile_audit.csv",
+      "snapshot": "baseline/original/results/q2_transfer/encoding_quantile_audit.csv",
+      "bytes": 9065,
+      "sha256": "5fba64b4e6dc16dd6fc4f7ee575b3aafca43af6f1afb93537c57c9596f6c4ce7"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_encoding.json",
+      "bytes": 1509,
+      "sha256": "58dec4be4a3d115a35ee9009197b639c0a828842ccb6177fd302ca787d08a94a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_predictions.json",
+      "bytes": 3182,
+      "sha256": "dc7e339415150dee1dc16b7d27fc80ea0d6b021c86b1a8dd135124bd991ad542"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_fused.tif",
+      "bytes": 884935,
+      "sha256": "5f0f2a224faa3b202f1938a23a5e163eef581bbb1278b11fb27757b6887ebbaa"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_fused_newcore.tif",
+      "bytes": 1608,
+      "sha256": "ac481fe4bf6b2bd54e3047fde91c0cd69236cc1b0c6faec9ad54ee92ccc5d4fe"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_fused_water.tif",
+      "bytes": 1940,
+      "sha256": "07f85de50825a81c6e998e4c036bb364cd2257cc2e9da6900d65e5c3bab099ae"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_nn.tif",
+      "bytes": 843746,
+      "sha256": "7e71b0ce9057b168400ed377a4d0f13f06b957395858e8dde76d351f5301dfd7"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_nn_newcore.tif",
+      "bytes": 1640,
+      "sha256": "38425f9e40ca61e5a08fa8a264adfbf9fdcdb0b579d69a3f5af70db663be94d4"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_nn_water.tif",
+      "bytes": 1927,
+      "sha256": "3f31a6d2ad52a6348eca557b6c2ed676da92fa1305fe1f8983538bd067b837d9"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_rf.tif",
+      "bytes": 800450,
+      "sha256": "8e6581ab9b04909351e60ff36f58f83774bef8e46830ed63b81fc75427408189"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_rf_newcore.tif",
+      "bytes": 1716,
+      "sha256": "cd5f42b64b42d2f185d6fb17b681b2ef45d013f23b7eb8d48fce2d0c9dcbb141"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/linear_hh_p_rf_water.tif",
+      "bytes": 2411,
+      "sha256": "296a9c9fd6d74e0f7130f8b9ca0563589b8731ab62eadf38a94adba92dc58b6c"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/local_core_q2_evidence_class.tif",
+      "snapshot": "baseline/original/results/q2_transfer/local_core_q2_evidence_class.tif",
+      "bytes": 3622,
+      "sha256": "2a6638d0443a9c9db0fdf2719904aed4cc1e4088da34d81de04e634a22a84ea0"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/patch_origins.csv",
+      "snapshot": "baseline/original/results/q2_transfer/patch_origins.csv",
+      "bytes": 132,
+      "sha256": "5d99342566b13e76ee68115ca2b4df9a4878aa880fe7beee09f3a5a888ba1711"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_encoding.json",
+      "bytes": 1502,
+      "sha256": "1ee8f5568743a5a16e12dcd59a0fb930e522d8e8c788ff0d53097a0fb15586df"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_predictions.json",
+      "bytes": 3178,
+      "sha256": "d48dba36a989071ea6030fb60dea0ec9a5e59f1dc4a29fc71eb8fc0dbff499f3"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_fused.tif",
+      "bytes": 922257,
+      "sha256": "eec86cf0b0dce5565348ab2777f3b5f7909620cecd655fd6c18ad568871dcebf"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_fused_newcore.tif",
+      "bytes": 12228,
+      "sha256": "ca0026520deaf97f3c5f5fdfde58cceb680a062ac4ffe60fce2f3b50f36560a5"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_fused_water.tif",
+      "bytes": 21052,
+      "sha256": "248c3a5d3f4b3238ef8850b21c71bdb7a13b119f947b3438810f3e13fb20bed8"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_nn.tif",
+      "bytes": 908138,
+      "sha256": "216e69783b012f8a2d98d78490b148eb9e32dd17a9700815c134b5fb5031efbc"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_nn_newcore.tif",
+      "bytes": 10548,
+      "sha256": "a9dff84cec0fe3816a3e7674e6ec2f3ec3c446c7473183cc292b6f97aa138dc9"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_nn_water.tif",
+      "bytes": 14671,
+      "sha256": "a60a03c56ab02a15b32c2284f769f007f7d61ca6348ff9bc40efe7ffeb84ca36"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_rf.tif",
+      "bytes": 909366,
+      "sha256": "bc7762c19c86a298026b899962f5efa23d3e9f6cf31edd3b6465b844bf74335e"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_rf_newcore.tif",
+      "bytes": 14362,
+      "sha256": "6fff6c12451c8e1ae8bcf0962106ade83cafcb787e4828ccc22d6875550e9153"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hh_p_rf_water.tif",
+      "bytes": 25077,
+      "sha256": "de5d0c4c4d84131a247fc989a454bfaba9bf926acd8471c09b6d80d7005a2baa"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_encoding.json",
+      "bytes": 1502,
+      "sha256": "e4986bb4e6740f9675d6cf02f72a951756d1d9dd9f344e29f0e5a6b0d7929a9e"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_predictions.json",
+      "bytes": 3178,
+      "sha256": "4c0ce9142f7c6f100e9824392a1c7c7cd587bf41a8af8f301c417b33da448e6c"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_fused.tif",
+      "bytes": 920643,
+      "sha256": "d63b9f8376390a3dbf4c91e413ca1c4f9b85ce7ca88f8476217f1f7bce0d04bc"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_fused_newcore.tif",
+      "bytes": 13944,
+      "sha256": "7b56f1d8c13639be8b454ff9032e94aff7be7483aaa15ab2f0635e73a6d7572e"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_fused_water.tif",
+      "bytes": 21348,
+      "sha256": "6b68593c65da234d64b08421a2a132d95638486d78d3397c0304c6301c25250e"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_nn.tif",
+      "bytes": 905894,
+      "sha256": "f03024086382e0c42fba01f49065b2dee0d34a671e31c07fc055e95862b4d56f"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_nn_newcore.tif",
+      "bytes": 11730,
+      "sha256": "7986698cefda0726cdae0299ddef597bb17c6667c888b4295a6be4009ac31aea"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_nn_water.tif",
+      "bytes": 15643,
+      "sha256": "d6d9fdefd2a2ef7e28f8ce6f73d64cdf7297ae07e8c947c45c3d5442dd30b106"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_rf.tif",
+      "bytes": 911236,
+      "sha256": "3a67ee3a6bf112baee64fd2f2bff2304e030bba39afed5dcd58393591ec8b86d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_rf_newcore.tif",
+      "bytes": 15936,
+      "sha256": "e95ba6d26ba908de00bb9797cbff2088ecb0e6426b4e3e31d2a3098b507a5d0d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_cdf_hv_p_rf_water.tif",
+      "bytes": 25067,
+      "sha256": "67f27f9f1eb8da72222ee4a10d305d0cee9b2ef68d1c926978e8f00a56e4c187"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_encoding.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_encoding.json",
+      "bytes": 1511,
+      "sha256": "a60b683e7d0e11122589a5a10408c9c920ebaefc6a1e53c9d3353c48db9871a7"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_predictions.json",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_predictions.json",
+      "bytes": 3190,
+      "sha256": "e6067d355f5a0e623b17a85b14ae4a11084a38c34f07a7e2a3d58c5c511d0c01"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_fused.tif",
+      "bytes": 911824,
+      "sha256": "0ae0c8e523198ecfa6fe5a52a405ed13c5993117471b9cfd1eaf63a504fcbbcd"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_fused_newcore.tif",
+      "bytes": 1858,
+      "sha256": "ef5e32de0c21bc447f19800da4609b939f1110b36430be464ce0e5290994fdc7"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_fused_water.tif",
+      "bytes": 3204,
+      "sha256": "1b426d6b0dcd1bd9616dc546fba42b1d266b51b82d42ec6521ccd5ae4dac1c7d"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_nn.tif",
+      "bytes": 867631,
+      "sha256": "be9a13b0bc548c8a5319d561662401cef4c52cb6a1fa63dbfd7ce0062f1e5f70"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_nn_newcore.tif",
+      "bytes": 1890,
+      "sha256": "4868a0bb81441dd80f14bee385f2e41ec6948a0b2efbd6f936914e0c408f6ae3"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_nn_water.tif",
+      "bytes": 2787,
+      "sha256": "8ae69938a122374db91cad038be09d3169682b79a770fc8586cefd0380c67ca5"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_rf.tif",
+      "bytes": 871153,
+      "sha256": "d847a4dbbf44651a695839a4cec863ab6374da25f8006b2e295c4e0ef124936a"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf_newcore.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_rf_newcore.tif",
+      "bytes": 2118,
+      "sha256": "5a9390e14fa78788f34e723310cf9ecd23bd5ba1f840471f2d39d1f0f491a2d1"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf_water.tif",
+      "snapshot": "baseline/original/results/q2_transfer/pre_linear_hh_p_rf_water.tif",
+      "bytes": 4027,
+      "sha256": "97acec0ee5169ce3e1478a848417d1364c4bbbb9bcbb9a5e229b460c82f99eb9"
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/transfer_comparison.csv",
+      "snapshot": "baseline/original/results/q2_transfer/transfer_comparison.csv",
+      "bytes": 3945,
+      "sha256": "11a3a5e7eda7156ed1ffc536bc11022b255f2471eab14c9b9743160faef61ba2"
+    }
+  ],
+  "raw_archives": [
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-after.zip",
+      "bytes": 164053912,
+      "sha256": "54e435ec42a2badc68ccbc3c3af2d416cdd4b0de51f75e53661c51f5e4b92d6f",
+      "preserved_in_original_location": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-before.zip",
+      "bytes": 84882269,
+      "sha256": "128d2d7eaa88e915738118253a2bcef0f4c9f4b3171ebc0b9a0bd518e8fdfce4",
+      "preserved_in_original_location": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09GF3B_after.zip",
+      "bytes": 1506992556,
+      "sha256": "75aff745627d1ca0d1a77fc5d962d6e2baecfd6217af975a9cc76dd081e20f4e",
+      "preserved_in_original_location": true
+    }
+  ],
+  "legacy_loose_rawnew_npz_area_km2": 3.0908,
+  "legacy_reason_flagged_inside_common_km2": 1.8688,
+  "legacy_reason_extra_vs_central_unresolved_km2": 1.4804000000000002,
+  "finding": "Central nine reported areas and set identities are correct. Legacy rawnew NPZ and uncertainty-reason raster use the looser diagnostic support, not the central raw-new definition; preserve baseline and export corrected central-ledger reasons separately.",
+  "manuscript_baseline": "D:\\APMCM_A_Full_Project\\APMCM_A_Delivery\\08_\u8fde\u7eed\u6392\u7248_20261129\\APMCM_A_Improved_Main.pdf",
+  "new_analysis_outputs_only_under": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129"
+}

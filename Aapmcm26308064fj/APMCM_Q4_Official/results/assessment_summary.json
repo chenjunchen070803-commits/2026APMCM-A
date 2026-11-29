@@ -1,0 +1,31 @@
+{
+  "class_raster": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_change_class.tif",
+  "class_sha256": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c",
+  "roi_area_km2": 99.962,
+  "common_observed_km2": 99.962,
+  "unknown_km2": 0.3884,
+  "new_candidate_km2": 1.222,
+  "modeled_population": 23605.21048997651,
+  "modeled_population_on_unknown": 412.49869348222336,
+  "built_new_km2": 0.36920000000000003,
+  "crop_new_km2": 0.6372,
+  "road_water_overlap_km": 0.5713992070040401,
+  "assessment_units": 117,
+  "assessed_units": 117,
+  "low_elevation_cut_m": 73.63661499023438,
+  "facility_records_in_aoi": 0,
+  "primary_weight": [
+    0.5,
+    0.35,
+    0.15
+  ],
+  "weight_draws": 1000,
+  "thresholds_from_q2": "fraction component only; absolute tile-area thresholds not transferred across assessment support",
+  "observed_vs_assumed": "Imagery/GIS/WorldPop are source-backed; scores, geographic units, resource needs and weights are model assumptions.",
+  "modeled_population_exposed_lower": 110.25922026731611,
+  "modeled_population_exposed_central": 159.11606098331458,
+  "modeled_population_exposed_upper": 699.7855469511345,
+  "classification_unresolved_km2": 0.3884,
+  "no_observation_km2": 0.0,
+  "population_semantics": "WorldPop Global2 2025 constrained settlement-support population, not a count of displaced people; source NoData is not field-verified zero population."
+}

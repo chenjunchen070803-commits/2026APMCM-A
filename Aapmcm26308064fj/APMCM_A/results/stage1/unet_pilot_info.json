@@ -1,0 +1,14 @@
+{
+  "epochs": 2,
+  "max_training_tiles_per_epoch": 256,
+  "crop_size": 128,
+  "parameters": 29537,
+  "device": "CPU",
+  "runtime_seconds": 7.794473750999998,
+  "notes": [
+    "Pipeline pilot only: not fully trained; no final test.",
+    "BCE+Dice, masked suspected padding during training; evaluation two scopes.",
+    "First three optical channels + one SAR.",
+    "Class 1 semantic interpretation not established."
+  ]
+}

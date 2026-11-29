@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "development_tiles": 110,
+  "calibration_fit": 57,
+  "residual_only": 57,
+  "search_evaluations": 768,
+  "selected_map": "Grid_area",
+  "selected_area": "Map_hard_regional_affine"
+}

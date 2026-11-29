@@ -1,0 +1,3 @@
+region,buffer,calibration,quarantine,test,train,validation
+east,27,54,9,72,259,45
+west,32,60,0,85,292,65

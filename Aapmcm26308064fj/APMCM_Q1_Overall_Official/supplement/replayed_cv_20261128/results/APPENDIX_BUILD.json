@@ -1,0 +1,28 @@
+{
+  "build_mode": "Full original LaTeX source plus new supplemental input; no PDF concatenation",
+  "protected_original_sha256": {
+    "main.tex": "1d710d593e1933a0e9182d6f3e0a8b6b0749773d6171ed5c6e607c548ac2ac7b",
+    "main.pdf": "1bcb5e11bf689a5c7b3c2c3ca46464f89ccf210626831053f6fd44e2f942f072",
+    "data/spatial_cv_summary.csv": "982fda2099d920cf9475c5764e77aa331142dc1c1e182d8fde8a791bf83ed217",
+    "python_reference/rf_cooc.joblib": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "python_reference/rf_base.joblib": "41bdb19ff0f5236b1b1bcf290598dbffcc5424662d8bb8d54e5a05a10e903718",
+    "python_reference/reference_rf.joblib": "4e35df2d052f4fc09ba66d6999b49d7faf0fd10d8fe2732984d72a2c4ff7988f"
+  },
+  "original_pdf_modified": false,
+  "original_pages": 7,
+  "combined_pages": 8,
+  "combined_pdf_sha256": "775b8dcf6d033e877cb3211a3e55dd1985dbfc59b8e1c7a6a2805ca16412bf34",
+  "header_checks": [
+    "Page 1 of 8",
+    "Page 2 of 8",
+    "Page 3 of 8",
+    "Page 4 of 8",
+    "Page 5 of 8",
+    "Page 6 of 8",
+    "Page 7 of 8",
+    "Page 8 of 8"
+  ],
+  "wrapper": "main_with_replay.tex",
+  "undefined_references": false,
+  "overfull_warnings": false
+}

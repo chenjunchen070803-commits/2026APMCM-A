@@ -1,0 +1,13 @@
+{
+  "status":"Post-hoc extension after observing GMM/module/DN-convention diagnostics; fixed before these four full-chain cases",
+  "authorization":"Parent requested at mostfour20mor40m orthogonal end-to-end cases without delaying existing results",
+  "cases":{"east20":[0,1],"west20":[0,-1],"north20":[-1,0],"south20":[1,0]},
+  "coordinate_rule":"Array row,col integer shifts; map north is negative row.20m onepixel, no interpolation or fitted alignment correction.",
+  "changed_input":"Allfour Jan8 optical storage bands and Janvalid shift together. SAR/DN² features/GMMk3/posterior/slope stay fixed.",
+  "paired_support":"For each direction intersect original common support with shiftedJanvalid andfinite shiftedbands. Both unshifted and shifted branches use this exact support forCDF ranking, post/local/core accounting and comparisons.",
+  "local_rebuild":"Recompute C24, five-cell prewater components, distance-to-prewater and80m/C24<-.05 gates. PostGMMmembership remains>=.8 andslope<=10, mincomponent5. Baseline andshifted branches use samepairedpost support.",
+  "encoding_and_model":"Each direction has its own same-domainzero andshifted CDF-HH four-channelencoding, same551training sourceCDF/JanRGBslots3,2,1 andoriginalsmoothedHH. Replay unchangedQ2RF/areaNN/fusion withsame12patchorigins,weights andtau.5166666667; no scalar area calibration or model selection.",
+  "zero_gate":"First rerun originalcommon-domain CDF encoder andrequire bitwise equality toarchivedpre_cdf_hh patches, before newpairedsupport encodings.",
+  "outputs":"4casepairingtable,8input/encoding/inference records,NPZ/MAT maps andsame-supportmodel/local/core differences; no independentaccuracy or confidence claim",
+  "stop":"Exactlyfourdirections, no best-shiftchoice, no newthreshold/GMM/distancefactorsearch. Allcases reported, baseline untouched."
+}

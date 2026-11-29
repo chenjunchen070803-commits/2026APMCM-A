@@ -1,0 +1,6 @@
+{
+  "canonical_raw_km2": 1.6104,
+  "legacy_loose_raw_km2": 3.0908,
+  "canonical_definition": "central postwater AND NOT prewater",
+  "legacy_is_not_canonical": true
+}

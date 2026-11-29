@@ -1,0 +1,94 @@
+{
+  "status": "MATCHED_RESIDUAL_DIAGNOSTICS_PASS_REPORTING_NOT_RESELECTION",
+  "checked_at_utc": "2026-11-28T19:45:04.698910+00:00",
+  "policy_sha256": "72592480a05662c9a3bd25f07f72bdaf63367fafa0630a280e3a4508247ac9d0",
+  "selected_file_sha256": "55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21",
+  "maximum_independent_draw_difference_km2": 0.0,
+  "maximum_interval_endpoint_difference_km2": 4.440892098500626e-16,
+  "maximum_grade_probability_difference": 0.0,
+  "draws_per_policy_per_set": 2000,
+  "policies": 5,
+  "results": [
+    {
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "coverage": 0.9090909090909091,
+      "point_grade_accuracy": 0.7636363636363637,
+      "modal_grade_accuracy": 0.7818181818181819,
+      "review_fraction": 0.8272727272727273
+    },
+    {
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "coverage": 0.8545454545454545,
+      "point_grade_accuracy": 0.7727272727272727,
+      "modal_grade_accuracy": 0.7909090909090909,
+      "review_fraction": 0.7636363636363637
+    },
+    {
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "coverage": 0.8636363636363636,
+      "point_grade_accuracy": 0.7363636363636363,
+      "modal_grade_accuracy": 0.7818181818181819,
+      "review_fraction": 0.7545454545454545
+    },
+    {
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "coverage": 0.8818181818181818,
+      "point_grade_accuracy": 0.7727272727272727,
+      "modal_grade_accuracy": 0.8090909090909091,
+      "review_fraction": 0.7818181818181819
+    },
+    {
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "coverage": 0.8545454545454545,
+      "point_grade_accuracy": 0.7454545454545455,
+      "modal_grade_accuracy": 0.7818181818181819,
+      "review_fraction": 0.7545454545454545
+    },
+    {
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "coverage": 0.9044585987261147,
+      "point_grade_accuracy": 0.6878980891719745,
+      "modal_grade_accuracy": 0.7770700636942676,
+      "review_fraction": 0.821656050955414
+    },
+    {
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "coverage": 0.8152866242038217,
+      "point_grade_accuracy": 0.7133757961783439,
+      "modal_grade_accuracy": 0.7452229299363057,
+      "review_fraction": 0.7515923566878981
+    },
+    {
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "coverage": 0.7961783439490446,
+      "point_grade_accuracy": 0.7515923566878981,
+      "modal_grade_accuracy": 0.7515923566878981,
+      "review_fraction": 0.732484076433121
+    },
+    {
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "coverage": 0.8662420382165605,
+      "point_grade_accuracy": 0.6878980891719745,
+      "modal_grade_accuracy": 0.7579617834394905,
+      "review_fraction": 0.7961783439490446
+    },
+    {
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "coverage": 0.7961783439490446,
+      "point_grade_accuracy": 0.7643312101910829,
+      "modal_grade_accuracy": 0.7452229299363057,
+      "review_fraction": 0.7452229299363057
+    }
+  ],
+  "interpretation": "Half-RF/map gives development interval coverage88.18% and historical86.62%; these are empirical nominal90% envelopes. Point-grade accuracy is77.27% development and68.79% historical, with modal80.91% and75.80%. This sidecar describes already specified scalar policies after examining external results; it neither changes the OOF winner nor establishes a new segmentation mask or local target accuracy."
+}

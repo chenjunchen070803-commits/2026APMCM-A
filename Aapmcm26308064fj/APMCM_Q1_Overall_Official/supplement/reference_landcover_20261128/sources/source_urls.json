@@ -1,0 +1,22 @@
+{
+  "official_tile_grid.geojson": {
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/esa_worldcover_2020_grid.geojson",
+    "sha256": null,
+    "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+  },
+  "WorldCover_PUM_V2.0.pdf": {
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf",
+    "sha256": null,
+    "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+  },
+  "official_data_access.html": {
+    "url": "https://esa-worldcover.org/en/data-access",
+    "sha256": "44e2397a72cd970174e8e98921ba1908c40d5feba82a221b4ad00f4eb051bcd3",
+    "fetch_error": null
+  },
+  "official_download.py": {
+    "url": "https://raw.githubusercontent.com/ESA-WorldCover/esa-worldcover-datasets/main/scripts/download.py",
+    "sha256": null,
+    "fetch_error": "Optional full documentation/grid download deferred; official online manual and saved official data-access page verified, tile bounds additionally checked from COG GeoKeys."
+  }
+}

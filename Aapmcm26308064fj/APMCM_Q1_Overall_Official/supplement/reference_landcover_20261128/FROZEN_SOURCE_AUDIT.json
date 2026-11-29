@@ -1,0 +1,21 @@
+{
+  "status": "Frozen source/data correspondence verified; no scientific or prose edits after finalization",
+  "source_sha256": {
+    "run_reference_landcover.py": "d8b334a58f87bd1c76800b27229a2bb563c4c77ff665e0a3adbfe1f11ae843d0",
+    "audit_reference_landcover.py": "d57977af7a4a7ec71f9d1e4c0551ac2e543941cde1fa11c2b5b8c423d46f3879",
+    "PLOT_REFERENCE_LANDCOVER.m": "b9c65bc57db539fe474d180e266edd808e32a41007d027d61d3f848ca9e7f62a",
+    "sections/reference_landcover.tex": "c613865642bb8ff65fc6c373d46421b62e515e78bf77da1b3aad1ac947863e30",
+    "references.tex": "e363ba4c6240fd98c78ab36782897dadd3d8c25e92f846cdda11ba155ae8eec8",
+    "reference_landcover_main.tex": "c462e5eec06bc44ff8f775f1ea1ce7c411126cb0ad2633e15a77b56417893eaa"
+  },
+  "result_sha256": {
+    "per_tile_reference_class.csv": "2dbdae4cd7df5cdac38f42969b4796d4cca434d6cf061f0cb325e5149d20836f",
+    "reference_class_summary.csv": "132428964ebe2f443c1e815fa3eec2e4f9bcdd8dc6cbb54b87744a34d47c2452",
+    "georeference_audit.csv": "dbb5262586b46b1ade311905b74425ca38bf23176e94541250ee87e87a5c9a1d",
+    "INDEPENDENT_AUDIT.json": "46242cc7953ff75e76ee08e443b743bf1104b7813567ae18dacd95fa5098682f",
+    "COMPLETE.json": "3a4efd73c949171d079599bc5a98f7e5d382b56a72cd77f652901d18a60540f9",
+    "Reference_Landcover_20261128.pdf": "cb471aaf6ea2e0fa7cd1bbf9801b08d14ff18152430d33411df16531b7e6e910"
+  },
+  "independent_audit_reexecuted": true,
+  "audit_log": "audit_frozen.log"
+}

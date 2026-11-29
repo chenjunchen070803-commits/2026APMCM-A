@@ -1,0 +1,44 @@
+{
+  "seed": 20261126,
+  "split_counts": {
+    "train": 551,
+    "test": 157,
+    "calibration": 114,
+    "validation": 110,
+    "buffer": 59,
+    "quarantine": 9
+  },
+  "minimum_cross_role_center_m": 4153.974241796881,
+  "training_pixels": 105523,
+  "training_positive_fraction": 0.31189408944021685,
+  "sar_threshold": 0.23137254901960785,
+  "rf_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 16,
+    "n_jobs": 4,
+    "oob_score": false,
+    "random_state": 20261126,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "runtime_seconds": 9.310027357000024,
+  "limitations": [
+    "No final test or calibration metrics; only development validation.",
+    "Class 1 meaning unconfirmed. Area uses SAR grid; index alignment provisional.",
+    "Nine scale anomalies quarantined.",
+    "Suspected padding: all four optical channels zero AND SAR 255; not proven nodata.",
+    "First 3 optical channels only; fourth extra sample excluded."
+  ]
+}

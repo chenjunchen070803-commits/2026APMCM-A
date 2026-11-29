@@ -1,0 +1,15 @@
+﻿problem,purpose,file,inputs_and_scope
+Q1,RF22 historical training,APMCM_A/scripts/stage6_q1_features.py,Original Attachment1 images; use a replay copy
+Q1,Buffered spatial CV,APMCM_Q1_Overall_Official/supplement/replayed_cv_20261128/run_cv.py,Original training images and recorded split; separate from old Stage7
+Q1,MATLAB figures,APMCM_Q1_Overall_Official/matlab/RUN_Q1_NATURE_FIGURES.m,Saved source tables and optional example MAT
+Q2,Fusion calibration and grading,APMCM_Q2_Official/python/run_q2.py,Python3.12 environment; data ZIP for probability caches
+Q2,Frozen target inference,APMCM_Q2_Official/python/predict_q2_npz.py,Frozen models; encoded inputs from data ZIP
+Q2,Scalar balance follow-up,APMCM_Improvement_20261129/Q2/run_scalar_study.py,Retained fit/evaluation summaries; no predictor retraining
+Q3,Original geospatial pipeline,APMCM_Q3_Official/code/02_prepare_geography.py,Native official products external; DEM and metadata
+Q3,GMM encoding and module study,APMCM_Q3_Revision_20261129/scripts/model_study.py,Saved aligned arrays and original transfer arrays from data ZIP
+Q3,Near-event RTC diagnostics,APMCM_Q3_Revision_20261129/scripts/NEAR_04_sar_compare.py,AOI windows in data ZIP; restore baseline snapshot layout
+Q3,Current MATLAB figures,APMCM_Q3_Revision_20261129/matlab/plot_q3_observations.m,Ledger and SAR comparison MAT from data ZIP
+Q4,Mass-conserving population overlay,APMCM_Q4_Official/python/prepare_assessment.py,Q3 grid; WorldPop AOI; current source vectors
+Q4,Assessment and priorities,APMCM_Q4_Official/python/assess_flood.py,Original unchanged core/unknown class map; saved overlay
+Q5,LP MPC controller,APMCM_Q5_Official/python/controller.py,NumPy/SciPy environment
+Q5,Paired simulations,APMCM_Q5_Official/python/run_rescue.py,Q4 sectors; network inputs; run only in an output copy

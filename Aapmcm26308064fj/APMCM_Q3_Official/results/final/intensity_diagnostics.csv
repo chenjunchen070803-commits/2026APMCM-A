@@ -1,0 +1,8 @@
+scenario,area_km2,support_km2,fraction,percent,area_category,proportion_category,joint_category,component_conflict,interpretation
+Strict consensus,0.9132,99.962,0.00913547147916208,0.9135471479162081,III,I,III,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+Main consensus,1.222,99.962,0.01222464536523879,1.222464536523879,III,I,III,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+Local central,1.3804,99.962,0.013809247514055342,1.3809247514055343,III,I,III,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+Local upper,2.8084000000000002,99.962,0.028094675976871212,2.8094675976871213,IV,II,IV,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+Raw central new,1.6104,99.962,0.016110121846301596,1.6110121846301597,III,I,III,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+Linear-HH consensus stress,0.1164,99.962,0.0011644424881454953,0.11644424881454953,II,I,II,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"
+CDF-HV consensus stress,1.2436,99.962,0.012440727476441047,1.2440727476441047,III,I,III,True,"Frozen Q2 extent category on selected99.962km2 support; scale-specific screening, not depth or official severity"

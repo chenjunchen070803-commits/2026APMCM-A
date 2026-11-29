@@ -1,0 +1,10 @@
+﻿item,before,after,trace
+Primary nine areas,Reported values,Pixel-verified; unchanged,baseline/BASELINE.json
+Ancillary reason total,1.8688 km2 loose diagnostic scope,0.3884 km2 central unresolved reasons in separate corrected layer,ledger/reason_scope_correction.csv
+Near-event baseline,January optical + partial optical checks,New June27/July4 RTC numerical coverage and common-support optical comparison,near_event/final_evidence_status.csv
+GMM argument,k3 main while k4 lowerBIC,"k4 explicitly BIC winner; k3 retained as reference, not optimal water map",model_study/gmm_scenarios.csv
+Input encoding,Three different cores,Actual frozen-model replay + module and marginal diagnostics; differences retained,model_study/encoding_branch_ablation.csv
+DN interpretation,Squared-DN relative feature,XML and precedent checked; alternative full-chain1.8868 scenario reported,model_study/coupled_dn_convention/coupled_comparison.csv
+S2 offset,Legacy0 and minus0.1 ambiguously compared,C1/XML audit excludes double subtraction; weak follow-up remains,near_event/followup_c1_dn_check.json
+Geometry,Shoreline buffer / earlier follow-up adjustment,Original-image stable-land diagnostics + paired-support full-chain shifts,sensor_geometry/REGISTRATION_AUDIT.json
+Downstream,159.12 /412.50 modeled exposure,Same central masks retained; Q4/Q5 not rewritten,ledger/INTERFACE_CHECK.json

@@ -1,0 +1,78 @@
+{
+  "input_file": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\model_study\\coupled_dn_convention\\intensity_cdf_hh_patches.npz",
+  "input_sha256": "098efbba4ad012afc5e93095f98528ef0791fc53c9fd4654dcadc2f65f054247",
+  "encoding": {
+    "encoding_adapter_applied": true,
+    "common_grid_verified": true,
+    "absolute_coregistration_status": "Not independently GCP validated; true SAR GeoTIFF and optical RPC/DEM share UTM49 grid;80m shoreline buffer and shift sensitivity retained",
+    "optical_transform": "Standard MUX B/G/R/NIR storage order ASSUMED; slots3,2,1 mapped to attachment optical storage1,2,3; cdf histogram mapping using unlabelled 2026-01-08 support",
+    "sar_transform": "Conditional10log10(meanDN)20m then3x3linear-intensity mean, CDF-matched to original551training SAR uint8; structural DN convention scenario, not radiometric correction",
+    "source_dates": {
+      "rgb": "2026-01-08",
+      "sar": "2026-07-07",
+      "baseline": "2026-01-08"
+    },
+    "source_sensors": {
+      "optical": "CB04A MUX",
+      "sar": "GF3B FSII HHHV LEVEL2A GEC"
+    },
+    "local_validation_status": "Unvalidated structural interpretation; no target labels or parameter tuning; originalweights/threshold unchanged",
+    "optical_role": "pre-disaster",
+    "training_cdf_file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\training_input_cdf.csv",
+    "training_cdf_sha256": "fd15d319a08517237d2b363e6659997c385097b4fccc32d99ac9240682380273",
+    "working_resolution_m": 20,
+    "training_nominal_tile_scale": "Attachment per-pixel footprint differs; no claim of equal physical scale",
+    "patch_stride": 128,
+    "patches": 12,
+    "valid_pixels": 249905,
+    "adapter": "cdf",
+    "polarization": "hh",
+    "regional_area_calibration_applied": false,
+    "structural_stress": {
+      "base_protocol_sha256": "9067623cc280edb56a3404e7ca9e0e88b02049eba743d020c5430e1cd78d919a",
+      "scope": "Parent-authorized additional coupled DN-convention structural stress; baseline and all original weights/thresholds remain unchanged. Added before computing this coupled branch.",
+      "input": "sensor_geometry/radiometry_aligned_inputs.npz",
+      "input_sha256": "912fc6985dc2e22584f405e5ba61b7023b3dfbce2c1b0869f5751956c494cc81",
+      "structural_alternative": "NativevalidDN is averaged to20m then10log10(meanDN); local feature is3x3 mean in that linear intensity convention, followed by10log10. Baseline usesmean(DN虏). These are conditional interpretations, not a radiometric correction selected from results.",
+      "same_processing_gate": "Original04 saved change_arrays.hh after3x3 smoothing; original06 encoder reads that saved smoothed field. Therefore re-encode usinghh_log_meanDN_smoothed3, not unsmoothed20m. First reconstructbaselineDN虏 smoothed field andCDF encoding and require bitwise equality with original before interpreting any alternative.",
+      "local_model": "Fixedk3 GMM/fullcov/seed20261128/n_init3/reg_covar1e-5/max_iter300/samefitindices andsame local gates; reproduce sensor_geometry conditionalDN1 local mask before coupling.",
+      "encoding": "UnchangedJanRGB slots3,2,1, commonsupport,551training sourceCDF andoriginallabel-freeCDF algorithm; onlyHH numerical convention changes. Same12 patchorigins/stride and frozenQ2 checkpoints.",
+      "coupled_output": "Re-inferRF/areaNN/fused q usingfrozenweights/threshold; intersect newlocal with newfused-positive. Report all2x2old/newlocal versusold/newmodel-screen areas and maps, preservinglocal-only result1.7988km虏 separately.",
+      "interpretation": "Structural scenario, not groundtruth, correction efficacy, unseenaccuracy or justification to choose a smaller/larger flooded area. No baseline replacement."
+    },
+    "baseline_encoder_bitwise_reproduced": true
+  },
+  "encoding_sha256": "f42327787ef2e2181c306bcd7d33245bdd617e8a3b54573f4384331f09a9f695",
+  "frozen_selection_sha256": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+  "model_sha256": {
+    "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+    "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+  },
+  "fusion": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "network_mean": [
+    0.26164448261260986,
+    0.30545932054519653,
+    0.3364912271499634,
+    0.37012505531311035
+  ],
+  "network_std": [
+    0.07923946529626846,
+    0.09446358680725098,
+    0.12308523058891296,
+    0.27293306589126587
+  ],
+  "patches": 12,
+  "seconds": 1.0940000000118744,
+  "regional_area_calibration_applied": false,
+  "absolute_coregistration_status": "Not independently GCP validated; true SAR GeoTIFF and optical RPC/DEM share UTM49 grid;80m shoreline buffer and shift sensitivity retained",
+  "local_validity": "Unproven under sensor, quantization and acquisition-date shift. Common grid is not GCP validation. Output is a transfer score, not verified new inundation."
+}

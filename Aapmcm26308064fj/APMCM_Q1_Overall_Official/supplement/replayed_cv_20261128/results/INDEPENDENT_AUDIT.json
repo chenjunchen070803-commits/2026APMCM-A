@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "geometry_checks": [
+    {
+      "region": "east",
+      "fold": 0,
+      "test_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "region": "east",
+      "fold": 1,
+      "test_columns": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "region": "east",
+      "fold": 2,
+      "test_columns": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "region": "west",
+      "fold": 0,
+      "test_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "region": "west",
+      "fold": 1,
+      "test_columns": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "region": "west",
+      "fold": 2,
+      "test_columns": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "saved_model_spot_checks": [
+    {
+      "fold": 0,
+      "id": 1036,
+      "model": "RF7",
+      "confusion_counts": [
+        771,
+        141,
+        3201
+      ]
+    },
+    {
+      "fold": 0,
+      "id": 1036,
+      "model": "RF22",
+      "confusion_counts": [
+        1112,
+        109,
+        2860
+      ]
+    },
+    {
+      "fold": 1,
+      "id": 1001,
+      "model": "RF7",
+      "confusion_counts": [
+        6847,
+        1436,
+        4130
+      ]
+    },
+    {
+      "fold": 1,
+      "id": 1001,
+      "model": "RF22",
+      "confusion_counts": [
+        8015,
+        2253,
+        2962
+      ]
+    },
+    {
+      "fold": 2,
+      "id": 1006,
+      "model": "RF7",
+      "confusion_counts": [
+        21592,
+        4013,
+        8173
+      ]
+    },
+    {
+      "fold": 2,
+      "id": 1006,
+      "model": "RF22",
+      "confusion_counts": [
+        21518,
+        2649,
+        8247
+      ]
+    }
+  ],
+  "tested_ids_once": 551,
+  "paired_test_rows": 1102,
+  "zero_valid_tiles": 0,
+  "valid_pixels": 34933441,
+  "mae_reduction_pct": 20.583433688486274,
+  "original_source_map_files_unchanged": 30,
+  "historical_cv_reproduced": false,
+  "models_refit_by_audit": false
+}

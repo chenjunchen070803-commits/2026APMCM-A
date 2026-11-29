@@ -1,0 +1,807 @@
+{
+  "status": "PASS_WITH_TWO_MINOR_TEXT_FIXES_NO_NUMERIC_OR_ROLE_BLOCKER",
+  "checked_at_utc": "2026-11-28T19:51:24.167873+00:00",
+  "reviewed_files": {
+    "concise_content\\q2.tex": "3177aa552035660878f322aad9a983342904f39095662a5cc357077a92d32e6a",
+    "concise_content\\q3.tex": "e553b8f83f262bf2f9c3034179ac8c419c1e68559447e82f4b5a13adc3b51573",
+    "concise_content\\summary.tex": "70bf9bcd5120d10b15218ad37b0117ac6e1c4eb9c673d4d2c20567b203723fba",
+    "concise_content\\conclusions.tex": "0315d31ed20745e86b60d90b14db482bf7bdd209c7fb0c766af17bc88b6edfb3",
+    "appendix_content\\improvement_q2.tex": "df9b969c79a60e071e64d8c5ec2d32f8fbba8a6aeba825ce2b8f08a6b777518d",
+    "appendix_content\\improvement_q3.tex": "2d31f74875f313a1b7d4684a276199d3dbef0f4a1a20ad832dd1e99be64cd146"
+  },
+  "active_main": "D:\\APMCM_A_Full_Project\\APMCM_Improved_Paper_20261129\\main.tex",
+  "active_inputs": 44,
+  "active_publication_copies": [
+    "publication_content\\summary.tex",
+    "publication_content\\introduction.tex",
+    "publication_content\\description.tex",
+    "publication_content\\preparation.tex",
+    "publication_content\\q1.tex",
+    "publication_content\\q2.tex",
+    "publication_content\\q3.tex",
+    "publication_content\\q4.tex",
+    "publication_content\\q5.tex",
+    "publication_content\\conclusions.tex",
+    "publication_content\\future_work.tex"
+  ],
+  "duplicate_labels": {},
+  "undefined_references": [],
+  "undefined_citations": [],
+  "appendix_scalar_numbers_checked": 90,
+  "numeric_checks": [
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 0.07041,
+      "actual": 0.0704075394898788,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 27.49,
+      "actual": 27.487689874521692,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": -0.00365,
+      "actual": -0.003649690482301,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": -0.40147,
+      "actual": -0.4014659530531101,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 0.06273,
+      "actual": 0.0627261949208413,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 24.49,
+      "actual": 24.48882897322014,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": -0.01857,
+      "actual": -0.0185705222142789,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": -2.04276,
+      "actual": -2.042757443570685,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 0.0619,
+      "actual": 0.0618979666536624,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 24.17,
+      "actual": 24.16548175900882,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": -0.04411,
+      "actual": -0.0441100395948716,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": -4.8521,
+      "actual": -4.8521043554358805,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 0.0611,
+      "actual": 0.0610994510447798,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 23.85,
+      "actual": 23.85373461408713,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": -0.01111,
+      "actual": -0.0111101063482899,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": -1.22211,
+      "actual": -1.2221116983118971,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 0.06985,
+      "actual": 0.0698517787683541,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 27.27,
+      "actual": 27.27071625964475,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": -0.05442,
+      "actual": -0.0544187523518026,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": -5.98606,
+      "actual": -5.986062758698295,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 0.08438,
+      "actual": 0.0843758404447522,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 46.28,
+      "actual": 46.28044794712224,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 0.01844,
+      "actual": 0.018440737626294,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 2.8952,
+      "actual": 2.895195807328172,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 0.07813,
+      "actual": 0.0781283892574524,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 42.85,
+      "actual": 42.85369879769797,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 0.01193,
+      "actual": 0.0119338195216551,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 1.87361,
+      "actual": 1.8736096648998517,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 0.07218,
+      "actual": 0.0721766048558565,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 39.59,
+      "actual": 39.58912392960036,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 0.00044,
+      "actual": 0.000441776250509,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 0.06936,
+      "actual": 0.0693588713299231,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 0.07937,
+      "actual": 0.0793696446762387,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 43.53,
+      "actual": 43.53453180031365,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 0.01519,
+      "actual": 0.0151872785739745,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 2.3844,
+      "actual": 2.384402736114012,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 0.06873,
+      "actual": 0.0687267501443668,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 37.7,
+      "actual": 37.69686637626931,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": -0.01003,
+      "actual": -0.0100321855021768,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 1,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": -1.57505,
+      "actual": -1.5750531238417629,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 76.36,
+      "actual": 76.36363636363637,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 78.18,
+      "actual": 78.18181818181819,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 90.91,
+      "actual": 90.90909090909092,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 0.26864,
+      "actual": 0.2686355663350601,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_RF",
+      "printed": 82.73,
+      "actual": 82.72727272727273,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 77.27,
+      "actual": 77.27272727272727,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 79.09,
+      "actual": 79.0909090909091,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 85.45,
+      "actual": 85.45454545454545,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 0.2185,
+      "actual": 0.2184966567967186,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_raw_map",
+      "printed": 76.36,
+      "actual": 76.36363636363637,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 73.64,
+      "actual": 73.63636363636363,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 78.18,
+      "actual": 78.18181818181819,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 86.36,
+      "actual": 86.36363636363636,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 0.19524,
+      "actual": 0.1952387926709015,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "original_regional_L1",
+      "printed": 75.45,
+      "actual": 75.45454545454545,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 77.27,
+      "actual": 77.27272727272727,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 80.91,
+      "actual": 80.9090909090909,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 88.18,
+      "actual": 88.18181818181819,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 0.24264,
+      "actual": 0.2426363592534447,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "anchor_half_RF_map",
+      "printed": 78.18,
+      "actual": 78.18181818181819,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 74.55,
+      "actual": 74.54545454545455,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 78.18,
+      "actual": 78.18181818181819,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 85.45,
+      "actual": 85.45454545454545,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 0.20228,
+      "actual": 0.2022822440061268,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "development",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 75.45,
+      "actual": 75.45454545454545,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 68.79,
+      "actual": 68.78980891719745,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 77.71,
+      "actual": 77.70700636942675,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 90.45,
+      "actual": 90.44585987261148,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 0.23588,
+      "actual": 0.2358792090418983,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_RF",
+      "printed": 82.17,
+      "actual": 82.16560509554141,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 71.34,
+      "actual": 71.3375796178344,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 74.52,
+      "actual": 74.52229299363057,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 81.53,
+      "actual": 81.52866242038218,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 0.19501,
+      "actual": 0.1950148629214971,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_raw_map",
+      "printed": 75.16,
+      "actual": 75.15923566878982,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 75.16,
+      "actual": 75.15923566878982,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 75.16,
+      "actual": 75.15923566878982,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 79.62,
+      "actual": 79.61783439490446,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 0.18265,
+      "actual": 0.1826508693677426,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "original_regional_L1",
+      "printed": 73.25,
+      "actual": 73.24840764331209,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 68.79,
+      "actual": 68.78980891719745,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 75.8,
+      "actual": 75.79617834394905,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 86.62,
+      "actual": 86.62420382165605,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 0.21468,
+      "actual": 0.214679838727359,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "anchor_half_RF_map",
+      "printed": 79.62,
+      "actual": 79.61783439490446,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 76.43,
+      "actual": 76.43312101910828,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 74.52,
+      "actual": 74.52229299363057,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 79.62,
+      "actual": 79.61783439490446,
+      "tolerance": 0.0050000001
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 0.19059,
+      "actual": 0.1905931613251219,
+      "tolerance": 5.000100000000001e-06
+    },
+    {
+      "table": 2,
+      "phase": "historical",
+      "estimator": "regional_zero_sum_bounded",
+      "printed": 74.52,
+      "actual": 74.52229299363057,
+      "tolerance": 0.0050000001
+    }
+  ],
+  "new_relative_comparisons": {
+    "development_half_MAE_reduction_percent": 1.2900514379584338,
+    "development_half_absolute_bias_reduction_percent": 74.81274909220078,
+    "historical_half_MAE_increase_percent": 9.965888302376332
+  },
+  "fixed_half_OOF_score": 0.1263443407064287,
+  "findings": [
+    {
+      "id": "MINOR-01",
+      "severity": "MINOR",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improved_Paper_20261129\\references\\final_references.tex",
+      "line": 12,
+      "issue": "New dates8/12July incorrectly attributed entirely to Sentinel-2C, and accessed28November excludes the new29November downloads.",
+      "evidence": "Downloaded scene IDs are S2B_49QCF_20260708_0_L2A, S2C_49QCF_20260710_0_L2A, S2A_49QCF_20260712_0_L2A.",
+      "fix": "Use Sentinel-2A/B/C L2A observations and accessed28\u201329November2026, or list each scene/date/platform explicitly."
+    },
+    {
+      "id": "MINOR-02",
+      "severity": "MINOR",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improved_Paper_20261129\\concise_content\\q2.tex",
+      "line": 53,
+      "issue": "\u201cCorrected-total MAE improves12.09%/14.46%\u201d omits its comparator and now follows a table with several scalar alternatives, making the target ambiguous.",
+      "evidence": "These values describe original L1 total versusRF22, not fixed-half versusL1.",
+      "fix": "Write \u201cRelative toRF22, original L1-total MAE improves12.09% on development and14.46% historically.\u201d"
+    },
+    {
+      "id": "NOTE-01",
+      "severity": "NOTE",
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Improved_Paper_20261129\\concise_content\\q2.tex",
+      "line": 67,
+      "issue": "The prose says all13 recipes are retained in the Appendix, while the new appendix tabulates five selected policies and describes all13; the full13 rows are in source CSV/code evidence.",
+      "fix": "For exactness say \u201cAll13 recipe records are retained with the Appendix source data; Table...shows thefivepolicycomparison.\u201d No adverse-result omission was found."
+    }
+  ],
+  "scope_conclusions": [
+    "Half role, post-audit reporting choice and unchanged OOF winner are explicit in main and appendix.",
+    "PhaseI external failure, historical Half cost, unfavorable grade change and empirical interval coverage remain disclosed.",
+    "Q3 retains adverse optical evidence, empty clear denominators, encoding/GMM sensitivity and unverified absolute registration.",
+    "Printed external SAR maps are described as qualitative partial spatial/event-process evidence; no screenshot-derived20m accuracy or area truth is claimed.",
+    "NASA is explicitly WMS rendered-color availability evidence, not native250m science validation.",
+    "Human atlas is explicitly blank; no human independent confirmation is claimed.",
+    "Condensation removed repetitive caveats without removing any checked adverse scientific fact."
+  ],
+  "primary_publication_checks": [
+    {
+      "url": "https://www.mdpi.com/2072-4292/18/23/4011",
+      "support": "Author/title/date match; same-event separateSAR study supports regional contraction/downstream gain, not exactconsensusarea."
+    },
+    {
+      "url": "https://eslab.dgut.edu.cn/posts/guang-xi-heng-zhou-liu-lan-shui-ku-fa-sheng",
+      "support": "Universityjointlab notice documentsAIRSAT-05 acquisition2026-07-07T15:00:37; no raw acquisition obtained by this project."
+    }
+  ],
+  "manuscript_modified": false
+}

@@ -1,0 +1,7 @@
+{
+  "received_at_utc": "2026-11-28T19:35:31.813855+00:00",
+  "protocol": "APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\PROTOCOL.json",
+  "sha256": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+  "review": "PASS against frozen PhaseII addendum; six additions/common13 pool; oldL1 component refitted per OOF; weights use only current foldtrain and old551training q25; new phase disclosed as exploratory; no new PhaseII candidate results inspected.",
+  "status": "No method blocker before the prescribed run"
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "kind": "vector",
+    "path": "data\\source\\六蓝水库位置\\六蓝水库.shp",
+    "export": "data\\vectors\\六蓝水库_utm49.geojson",
+    "features": 1,
+    "fields": [
+      "plg_src",
+      "plg_a_km2",
+      "id_v11",
+      "id_grd_v13",
+      "lat",
+      "lon",
+      "geo_mtd",
+      "qa_rank",
+      "rv_mcm_v11",
+      "har_src",
+      "pnt_src",
+      "qc"
+    ],
+    "sample_properties": [
+      {
+        "plg_src": "HydroLAKES v1.0",
+        "plg_a_km2": 3.53926023825,
+        "id_v11": 4187.0,
+        "id_grd_v13": -999.0,
+        "lat": 22.960388,
+        "lon": 109.253088,
+        "geo_mtd": "geocoding (Google Maps)",
+        "qa_rank": "C1",
+        "rv_mcm_v11": -999.0,
+        "har_src": "GeoDAR v1.0 alone",
+        "pnt_src": "GeoDAR v1.0",
+        "qc": "georf: MD"
+      }
+    ],
+    "crs": "ESRI:54034",
+    "bbox": [
+      12160420.868,
+      2470411.3123000003,
+      12165112.5691,
+      2474222.6303000003
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\三级河流.shp",
+    "export": "data\\vectors\\三级河流_utm49.geojson",
+    "features": 4,
+    "fields": [
+      "FNODE_",
+      "TNODE_",
+      "LPOLY_",
+      "RPOLY_",
+      "LENGTH",
+      "HYD2_4M_",
+      "HYD2_4M_ID",
+      "GBCODE",
+      "NAME",
+      "LEVEL_RIVE",
+      "LEVEL_LAKE"
+    ],
+    "sample_properties": [
+      {
+        "FNODE_": 1974,
+        "TNODE_": 1975,
+        "LPOLY_": 1,
+        "RPOLY_": 1,
+        "LENGTH": 0.664,
+        "HYD2_4M_": 2119,
+        "HYD2_4M_ID": 1179,
+        "GBCODE": 21011,
+        "NAME": "",
+        "LEVEL_RIVE": 3,
+        "LEVEL_LAKE": 0
+      },
+      {
+        "FNODE_": 1964,
+        "TNODE_": 1981,
+        "LPOLY_": 1,
+        "RPOLY_": 1,
+        "LENGTH": 0.575,
+        "HYD2_4M_": 2127,
+        "HYD2_4M_ID": 1179,
+        "GBCODE": 21011,
+        "NAME": "",
+        "LEVEL_RIVE": 3,
+        "LEVEL_LAKE": 0
+      },
+      {
+        "FNODE_": 1975,
+        "TNODE_": 1981,
+        "LPOLY_": 1,
+        "RPOLY_": 795,
+        "LENGTH": 1.185,
+        "HYD2_4M_": 2128,
+        "HYD2_4M_ID": 1179,
+        "GBCODE": 23010,
+        "NAME": "",
+        "LEVEL_RIVE": 3,
+        "LEVEL_LAKE": 4
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.80038611807467,
+      22.561573028564453,
+      109.47644955132624,
+      22.879913330078125
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\县道.shp",
+    "export": "data\\vectors\\县道_utm49.geojson",
+    "features": 434,
+    "fields": [
+      "NAME",
+      "NETCLASS"
+    ],
+    "sample_properties": [
+      {
+        "NAME": "５７９县道",
+        "NETCLASS": 3.0
+      },
+      {
+        "NAME": "５７９县道",
+        "NETCLASS": 3.0
+      },
+      {
+        "NAME": "５７９县道",
+        "NETCLASS": 3.0
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.823796,
+      22.519883242601214,
+      109.58296513195818,
+      23.104139
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\国道.shp",
+    "export": "data\\vectors\\国道_utm49.geojson",
+    "features": 100,
+    "fields": [
+      "NAME",
+      "NETCLASS"
+    ],
+    "sample_properties": [
+      {
+        "NAME": "２０９国道",
+        "NETCLASS": 1.0
+      },
+      {
+        "NAME": "２０９国道",
+        "NETCLASS": 1.0
+      },
+      {
+        "NAME": "２０９国道",
+        "NETCLASS": 1.0
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      109.22452219271099,
+      22.50927620238924,
+      109.393375,
+      22.929194
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\省道.shp",
+    "export": "data\\vectors\\省道_utm49.geojson",
+    "features": 192,
+    "fields": [
+      "NAME",
+      "NETCLASS"
+    ],
+    "sample_properties": [
+      {
+        "NAME": "１０１省道",
+        "NETCLASS": 2.0
+      },
+      {
+        "NAME": "１０１省道",
+        "NETCLASS": 2.0
+      },
+      {
+        "NAME": "１０１省道",
+        "NETCLASS": 2.0
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.81545557730854,
+      22.522597087928517,
+      109.332867,
+      22.800849
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\铁路.shp",
+    "export": "data\\vectors\\铁路_utm49.geojson",
+    "features": 3,
+    "fields": [
+      "OBJECTID",
+      "RN",
+      "NAME",
+      "TYPE",
+      "Shape_Leng"
+    ],
+    "sample_properties": [
+      {
+        "OBJECTID": 174,
+        "RN": "2752",
+        "NAME": "黎钦",
+        "TYPE": "",
+        "Shape_Leng": 0.980381903037
+      },
+      {
+        "OBJECTID": 175,
+        "RN": "0071",
+        "NAME": "湘桂",
+        "TYPE": "",
+        "Shape_Leng": 0.534973839458
+      },
+      {
+        "OBJECTID": 203,
+        "RN": "0071",
+        "NAME": "湘桂",
+        "TYPE": "",
+        "Shape_Leng": 0.376502135137
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.79957669978226,
+      22.523644881361403,
+      109.02016070030356,
+      22.91976557952003
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\基础地理数据\\高速.shp",
+    "export": "data\\vectors\\高速_utm49.geojson",
+    "features": 163,
+    "fields": [
+      "OBJECTID",
+      "NAME",
+      "KIND",
+      "Shape_Leng"
+    ],
+    "sample_properties": [
+      {
+        "OBJECTID": 148657,
+        "NAME": "柳南高速公路",
+        "KIND": "00",
+        "Shape_Leng": 0.0145803613939
+      },
+      {
+        "OBJECTID": 148658,
+        "NAME": "柳南高速公路",
+        "KIND": "00",
+        "Shape_Leng": 0.000517824662337
+      },
+      {
+        "OBJECTID": 148663,
+        "NAME": "柳南高速公路",
+        "KIND": "00",
+        "Shape_Leng": 0.000113707394636
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.81393751802841,
+      22.847734061633012,
+      109.47718827495173,
+      22.906341612825184
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\横州市（横县）第七次人口普查数据\\横州市（横县）第七次人口普查数据.shp",
+    "export": "data\\vectors\\横州市（横县）第七次人口普查数据_utm49.geojson",
+    "features": 1,
+    "fields": [
+      "地名",
+      "区划码",
+      "县级",
+      "县级码",
+      "县级类",
+      "地级",
+      "地级码",
+      "地级类",
+      "省级",
+      "省级码",
+      "省级类",
+      "合计",
+      "男",
+      "女",
+      "性别比",
+      "非汉族",
+      "城镇人",
+      "乡村人",
+      "城区人",
+      "户数",
+      "人口数",
+      "户规模",
+      "一人户",
+      "一代户",
+      "二代户",
+      "三代户",
+      "四代以"
+    ],
+    "sample_properties": [
+      {
+        "地名": "横县",
+        "区划码": 450127,
+        "县级": "横县",
+        "县级码": 450127,
+        "县级类": "县",
+        "地级": "南宁市",
+        "地级码": 450100,
+        "地级类": "地级市",
+        "省级": "广西壮族自治区",
+        "省级码": 450000,
+        "省级类": "自治区",
+        "合计": 896099,
+        "男": 464266,
+        "女": 431833,
+        "性别比": 107.51,
+        "非汉族": 37.48,
+        "城镇人": 372273,
+        "乡村人": 523826,
+        "城区人": 0,
+        "户数": 294787,
+        "人口数": 858973,
+        "户规模": 2.91,
+        "一人户": 68227,
+        "一代户": 121472,
+        "二代户": 116350,
+        "三代户": 54364,
+        "四代以": 2601
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.79363067961225,
+      22.487028714903317,
+      109.61817881989668,
+      23.134742740385207
+    ]
+  },
+  {
+    "kind": "vector",
+    "path": "data\\source\\河网数据\\River network.shp",
+    "export": "data\\vectors\\River network_utm49.geojson",
+    "features": 386,
+    "fields": [
+      "OBJECTID",
+      "FID_river",
+      "Reach_ID",
+      "Next_down",
+      "Length_km",
+      "Log_Q_avg",
+      "Log_Q_var",
+      "Class_hydr",
+      "Temp_min",
+      "CMI_indx",
+      "Log_elev",
+      "Class_phys",
+      "Lake_wet",
+      "Stream_pow",
+      "Class_geom",
+      "Reach_type",
+      "Kmeans_30",
+      "FID_countr",
+      "COUNTRY",
+      "ID_0",
+      "国家名",
+      "Shape_Leng"
+    ],
+    "sample_properties": [
+      {
+        "OBJECTID": 1270781,
+        "FID_river": 2408692,
+        "Reach_ID": 41075849.0,
+        "Next_down": 41076990.0,
+        "Length_km": 9.01,
+        "Log_Q_avg": -0.23359,
+        "Log_Q_var": 0.3203,
+        "Class_hydr": 12.0,
+        "Temp_min": 13.2,
+        "CMI_indx": 0.182,
+        "Log_elev": 2.31175,
+        "Class_phys": 331.0,
+        "Lake_wet": 0.0,
+        "Stream_pow": 0.1218,
+        "Class_geom": 11.0,
+        "Reach_type": 511.0,
+        "Kmeans_30": 11.0,
+        "FID_countr": 0,
+        "COUNTRY": "CHINA",
+        "ID_0": "CHN",
+        "国家名": "中国",
+        "Shape_Leng": 0.0842830092427
+      },
+      {
+        "OBJECTID": 1270782,
+        "FID_river": 2408693,
+        "Reach_ID": 41075850.0,
+        "Next_down": 41076990.0,
+        "Length_km": 2.362,
+        "Log_Q_avg": -0.42713,
+        "Log_Q_var": 0.31867,
+        "Class_hydr": 12.0,
+        "Temp_min": 13.1,
+        "CMI_indx": 0.18,
+        "Log_elev": 2.32634,
+        "Class_phys": 331.0,
+        "Lake_wet": 0.0,
+        "Stream_pow": 0.02968,
+        "Class_geom": 11.0,
+        "Reach_type": 511.0,
+        "Kmeans_30": 11.0,
+        "FID_countr": 0,
+        "COUNTRY": "CHINA",
+        "ID_0": "CHN",
+        "国家名": "中国",
+        "Shape_Leng": 0.0222017790683
+      },
+      {
+        "OBJECTID": 1270991,
+        "FID_river": 2409140,
+        "Reach_ID": 41076295.0,
+        "Next_down": 41076991.0,
+        "Length_km": 1.732,
+        "Log_Q_avg": -0.83565,
+        "Log_Q_var": 0.31565,
+        "Class_hydr": 12.0,
+        "Temp_min": 13.1,
+        "CMI_indx": 0.178,
+        "Log_elev": 2.3483,
+        "Class_phys": 331.0,
+        "Lake_wet": 0.0,
+        "Stream_pow": 0.00814,
+        "Class_geom": 11.0,
+        "Reach_type": 511.0,
+        "Kmeans_30": 11.0,
+        "FID_countr": 0,
+        "COUNTRY": "CHINA",
+        "ID_0": "CHN",
+        "国家名": "中国",
+        "Shape_Leng": 0.016309222782
+      }
+    ],
+    "crs": "EPSG:4326",
+    "bbox": [
+      108.79578641535197,
+      22.506120555599253,
+      109.60416666655846,
+      23.11439025512844
+    ]
+  },
+  {
+    "kind": "raster",
+    "path": "data\\source\\DEM90m数据\\DEM 90m.img",
+    "shape": [
+      777,
+      989
+    ],
+    "bands": 1,
+    "dtype": [
+      "uint16"
+    ],
+    "crs": "EPSG:4326",
+    "bounds": [
+      108.79348658600009,
+      22.487240222000025,
+      109.61765325266676,
+      23.134740222000026
+    ],
+    "pixel_size": [
+      0.0008333333333333334,
+      0.0008333333333333334
+    ],
+    "nodata": 65535.0,
+    "min": 31.0,
+    "max": 975.0,
+    "value_counts": "continuous"
+  },
+  {
+    "kind": "raster",
+    "path": "data\\source\\土地利用（2025年10m）\\LULC10m_2025.tif",
+    "shape": [
+      7276,
+      8547
+    ],
+    "bands": 1,
+    "dtype": [
+      "uint8"
+    ],
+    "crs": "EPSG:32649",
+    "bounds": [
+      272980.0,
+      2487410.0,
+      358450.0,
+      2560170.0
+    ],
+    "pixel_size": [
+      10.0,
+      10.0
+    ],
+    "nodata": 15.0,
+    "min": 1.0,
+    "max": 11.0,
+    "value_counts": {
+      "1": 1956913,
+      "2": 18068778,
+      "4": 399035,
+      "5": 7969464,
+      "7": 5125530,
+      "8": 13419,
+      "10": 364,
+      "11": 935346
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "policy_id": "fixed_half_RF_map_area_balance_reporting_20261129",
+  "status": "Post-evaluation reporting policy, explicitly development-focused and descriptive",
+  "authorization": "Parent requested this existing predeclared candidate be reported as an area-balance alternative after examining PhaseII results. This is not the fitting-onlyOOF winner and not fresh blind evidence.",
+  "candidate_id": "anchor_half_RF_map",
+  "formula": "A_policy=0.5*A_RF22_hard+0.5*A_Grid_area_hard",
+  "coefficient_origin": "Both coefficients were fixed at0.5 in the PhaseII protocol before new six-candidate OOF/external results; the later reporting emphasis was chosen after seeing development/historical results.",
+  "phase2_protocol_sha256": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+  "phase2_frozen_selection_sha256": "55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21",
+  "unchanged_OOF_winner": "regional_zero_sum_bounded",
+  "selection_not_rewritten": true,
+  "scope": "Scalar attachment tile-area estimate only. The frozen Grid-area pixel probabilities, alpha2/7, threshold0.5166667, binary masks and original pixel IoU remain unchanged. No new model/recipe/parameter fitting or calibration selection.",
+  "comparators": ["anchor_RF","anchor_raw_map","original_regional_L1","anchor_half_RF_map","regional_zero_sum_bounded"],
+  "uncertainty": {
+    "seed": 20261128,
+    "draws": 2000,
+    "residual_source": "Only existing57 residual_only calibration rows. No new fitting uses them.",
+    "sampler": "Same sorted regional column-block banks and random stream as published baseline; each comparator has its own signed fractional residual values but matched sampled block/bank indices.",
+    "thresholds": "Original551-train four-grade area/share thresholds, unchanged.",
+    "coverage_claim": "Empirical nominal-central90% residual envelopes; no90%coverage guarantee."
+  },
+  "required_disclosure": "Report exact development MAE improvement vsRF/oldCal, absoluteBias improvement vsoldCal, and historical MAE/Bias costs. Preserve all13 candidate results and original PhaseI/PhaseII uncertainty. If the policy is emphasized in the paper, identify it as an explicit reporting/design preference rather than an OOF-selected success or improved segmentation.",
+  "output_directory": "policy_evaluation",
+  "stop_rule": "No additional candidate or coefficient expansion."
+}

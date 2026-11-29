@@ -1,0 +1,8 @@
+{
+  "native_fixture_max_probability_difference": {
+    "rf": 0.0,
+    "nn": 0.0
+  },
+  "uint16_rejected_before_prediction": true,
+  "no_output_for_invalid_input": true
+}

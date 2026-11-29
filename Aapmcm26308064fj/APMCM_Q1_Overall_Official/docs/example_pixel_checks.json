@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1240,
+    "labels_consistent": true,
+    "TP": 430,
+    "FP": 166,
+    "FN": 2083,
+    "counts_match_source": true
+  },
+  {
+    "id": 1024,
+    "labels_consistent": true,
+    "TP": 18044,
+    "FP": 720,
+    "FN": 2319,
+    "counts_match_source": true
+  },
+  {
+    "id": 1492,
+    "labels_consistent": true,
+    "TP": 579,
+    "FP": 1639,
+    "FN": 843,
+    "counts_match_source": true
+  },
+  {
+    "id": 1636,
+    "labels_consistent": true,
+    "TP": 1983,
+    "FP": 309,
+    "FN": 1683,
+    "counts_match_source": true
+  }
+]

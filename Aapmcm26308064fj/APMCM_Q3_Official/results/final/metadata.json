@@ -1,0 +1,132 @@
+{
+  "version": "Q3_REAL_PREOPT_CONSENSUS_v2",
+  "primary": "q3_newwater_main.tif",
+  "primary_alias": "primary_core.tif",
+  "crs": "EPSG:32649",
+  "resolution_m": 20,
+  "shape": [
+    614,
+    418
+  ],
+  "primary_area_km2": 1.222,
+  "consensus_lower_area_km2": 0.9132,
+  "local_area_km2": {
+    "lower": 0.9820000000000001,
+    "central": 1.3804,
+    "upper": 2.8084000000000002
+  },
+  "dates": {
+    "baseline": "2026-01-08",
+    "sar_event_observation": "2026-07-07",
+    "optical_model_input": "2026-01-08",
+    "followup_context": "2026-07-13"
+  },
+  "roi_wgs84": [
+    109.22,
+    22.88,
+    109.3,
+    22.99
+  ],
+  "roi_area_km2": 99.962,
+  "valid_local_km2": 99.962,
+  "valid_model_km2": 99.962,
+  "main_rule": "Q2 improved RF/area-UNet frozen fusion preOpt CDF-HH model-positive score>.5166667 AND local conservative newly observed water core",
+  "q2_alpha": 0.2857142857142857,
+  "q2_threshold": 0.5166666666666666,
+  "target_training": "none; label-free CDF encoder only",
+  "probability_semantics": "Q2 source-domain score and local uncalibrated memberships; not calibrated target flood probabilities",
+  "classification_semantics": {
+    "0": "uncertain/excluded classification, not universally missing observations",
+    "1": "dry",
+    "2": "persistent local water",
+    "3": "main consensus candidate",
+    "4": "retreat"
+  },
+  "uncertainty_reason": {
+    "0": "none",
+    "1": "boundary/terrain/core screen",
+    "2": "model disagreement",
+    "3": "main pre-optical/post-SAR model input unavailable"
+  },
+  "causal_scope": "Newly observed open-water candidates relative to January baseline; flood attribution, seasonality, canopy and dam operations not independently resolved",
+  "transfer_semantics": "Q2 output is source model-positive class, not total water; Jan8 pre-optical andJul7 post-SAR preserve source temporal roles; seasonal/coding/scale shift prohibit direct target accuracy claims",
+  "source_metadata": [
+    "../change/metadata.json",
+    "../q2_transfer/pre_cdf_hh_predictions.json",
+    "../q2_transfer/transfer_comparison.csv"
+  ],
+  "files": {
+    "primary_core.tif": {
+      "bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    "q3_after_valid.tif": {
+      "bytes": 2721,
+      "sha256": "4fa3992ab3312de0664c5255429c2b5cbf34b6327a846436a14ebed0ab3d1c10"
+    },
+    "q3_before_valid.tif": {
+      "bytes": 2715,
+      "sha256": "bc4c868493dbfda3eecb0206a5dd5eff3584f3e181459047d286418277f965cd"
+    },
+    "q3_change_class.tif": {
+      "bytes": 8347,
+      "sha256": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c"
+    },
+    "q3_common_valid.tif": {
+      "bytes": 2702,
+      "sha256": "439d84ba120621c7656e682d0528aeedd03da901c24b763fc441498cfc225e4d"
+    },
+    "q3_newwater_consensus_lower.tif": {
+      "bytes": 2758,
+      "sha256": "450c38cf0b0120f7f12a1e7d6dc7fd7ca7ab5a367e6142e55bbd01efd0c2bfd3"
+    },
+    "q3_newwater_local_central.tif": {
+      "bytes": 3520,
+      "sha256": "afe4a0fc56e3650ce5fa951e3aa069eb4e49e4f51908ec863e4ffd1039451edc"
+    },
+    "q3_newwater_local_lower.tif": {
+      "bytes": 2902,
+      "sha256": "059088d5c905cabeb44430603160bcc547fcfda98692ab09a84cdaa5c2c9cde9"
+    },
+    "q3_newwater_local_upper.tif": {
+      "bytes": 5920,
+      "sha256": "08a9bb93dd79d1930f22ced14558e8852f8528e479504ae7844869760290bcf5"
+    },
+    "q3_newwater_main.tif": {
+      "bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    "q3_newwater_membership.tif": {
+      "bytes": 892726,
+      "sha256": "49b840a4fce5e89ee94e4d42decdd1b47057d468820cc7b128f22d05fe1065c4"
+    },
+    "q3_postwater_mask.tif": {
+      "bytes": 4995,
+      "sha256": "f686d9124e39e7c64d6d2f1815c93b2bf6b90fd81762188d61a304007ffad48b"
+    },
+    "q3_postwater_membership.tif": {
+      "bytes": 889899,
+      "sha256": "6d6caa0474a56c9ddd696ee25bbf6f8f68ba0395e3fc5c7796beb7a8f95747ef"
+    },
+    "q3_prewater_mask.tif": {
+      "bytes": 4041,
+      "sha256": "65a92d2ab199a26efdceb39e2658e6447dfc5e55855bf900fd3f885a311288f1"
+    },
+    "q3_prewater_membership.tif": {
+      "bytes": 932434,
+      "sha256": "944c1ab0380136687f707d23c37edeea8a6f888869eeb01f07602fcf183c667a"
+    },
+    "q3_uncertainty_reason.tif": {
+      "bytes": 6740,
+      "sha256": "edc5d68894ee36090151baf5bdb04221a4698e388ff25605e3a6fa6672edcbf6"
+    },
+    "q3_valid_local.tif": {
+      "bytes": 2704,
+      "sha256": "aa002eaf68a35879bbbaa4aece0f5025bd294d155d648c2b0e7327f7d64ce02f"
+    },
+    "q3_valid_model.tif": {
+      "bytes": 2755,
+      "sha256": "a5fdc06bcd4253b81882183caa7ad6b72aeaf9646a37b8b27d9e713a2ddb4253"
+    }
+  }
+}

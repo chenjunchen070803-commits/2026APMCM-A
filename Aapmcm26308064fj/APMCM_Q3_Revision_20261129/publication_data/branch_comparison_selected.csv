@@ -1,0 +1,6 @@
+k,encoding,branch,model_positive_km2,local_km2,core_km2,local_removed_by_screen_km2,core_added_vs_canonical_km2,core_removed_vs_canonical_km2,label
+3,pre_cdf_hh,p_rf,23.3476,1.3804,1.2336,0.1468,0.0184,0.0068,RF22 (CDF-HH)
+3,pre_cdf_hh,p_nn,20.3204,1.3804,1.15,0.2304,0.0064,0.0784,Area U-Net (CDF-HH)
+3,pre_cdf_hh,p_fused,20.9172,1.3804,1.222,0.1584,0.0,0.0,Fusion (CDF-HH)
+3,pre_cdf_hv,p_fused,23.8852,1.3804,1.2436,0.1368,0.0244,0.0028,Fusion (CDF-HV)
+3,pre_linear_hh,p_fused,1.102,1.3804,0.1164,1.264,0.002,1.1076,Fusion (Linear-HH)

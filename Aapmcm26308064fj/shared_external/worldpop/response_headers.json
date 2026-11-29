@@ -1,0 +1,28 @@
+{
+  "url": "https://api.worldpop.org/v3/raster",
+  "headers": {
+    "Date": "Sat, 28 Nov 2026 10:41:13 GMT",
+    "Server": "nginx",
+    "Content-Type": "image/tiff",
+    "Content-Length": "1698286",
+    "x-total-population": "3379044.80",
+    "x-area-km2": "9166.4860",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-ratelimit-reset": "2026-11-29T00:00:00Z",
+    "x-ratelimit-minute-limit": "60",
+    "x-ratelimit-minute-remaining": "59",
+    "x-ratelimit-minute-reset": "2026-11-28T10:42:00Z",
+    "content-disposition": "attachment; filename=\"worldpop_population_2025_100m_area.tif\"",
+    "cache-control": "no-store",
+    "x-request-id": "6ae8d45f-5e5f-43ee-9194-bd64729e9ac2",
+    "x-response-time-ms": "277",
+    "X-Frame-Options": "DENY",
+    "Content-Security-Policy": "frame-ancestors 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Connection": "close"
+  },
+  "bytes": 1698286
+}

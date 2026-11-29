@@ -1,0 +1,24 @@
+{
+  "split_counts": {
+    "train": 551,
+    "test": 157,
+    "calibration": 114,
+    "validation": 110,
+    "buffer": 59,
+    "quarantine": 9
+  },
+  "experiment": "Stage6 22-feature RF dev prediction; Stage7 train-only spatial CV and transfer stress tests",
+  "label": "supplied positive label, not independently verified as newly inundated",
+  "external_landcover": "not available",
+  "spatial_model_selection": "training plus calibration; dev used for research comparison; previously exposed 157 test excluded in Stage6/7",
+  "area": "WGS84 ellipsoidal integration of georeferenced pixel edges; units km^2",
+  "references": [
+    "Stage6 development_summary.csv",
+    "Stage7 spatial_cv_summary.csv"
+  ],
+  "limitations": [
+    "RGB optical 4th channel spectral semantics unverified",
+    "SAR uint8 intensity not radiometrically calibrated",
+    "WorldCover missing"
+  ]
+}

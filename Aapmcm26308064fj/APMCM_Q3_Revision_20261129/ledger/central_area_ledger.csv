@@ -1,0 +1,10 @@
+mask,pixels,area_km2,definition
+common,249905,99.962,common
+pre,9073,3.6292,pre
+post,7483,2.9932000000000003,post
+persistent,3457,1.3828,persistent
+new_raw_central,4026,1.6104,central post water minus Jan reference water
+retreat,5616,2.2464,retreat
+local,3451,1.3804,local
+core,3055,1.222,core
+unresolved,971,0.3884,central raw new minus consensus core

@@ -1,0 +1,13 @@
+MUX_storage_channel,S2_band,n_nominal_aligned_land_cells,spearman_rho,units
+1,NIR,142987,-0.27773441801633675,storedDNvsprovider-scaledBOA;monotone association only
+1,red,142987,0.6042636218396413,storedDNvsprovider-scaledBOA;monotone association only
+1,green,142987,0.603066103491382,storedDNvsprovider-scaledBOA;monotone association only
+2,NIR,142987,-0.28521054758324554,storedDNvsprovider-scaledBOA;monotone association only
+2,red,142987,0.6507184145822829,storedDNvsprovider-scaledBOA;monotone association only
+2,green,142987,0.6513410930869706,storedDNvsprovider-scaledBOA;monotone association only
+3,NIR,142987,-0.34249336449313544,storedDNvsprovider-scaledBOA;monotone association only
+3,red,142987,0.6975251248286163,storedDNvsprovider-scaledBOA;monotone association only
+3,green,142987,0.6779879034282195,storedDNvsprovider-scaledBOA;monotone association only
+4,NIR,142987,0.48451314009042945,storedDNvsprovider-scaledBOA;monotone association only
+4,red,142987,-0.2750022783595399,storedDNvsprovider-scaledBOA;monotone association only
+4,green,142987,-0.23103472108519563,storedDNvsprovider-scaledBOA;monotone association only

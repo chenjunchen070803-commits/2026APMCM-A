@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260703T033057_L2A/product_metadata.xml",
+    "status": 200,
+    "sha256": "48a1393a8e1e7664a9f57ec4a8046a673d5b2aa5f0b756268e3ecb65c3b34628",
+    "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\metadata\\s2_c1_july03_product_metadata.xml"
+  },
+  {
+    "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/49/Q/CF/2026/7/S2C_T49QCF_20260703T033057_L2A/metadata.xml",
+    "status": 200,
+    "sha256": "187e9ed7ff5872175677c8271077177c2aa3948dd69c4a5cc8293ab4bed7cfe5",
+    "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\near_event\\metadata\\s2_c1_july03_granule_metadata.xml"
+  }
+]

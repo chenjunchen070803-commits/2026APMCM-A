@@ -1,0 +1,1329 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "actual pixels / common",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / pre",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / persistent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / new_raw_central",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / retreat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual pixels / unresolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "net difference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original Q3 source files unchanged",
+      "passed": true,
+      "detail": 150
+    },
+    {
+      "name": "three original archives unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q4/Q5 protected result files unchanged",
+      "passed": true,
+      "detail": 78
+    },
+    {
+      "name": "Q2 source/model inputs unchanged",
+      "passed": true,
+      "detail": 3
+    },
+    {
+      "name": "EPSG32649",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20m grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shape614x418",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "corrected reasons partition U",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reason1 .2300",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reason2 .1584",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no codebook confusion",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nine distinct dated checks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / S1_20260627_gmm_low_p90_all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / S1_20260627_gmm_low_p90_all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / L8_Jul01_QA",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / L8_Jul01_QA",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / S2_Jul03_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / S2_Jul03_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / S1_20260704_gmm_low_p90_all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / S1_20260704_gmm_low_p90_all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / s2_jul08",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / s2_jul08",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / landsat_jul09",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / landsat_jul09",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / s2_jul10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / s2_jul10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / S2_Jul12_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / S2_Jul12_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core support partition / S2_Jul13_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within-visible water / S2_Jul13_C1_XML",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "NA for no support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archived VERIFICATION.json",
+      "passed": true,
+      "detail": 102
+    },
+    {
+      "name": "archived INDEPENDENT_VERIFICATION.json",
+      "passed": true,
+      "detail": 285
+    },
+    {
+      "name": "archived STRUCTURAL_STRESS_VERIFICATION.json",
+      "passed": true,
+      "detail": 78
+    },
+    {
+      "name": "saved inference replay exact / pre_cdf_hh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "linear fusion mosaic roundoff / pre_cdf_hh",
+      "passed": true,
+      "detail": 2.895082745757449e-07
+    },
+    {
+      "name": "saved inference replay exact / pre_linear_hh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "linear fusion mosaic roundoff / pre_linear_hh",
+      "passed": true,
+      "detail": 2.1287373130896015e-07
+    },
+    {
+      "name": "saved inference replay exact / pre_cdf_hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "linear fusion mosaic roundoff / pre_cdf_hv",
+      "passed": true,
+      "detail": 3.1505312236834726e-07
+    },
+    {
+      "name": "k4 BIC winner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four required headings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "raw and fitted geometry distinct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source L1 excluded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original template / apmcmthesis.cls",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original template / apmcmthesis.cfg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original template / ControlSheet.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "only Q3 other sections unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonempty PDF pages / output/Q3_Revised_Section.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no overfull / Q3_Revised_Section.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no undefined references / Q3_Revised_Section.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonempty PDF pages / output/Q3_Technical_Evidence.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no overfull / Q3_Technical_Evidence.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no undefined references / Q3_Technical_Evidence.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonempty PDF pages / reading_preview/output/APMCM_A_Improved_Main.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no overfull / reading_preview/APMCM_A_Improved_Main.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no undefined references / reading_preview/APMCM_A_Improved_Main.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reading preview <=25pages",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "pages": {
+    "output/Q3_Revised_Section.pdf": 6,
+    "output/Q3_Technical_Evidence.pdf": 14,
+    "reading_preview/output/APMCM_A_Improved_Main.pdf": 25
+  },
+  "compile_logs": {
+    "Q3_Revised_Section.log": {
+      "overfull": [],
+      "undefined": []
+    },
+    "Q3_Technical_Evidence.log": {
+      "overfull": [],
+      "undefined": []
+    },
+    "reading_preview/APMCM_A_Improved_Main.log": {
+      "overfull": [],
+      "undefined": []
+    }
+  },
+  "original_files": [
+    {
+      "file": "APMCM_Q3_Official/code/01_intake_sar.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/02_prepare_geography.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/03_registration_audit.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/04_water_and_change.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/05_geometry_crosscheck.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/06_encode_q2_transfer.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/09_verify_and_tables.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/10_river_context_audit.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/11_intensity_diagnostics.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/12_pdf_qa.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/13_near_event_support.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/14_delivery_package.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/code/15_pdf_font_audit.py",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/intensity_diagnostics.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/intensity_metadata.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/metadata.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/optical_role_comparison.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_after_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_before_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_common_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_consensus_lower.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_central.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_lower.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_local_upper.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_newwater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_postwater_mask.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_postwater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_prewater_mask.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_prewater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_uncertainty_reason.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_valid_local.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/q3_valid_model.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/reproducibility_manifest.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/scenario_interface.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/final/verification.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/after_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/area_scenarios.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/before_c24.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/before_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/change_arrays.npz",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/change_class.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/common_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_cloud_candidate.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_numerical_clear_candidate.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/followup_water_candidate.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/geometric_shift_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/metadata.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/model_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_central.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_central_before_buffer.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_lower.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_raw_unbuffered.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/newwater_upper.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/postwater_mask.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/postwater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_distance_m.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_mask.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/change/prewater_membership.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/mux_followup_registered_channels.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/registered_arrays.npz",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/registration_summary.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/registration/stable_land_matches.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/aligned_arrays.npz",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/dem_m.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/grid_metadata.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/lulc_2025_code.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_after_geometric_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_after_rpc_dem_channels.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_before_geometric_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/mux_before_rpc_dem_channels.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/roi_valid.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/sar_hh_logdn_power.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/sar_hv_logdn_power.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/geography/slope_deg.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hh_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/cdf_hv_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/encoding_quantile_audit.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/linear_hh_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/local_core_q2_evidence_class.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/patch_origins.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hh_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_cdf_hv_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_encoding.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_predictions.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_fused_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_nn_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf_newcore.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/pre_linear_hh_p_rf_water.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q3_Official/results/q2_transfer/transfer_comparison.csv",
+      "same": true
+    }
+  ],
+  "archives": [
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-after.zip",
+      "same": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09CB04A-MUX-before.zip",
+      "same": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\\u5e7f\u897f\u5357\u5b81\u6a2a\u5dde\u5e02\u516d\u84dd\u6c34\u5e93\u51b3\u5824\u707e\u5bb3\uff0820260706\uff09GF3B_after.zip",
+      "same": true
+    }
+  ],
+  "downstream_files": [
+    {
+      "file": "APMCM_Q4_Official/results/assessment_maps.mat",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_summary.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_units.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/assessment_unit_id.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/boundary_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/entropy_weights.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/facilities_in_aoi.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/gis_inventory.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/grade_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/new_fraction_observed.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_conservation.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_people.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_primary_exposure.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/population_support_fraction.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/priority_score.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/priority_top15.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sectors.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/rescue_sector_id.tif",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/road_samples.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/road_water_samples.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/source_manifest.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/static_maps.mat",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/uncertainty_support.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/units_2km.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/units_static.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/verification.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/weight_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/assessment_summary.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/assessment_units.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/boundary_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/entropy_weights.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/facilities_in_aoi.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/gis_inventory.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/grade_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/population_conservation.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/priority_top15.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/rescue_sectors.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/road_samples.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/road_water_samples.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/source_manifest.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/uncertainty_support.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/units_2km.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/units_static.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/verification.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q4_Official/results/archive_v1_afteropt/weight_sensitivity.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/controller_trace.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/dispatch_trace.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/information_factorial_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/information_stress_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/network_maps.mat",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/network_protocol.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/paired_information_effects.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/paired_policy_effects.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/policy_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/road_network_vertices.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/route_vertices.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/sensitivity_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/sensitivity_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/staging_nodes.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/transport_routes.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/verification.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/controller_trace.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/dispatch_trace.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/information_factorial_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/information_stress_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/network_protocol.json",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/paired_information_effects.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/paired_policy_effects.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/policy_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/policy_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/road_network_vertices.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/route_vertices.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/sensitivity_runs.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/sensitivity_summary.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/staging_nodes.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/transport_routes.csv",
+      "same": true
+    },
+    {
+      "file": "APMCM_Q5_Official/results/archive_v1_afteropt/verification.json",
+      "same": true
+    }
+  ],
+  "Q2inputs": [
+    {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\rf22.joblib",
+      "same": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\normalized_unet.pt",
+      "same": true
+    },
+    {
+      "file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\area_unet.pt",
+      "same": true
+    }
+  ],
+  "scope": "Q3 only; no independent target truth claimed; other paper sections are a reading preview"
+}

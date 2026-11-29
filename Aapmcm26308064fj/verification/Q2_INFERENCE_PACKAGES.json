@@ -1,0 +1,8 @@
+{
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.8.0",
+  "torch": "2.15.0+cpu",
+  "joblib": "1.6.0"
+}

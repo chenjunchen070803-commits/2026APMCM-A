@@ -1,0 +1,32 @@
+[
+  {
+    "name": "PC_RTC",
+    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=sentinel-1-rtc&bbox=109.22%2C22.88%2C109.30%2C22.99&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-14T23%3A59%3A59Z&limit=100",
+    "query": {
+      "collections": "sentinel-1-rtc",
+      "bbox": "109.22,22.88,109.30,22.99",
+      "datetime": "2026-07-05T00:00:00Z/2026-07-14T23:59:59Z",
+      "limit": 100
+    },
+    "requested_utc": "2026-11-29T10:04:30.438183+00:00",
+    "status": 200,
+    "count": 0,
+    "items": [],
+    "next_links": []
+  },
+  {
+    "name": "Element84_GRD",
+    "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-1-grd&bbox=109.22%2C22.88%2C109.30%2C22.99&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-14T23%3A59%3A59Z&limit=100",
+    "query": {
+      "collections": "sentinel-1-grd",
+      "bbox": "109.22,22.88,109.30,22.99",
+      "datetime": "2026-07-05T00:00:00Z/2026-07-14T23:59:59Z",
+      "limit": 100
+    },
+    "requested_utc": "2026-11-29T10:04:30.438183+00:00",
+    "status": 200,
+    "count": 0,
+    "items": [],
+    "next_links": []
+  }
+]

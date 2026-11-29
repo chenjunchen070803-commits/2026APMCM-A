@@ -1,0 +1,12 @@
+2026-11-29T03:38:21.267068+08:00 PhaseII SELECT; audit-follow-up exploratory; no new external-candidate results parsed
+2026-11-29T03:38:21.429688+08:00 new OOF weighted_L1_pooled score 0.10860180350099552 MAE 0.07449930850273784 Bias 0.03420930351496626
+2026-11-29T03:38:21.433692+08:00 new OOF weighted_L1_regional score 0.1071355738741819 MAE 0.07236511143503079 Bias 0.03431495407157822
+2026-11-29T03:38:21.443095+08:00 new OOF anchor_raw_map score 0.11082392581391562 MAE 0.06973642882541511 Bias 0.041091740761930416
+2026-11-29T03:38:21.445893+08:00 new OOF anchor_RF score 0.15128814970592702 MAE 0.0962725669189154 Bias 0.05504019428871723
+2026-11-29T03:38:21.449387+08:00 new OOF anchor_half_RF_map score 0.12634434070642875 MAE 0.0782928008186727 Bias 0.048065967525323834
+2026-11-29T03:38:21.451217+08:00 new OOF anchor_half_oldL1_map score 0.09303406585025094 MAE 0.0662774088540542 Bias 0.02653007082873692
+2026-11-29T03:38:21.566873+08:00 FROZEN regional_zero_sum_bounded sha256 55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21 before new dev/historical candidate evaluation
+2026-11-29T03:39:05.188748+08:00 Evaluate13 fixed candidates after freeze 55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21 selected regional_zero_sum_bounded
+2026-11-29T03:39:07.804290+08:00 frozen result development regional_zero_sum_bounded MAE 0.06985177876835415 Bias -0.05441875235180268 no simultaneous MAE/absolute-Bias improvement
+2026-11-29T03:39:07.808199+08:00 frozen result historical regional_zero_sum_bounded MAE 0.0687267501443668 Bias -0.010032185502176834 no simultaneous MAE/absolute-Bias improvement
+2026-11-29T03:39:07.810691+08:00 COMPLETE, no further recipe expansion regional_zero_sum_bounded

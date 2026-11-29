@@ -1,0 +1,67 @@
+{
+  "input_file": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Revision_20261129\\model_study\\fullchain_shift\\south20_shift_inputs.npz",
+  "input_sha256": "e30ecdcdd67363aaab213c0b90b8f986cd5e80a5a0a17bd94eb00abb7f4a2ae7",
+  "encoding": {
+    "encoding_adapter_applied": true,
+    "common_grid_verified": true,
+    "absolute_coregistration_status": "Intentional synthetic Jan-image shift; common coordinate-grid verified, no physical alignment/GCP accuracy claimed",
+    "optical_transform": "Standard MUX B/G/R/NIR storage order ASSUMED; slots3,2,1 mapped to attachment optical storage1,2,3; cdf histogram mapping using unlabelled 2026-01-08 support; four-direction post-hoc20m full-chain stress south20_shift",
+    "sar_transform": "GF3B HH 10log10(DN power) scene-relative feature; cdf mapping to full551 valid-pixel training SAR uint8 distribution; encoding adaptation, NOT radiometric calibration",
+    "source_dates": {
+      "rgb": "2026-01-08",
+      "sar": "2026-07-07",
+      "baseline": "2026-01-08"
+    },
+    "source_sensors": {
+      "optical": "CB04A MUX",
+      "sar": "GF3B FSII HHHV LEVEL2A GEC"
+    },
+    "local_validation_status": "Post-hoc structural stress, no target labels or model/threshold changes",
+    "optical_role": "pre-disaster",
+    "training_cdf_file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\training_input_cdf.csv",
+    "training_cdf_sha256": "fd15d319a08517237d2b363e6659997c385097b4fccc32d99ac9240682380273",
+    "working_resolution_m": 20,
+    "training_nominal_tile_scale": "Attachment per-pixel footprint differs; no claim of equal physical scale",
+    "patch_stride": 128,
+    "patches": 12,
+    "valid_pixels": 249905,
+    "adapter": "cdf",
+    "polarization": "hh",
+    "regional_area_calibration_applied": false,
+    "paired_support_pixels": 249487,
+    "posthoc_protocol_sha256": "cc8aaf7d73ea866472fe7898223c2921629281c9a48ed55bab3ef8e18637ec51"
+  },
+  "encoding_sha256": "72e71576aee9ffa744dee6e92d4424aaac59de384f8460a23a6f5271dcae69e1",
+  "frozen_selection_sha256": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+  "model_sha256": {
+    "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+    "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+  },
+  "fusion": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "network_mean": [
+    0.26164448261260986,
+    0.30545932054519653,
+    0.3364912271499634,
+    0.37012505531311035
+  ],
+  "network_std": [
+    0.07923946529626846,
+    0.09446358680725098,
+    0.12308523058891296,
+    0.27293306589126587
+  ],
+  "patches": 12,
+  "seconds": 1.0309999999881256,
+  "regional_area_calibration_applied": false,
+  "absolute_coregistration_status": "Intentional synthetic Jan-image shift; common coordinate-grid verified, no physical alignment/GCP accuracy claimed",
+  "local_validity": "Unproven under sensor, quantization and acquisition-date shift. Common grid is not GCP validation. Output is a transfer score, not verified new inundation."
+}

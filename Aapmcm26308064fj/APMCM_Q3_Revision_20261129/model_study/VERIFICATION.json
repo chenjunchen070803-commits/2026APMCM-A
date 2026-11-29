@@ -1,0 +1,518 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "protocol frozen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical common exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical pre exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original saved smoothed HH exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original saved smoothed HV exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite GMM features",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "posterior components sum1/k2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "posterior components sum1/k3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "posterior components sum1/k4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "k3 posterior source parity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "mosaic positive weight everywhere",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh encoded input hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh checkpoint rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh checkpoint ordinary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh checkpoint area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh frozen alpha/tau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh patch fusion exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh replay p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh mosaic p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh hard replay p_rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh replay p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh mosaic p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh hard replay p_nn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh replay p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh mosaic p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hh hard replay p_fused",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh rational fusion algebra",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hh rational threshold unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh encoded input hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh checkpoint rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh checkpoint ordinary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh checkpoint area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh frozen alpha/tau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh patch fusion exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh replay p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh mosaic p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh hard replay p_rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh replay p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh mosaic p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh hard replay p_nn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh replay p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh mosaic p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_linear_hh hard replay p_fused",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh rational fusion algebra",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_linear_hh rational threshold unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv encoded input hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv checkpoint rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv checkpoint ordinary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv checkpoint area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv frozen alpha/tau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv patch fusion exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv replay p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv mosaic p_rf",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv hard replay p_rf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv replay p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv mosaic p_nn",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv hard replay p_nn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv replay p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv mosaic p_fused",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "pre_cdf_hv hard replay p_fused",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv rational fusion algebra",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre_cdf_hv rational threshold unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "population grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k2 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k2 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k3 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k3 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical k3 post",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical k3 new_raw_central",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical k3 local",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical k3 core",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k4 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gmm_k4 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legacy loose raw diagnostic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_Q2_screen nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_Q2_screen post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_buffer nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_buffer post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_clearland_C24 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_clearland_C24 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_pre_subtraction nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_pre_subtraction post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_slope nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_slope post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_post_and_local_component_filter nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_post_and_local_component_filter post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_SAR_membership nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "drop_SAR_membership post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_buffer_40 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_buffer_40 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_buffer_120 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_buffer_120 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_threshold_0.7 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_threshold_0.7 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_threshold_0.9 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_threshold_0.9 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_slope_5 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_slope_5 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_slope_15 nested masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "onefactor_slope_15 post partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all read source bytes unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "seconds": 10.26600000000326,
+  "baseline_unchanged": true,
+  "interpretation": "Accounting and replay checks, not independent target accuracy"
+}

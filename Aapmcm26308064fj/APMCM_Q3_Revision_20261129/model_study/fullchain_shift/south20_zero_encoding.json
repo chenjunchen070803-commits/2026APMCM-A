@@ -1,0 +1,30 @@
+{
+  "encoding_adapter_applied": true,
+  "common_grid_verified": true,
+  "absolute_coregistration_status": "Intentional synthetic Jan-image shift; common coordinate-grid verified, no physical alignment/GCP accuracy claimed",
+  "optical_transform": "Standard MUX B/G/R/NIR storage order ASSUMED; slots3,2,1 mapped to attachment optical storage1,2,3; cdf histogram mapping using unlabelled 2026-01-08 support; four-direction post-hoc20m full-chain stress south20_zero",
+  "sar_transform": "GF3B HH 10log10(DN power) scene-relative feature; cdf mapping to full551 valid-pixel training SAR uint8 distribution; encoding adaptation, NOT radiometric calibration",
+  "source_dates": {
+    "rgb": "2026-01-08",
+    "sar": "2026-07-07",
+    "baseline": "2026-01-08"
+  },
+  "source_sensors": {
+    "optical": "CB04A MUX",
+    "sar": "GF3B FSII HHHV LEVEL2A GEC"
+  },
+  "local_validation_status": "Post-hoc structural stress, no target labels or model/threshold changes",
+  "optical_role": "pre-disaster",
+  "training_cdf_file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\training_input_cdf.csv",
+  "training_cdf_sha256": "fd15d319a08517237d2b363e6659997c385097b4fccc32d99ac9240682380273",
+  "working_resolution_m": 20,
+  "training_nominal_tile_scale": "Attachment per-pixel footprint differs; no claim of equal physical scale",
+  "patch_stride": 128,
+  "patches": 12,
+  "valid_pixels": 249905,
+  "adapter": "cdf",
+  "polarization": "hh",
+  "regional_area_calibration_applied": false,
+  "paired_support_pixels": 249487,
+  "posthoc_protocol_sha256": "cc8aaf7d73ea866472fe7898223c2921629281c9a48ed55bab3ef8e18637ec51"
+}

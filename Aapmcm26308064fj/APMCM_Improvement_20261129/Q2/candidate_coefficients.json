@@ -1,0 +1,2350 @@
+{
+  "original_regional_L1/fold1": {
+    "parameters": {
+      "east": [
+        0.9513948505486234,
+        -0.00044619478759121796
+      ],
+      "west": [
+        0.5348154135306343,
+        0.0054417986458567035
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.3298561499620072,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.7711457471173772,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "original_regional_L1/fold2": {
+    "parameters": {
+      "east": [
+        1.0116273451447881,
+        0.00013623169997648121
+      ],
+      "west": [
+        0.6182204841204499,
+        0.004332043784630833
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.424309409946003,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.6369964979492994,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "original_regional_L1/fold3": {
+    "parameters": {
+      "east": [
+        0.9844678742316396,
+        -0.0007343539724025505
+      ],
+      "west": [
+        0.35053797134850156,
+        0.006194384699594614
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.5394138792751215,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.8091384761923591,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "original_regional_L1": {
+    "parameters": {
+      "east": [
+        0.9844345188650051,
+        -0.0007311463685239795
+      ],
+      "west": [
+        0.5348154135306328,
+        0.005441798645856771
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 27,
+        "objective": 2.2808357185664336,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 30,
+        "objective": 1.150785705595071,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "original_regional_L1",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 16.447498771088288,
+        "mae_km2": 0.060203884634412355,
+        "RAE": 0.2193953146407954,
+        "signedBias_km2": 0.014144358717185626,
+        "totalBias_km2": 0.8062284468795807,
+        "positive_tile_error_sum_km2": 2.1189249355205426,
+        "negative_tile_error_magnitude_km2": 1.3126964886409618,
+        "overestimated_tiles": 29,
+        "underestimated_tiles": 28,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "original_regional_L1",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 13.35325741419657,
+        "mae_km2": 0.084475396983942,
+        "RAE": 0.1816195543356593,
+        "signedBias_km2": 0.02944228205541413,
+        "totalBias_km2": 0.7949416154961815,
+        "positive_tile_error_sum_km2": 1.5378886670313079,
+        "negative_tile_error_magnitude_km2": 0.7429470515351262,
+        "overestimated_tiles": 13,
+        "underestimated_tiles": 14,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "original_regional_L1",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.0942413568917138,
+        "mae_km2": 0.0383595235198357,
+        "RAE": 0.373273655538377,
+        "signedBias_km2": 0.00037622771277997304,
+        "totalBias_km2": 0.011286831383399192,
+        "positive_tile_error_sum_km2": 0.581036268489235,
+        "negative_tile_error_magnitude_km2": 0.5697494371058358,
+        "overestimated_tiles": 16,
+        "underestimated_tiles": 14,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "pooled_L1_bounded/fold1": {
+    "parameters": {
+      "all": [
+        0.9529861225599632,
+        -0.0014885143603742064
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.3526118379492234,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "pooled_L1_bounded/fold2": {
+    "parameters": {
+      "all": [
+        1.0136722192197538,
+        -0.0009912424968588304
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.273398611522401,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "pooled_L1_bounded/fold3": {
+    "parameters": {
+      "all": [
+        0.9533218123070554,
+        -0.0017083988246791241
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.758731732998844,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "pooled_L1_bounded": {
+    "parameters": {
+      "all": [
+        0.952345627292301,
+        -0.0010689753067104177
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 57,
+        "objective": 3.8069308157316715,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_L1_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 16.83033681388546,
+        "mae_km2": 0.06678825992511706,
+        "RAE": 0.24339012988219458,
+        "signedBias_km2": 0.02086081560836416,
+        "totalBias_km2": 1.189066489676757,
+        "positive_tile_error_sum_km2": 2.497998652704214,
+        "negative_tile_error_magnitude_km2": 1.308932163027457,
+        "overestimated_tiles": 28,
+        "underestimated_tiles": 28,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_L1_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 12.869872646321397,
+        "mae_km2": 0.08493171046348683,
+        "RAE": 0.18260061454669377,
+        "signedBias_km2": 0.011539142504481785,
+        "totalBias_km2": 0.3115568476210082,
+        "positive_tile_error_sum_km2": 1.3023565150675762,
+        "negative_tile_error_magnitude_km2": 0.9907996674465681,
+        "overestimated_tiles": 11,
+        "underestimated_tiles": 15,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_L1_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.9604641675640635,
+        "mae_km2": 0.05045915444058422,
+        "RAE": 0.49101425943606386,
+        "signedBias_km2": 0.0292503214018583,
+        "totalBias_km2": 0.877509642055749,
+        "positive_tile_error_sum_km2": 1.195642137636638,
+        "negative_tile_error_magnitude_km2": 0.31813249558088896,
+        "overestimated_tiles": 17,
+        "underestimated_tiles": 13,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "regional_L1_bounded/fold1": {
+    "parameters": {
+      "east": [
+        0.9513948505486232,
+        -0.00044619478759121644
+      ],
+      "west": [
+        0.5348154135306339,
+        0.00544179864585672
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.329856149962007,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.7711457471173774,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "regional_L1_bounded/fold2": {
+    "parameters": {
+      "east": [
+        1.0116273451447884,
+        0.00013623169997634357
+      ],
+      "west": [
+        0.6182204841204496,
+        0.004332043784630842
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.4243094099460032,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.6369964979492992,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "regional_L1_bounded/fold3": {
+    "parameters": {
+      "east": [
+        0.9844678742316396,
+        -0.0007343539724025502
+      ],
+      "west": [
+        0.3505379713485009,
+        0.006194384699594649
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.539413879275121,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.8091384761923587,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "regional_L1_bounded": {
+    "parameters": {
+      "east": [
+        0.9844345188650052,
+        -0.0007311463685239692
+      ],
+      "west": [
+        0.5348154135306339,
+        0.00544179864585672
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 27,
+        "objective": 2.2808357185664327,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 30,
+        "objective": 1.1507857055950705,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "regional_L1_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 16.447498771088284,
+        "mae_km2": 0.06020388463441234,
+        "RAE": 0.21939531464079534,
+        "signedBias_km2": 0.014144358717185642,
+        "totalBias_km2": 0.8062284468795816,
+        "positive_tile_error_sum_km2": 2.118924935520542,
+        "negative_tile_error_magnitude_km2": 1.312696488640961,
+        "overestimated_tiles": 28,
+        "underestimated_tiles": 27,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_L1_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 13.353257414196573,
+        "mae_km2": 0.08447539698394196,
+        "RAE": 0.18161955433565924,
+        "signedBias_km2": 0.029442282055414253,
+        "totalBias_km2": 0.7949416154961848,
+        "positive_tile_error_sum_km2": 1.5378886670313088,
+        "negative_tile_error_magnitude_km2": 0.742947051535124,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 12,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_L1_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.0942413568917115,
+        "mae_km2": 0.038359523519835674,
+        "RAE": 0.37327365553837677,
+        "signedBias_km2": 0.00037622771277988956,
+        "totalBias_km2": 0.011286831383396687,
+        "positive_tile_error_sum_km2": 0.5810362684892336,
+        "negative_tile_error_magnitude_km2": 0.569749437105837,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 15,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "pooled_bias05_bounded/fold1": {
+    "parameters": {
+      "all": [
+        0.86229168782257,
+        -0.0010385543171227197
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.489902681508993,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "pooled_bias05_bounded/fold2": {
+    "parameters": {
+      "all": [
+        0.9423996329898697,
+        -0.003206611726900829
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.626316035119974,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "pooled_bias05_bounded/fold3": {
+    "parameters": {
+      "all": [
+        0.907538134983353,
+        -0.0024511653907822737
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 3.031230321350497,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "pooled_bias05_bounded": {
+    "parameters": {
+      "all": [
+        0.9075194912187595,
+        -0.0024511150359280104
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 57,
+        "objective": 4.115333832826113,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_bias05_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 15.641270324208707,
+        "mae_km2": 0.07219883917238795,
+        "RAE": 0.26310739137706896,
+        "signedBias_km2": 9.20316454623485e-17,
+        "totalBias_km2": 5.245803791353865e-15,
+        "positive_tile_error_sum_km2": 2.057666916413059,
+        "negative_tile_error_magnitude_km2": 2.057666916413054,
+        "overestimated_tiles": 21,
+        "underestimated_tiles": 35,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_bias05_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 12.073512607915724,
+        "mae_km2": 0.09902732626248938,
+        "RAE": 0.21290576315686438,
+        "signedBias_km2": -0.017955673732765326,
+        "totalBias_km2": -0.48480319078466383,
+        "positive_tile_error_sum_km2": 1.0944673091512747,
+        "negative_tile_error_magnitude_km2": 1.5792704999359386,
+        "overestimated_tiles": 7,
+        "underestimated_tiles": 19,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_bias05_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.567757716292983,
+        "mae_km2": 0.04805320079129668,
+        "RAE": 0.4676021043486561,
+        "signedBias_km2": 0.01616010635948896,
+        "totalBias_km2": 0.4848031907846688,
+        "positive_tile_error_sum_km2": 0.9631996072617844,
+        "negative_tile_error_magnitude_km2": 0.4783964164771156,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 16,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "regional_bias05_bounded/fold1": {
+    "parameters": {
+      "east": [
+        0.9124929805821167,
+        -0.002464547909466827
+      ],
+      "west": [
+        0.4843616160915272,
+        0.0074950309278809125
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.4789536777950594,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.7760851583206074,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "regional_bias05_bounded/fold2": {
+    "parameters": {
+      "east": [
+        1.0181577034804306,
+        -0.0034643863574699216
+      ],
+      "west": [
+        0.6289188433590811,
+        0.0036650335933796716
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.646908292714154,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.6420241481981823,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "regional_bias05_bounded/fold3": {
+    "parameters": {
+      "east": [
+        0.9546500267517326,
+        -0.0025784096730283863
+      ],
+      "west": [
+        0.4942100585182101,
+        0.004935951681717325
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.5807528934935773,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.837244241434751,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "regional_bias05_bounded": {
+    "parameters": {
+      "east": [
+        0.9546500267517326,
+        -0.0025784096730283863
+      ],
+      "west": [
+        0.5421430198414985,
+        0.005143599529217585
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 27,
+        "objective": 2.4045354211455745,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 30,
+        "objective": 1.1508422710731372,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "regional_bias05_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 15.783485198028895,
+        "mae_km2": 0.06112754833874761,
+        "RAE": 0.2227613347949016,
+        "signedBias_km2": 0.0024949977863191635,
+        "totalBias_km2": 0.14221487382019232,
+        "positive_tile_error_sum_km2": 1.8132425645644032,
+        "negative_tile_error_magnitude_km2": 1.671027690744211,
+        "overestimated_tiles": 22,
+        "underestimated_tiles": 33,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_bias05_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 12.70053067252058,
+        "mae_km2": 0.08642325867538804,
+        "RAE": 0.1858073981924355,
+        "signedBias_km2": 0.005267217548896024,
+        "totalBias_km2": 0.14221487382019266,
+        "positive_tile_error_sum_km2": 1.2378214290278349,
+        "negative_tile_error_magnitude_km2": 1.0956065552076422,
+        "overestimated_tiles": 8,
+        "underestimated_tiles": 17,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_bias05_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.082954525508314,
+        "mae_km2": 0.038361409035771246,
+        "RAE": 0.37329200335298096,
+        "signedBias_km2": -1.2490009027033011e-17,
+        "totalBias_km2": -3.7470027081099033e-16,
+        "positive_tile_error_sum_km2": 0.5754211355365684,
+        "negative_tile_error_magnitude_km2": 0.5754211355365688,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 16,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "pooled_zero_sum_bounded/fold1": {
+    "parameters": {
+      "all": [
+        0.86229168782257,
+        -0.0010385543171227197
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.489902681508993,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "pooled_zero_sum_bounded/fold2": {
+    "parameters": {
+      "all": [
+        0.9423996329898697,
+        -0.003206611726900829
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 2.626316035119974,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "pooled_zero_sum_bounded/fold3": {
+    "parameters": {
+      "all": [
+        0.907538134983353,
+        -0.0024511653907822737
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 38,
+        "objective": 3.031230321350497,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "pooled_zero_sum_bounded": {
+    "parameters": {
+      "all": [
+        0.9075194912187595,
+        -0.0024511150359280104
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "all",
+        "rows": 57,
+        "objective": 4.115333832826113,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_zero_sum_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 15.641270324208707,
+        "mae_km2": 0.07219883917238795,
+        "RAE": 0.26310739137706896,
+        "signedBias_km2": 9.20316454623485e-17,
+        "totalBias_km2": 5.245803791353865e-15,
+        "positive_tile_error_sum_km2": 2.057666916413059,
+        "negative_tile_error_magnitude_km2": 2.057666916413054,
+        "overestimated_tiles": 21,
+        "underestimated_tiles": 35,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_zero_sum_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 12.073512607915724,
+        "mae_km2": 0.09902732626248938,
+        "RAE": 0.21290576315686438,
+        "signedBias_km2": -0.017955673732765326,
+        "totalBias_km2": -0.48480319078466383,
+        "positive_tile_error_sum_km2": 1.0944673091512747,
+        "negative_tile_error_magnitude_km2": 1.5792704999359386,
+        "overestimated_tiles": 7,
+        "underestimated_tiles": 19,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "pooled_zero_sum_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.567757716292983,
+        "mae_km2": 0.04805320079129668,
+        "RAE": 0.4676021043486561,
+        "signedBias_km2": 0.01616010635948896,
+        "totalBias_km2": 0.4848031907846688,
+        "positive_tile_error_sum_km2": 0.9631996072617844,
+        "negative_tile_error_magnitude_km2": 0.4783964164771156,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 16,
+        "zero_reference_tiles": 0
+      }
+    ]
+  },
+  "regional_zero_sum_bounded/fold1": {
+    "parameters": {
+      "east": [
+        0.9124929805821167,
+        -0.002464547909466827
+      ],
+      "west": [
+        0.4843616160915273,
+        0.007495030927880911
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.4789536777950594,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.7760851583206074,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1018,
+      1020,
+      1072,
+      1074,
+      1127,
+      1129,
+      1181,
+      1183,
+      1231,
+      1233,
+      1282,
+      1284,
+      1333,
+      1335,
+      1385,
+      1387,
+      1436,
+      1438,
+      1519,
+      1521,
+      1575,
+      1577,
+      1627,
+      1629,
+      1679,
+      1681,
+      1731,
+      1733,
+      1783,
+      1785,
+      1835,
+      1837,
+      1887,
+      1889,
+      1945,
+      1947,
+      1951,
+      1968
+    ],
+    "test_ids": [
+      1016,
+      1070,
+      1125,
+      1179,
+      1229,
+      1280,
+      1331,
+      1383,
+      1434,
+      1517,
+      1573,
+      1625,
+      1677,
+      1729,
+      1781,
+      1833,
+      1885,
+      1929,
+      1943
+    ]
+  },
+  "regional_zero_sum_bounded/fold2": {
+    "parameters": {
+      "east": [
+        0.9708732522993043,
+        -0.003303496146619108
+      ],
+      "west": [
+        0.628918843359081,
+        0.0036650335933796786
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.6805769108417496,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.6420241481981821,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1020,
+      1070,
+      1074,
+      1125,
+      1129,
+      1179,
+      1183,
+      1229,
+      1233,
+      1280,
+      1284,
+      1331,
+      1335,
+      1383,
+      1387,
+      1434,
+      1438,
+      1517,
+      1521,
+      1573,
+      1577,
+      1625,
+      1629,
+      1677,
+      1681,
+      1729,
+      1733,
+      1781,
+      1785,
+      1833,
+      1837,
+      1885,
+      1889,
+      1929,
+      1943,
+      1947,
+      1968
+    ],
+    "test_ids": [
+      1018,
+      1072,
+      1127,
+      1181,
+      1231,
+      1282,
+      1333,
+      1385,
+      1436,
+      1519,
+      1575,
+      1627,
+      1679,
+      1731,
+      1783,
+      1835,
+      1887,
+      1945,
+      1951
+    ]
+  },
+  "regional_zero_sum_bounded/fold3": {
+    "parameters": {
+      "east": [
+        0.9529062716574128,
+        -0.0025736999732676427
+      ],
+      "west": [
+        0.49421005851821004,
+        0.004935951681717328
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 18,
+        "objective": 1.5833502732785243,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 20,
+        "objective": 0.8372442414347508,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "train_ids": [
+      1016,
+      1018,
+      1070,
+      1072,
+      1125,
+      1127,
+      1179,
+      1181,
+      1229,
+      1231,
+      1280,
+      1282,
+      1331,
+      1333,
+      1383,
+      1385,
+      1434,
+      1436,
+      1517,
+      1519,
+      1573,
+      1575,
+      1625,
+      1627,
+      1677,
+      1679,
+      1729,
+      1731,
+      1781,
+      1783,
+      1833,
+      1835,
+      1885,
+      1887,
+      1929,
+      1943,
+      1945,
+      1951
+    ],
+    "test_ids": [
+      1020,
+      1074,
+      1129,
+      1183,
+      1233,
+      1284,
+      1335,
+      1387,
+      1438,
+      1521,
+      1577,
+      1629,
+      1681,
+      1733,
+      1785,
+      1837,
+      1889,
+      1947,
+      1968
+    ]
+  },
+  "regional_zero_sum_bounded": {
+    "parameters": {
+      "east": [
+        0.9439602818428298,
+        -0.0025495377923360403
+      ],
+      "west": [
+        0.5421430198414987,
+        0.005143599529217577
+      ]
+    },
+    "diagnostic": [
+      {
+        "region": "east",
+        "rows": 27,
+        "objective": 2.4102447754372855,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      },
+      {
+        "region": "west",
+        "rows": 30,
+        "objective": 1.1508422710731372,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "max_fitting_bound_violation": 0.0
+      }
+    ],
+    "full_fit_metrics": [
+      {
+        "phase": "full_fit",
+        "estimator": "regional_zero_sum_bounded",
+        "region": "all",
+        "tiles": 57,
+        "reference_sum_km2": 15.641270324208703,
+        "prediction_sum_km2": 15.641270324208703,
+        "mae_km2": 0.062475211342288124,
+        "RAE": 0.227672495436561,
+        "signedBias_km2": -5.112869192352694e-18,
+        "totalBias_km2": -2.914335439641036e-16,
+        "positive_tile_error_sum_km2": 1.7805435232552114,
+        "negative_tile_error_magnitude_km2": 1.7805435232552116,
+        "overestimated_tiles": 22,
+        "underestimated_tiles": 33,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_zero_sum_bounded",
+        "region": "east",
+        "tiles": 27,
+        "reference_sum_km2": 12.55831579870039,
+        "prediction_sum_km2": 12.55831579870039,
+        "mae_km2": 0.08926832501619576,
+        "RAE": 0.19192420497075827,
+        "signedBias_km2": 9.25185853854297e-18,
+        "totalBias_km2": 2.498001805406602e-16,
+        "positive_tile_error_sum_km2": 1.2051223877186428,
+        "negative_tile_error_magnitude_km2": 1.2051223877186428,
+        "overestimated_tiles": 8,
+        "underestimated_tiles": 18,
+        "zero_reference_tiles": 1
+      },
+      {
+        "phase": "full_fit",
+        "estimator": "regional_zero_sum_bounded",
+        "region": "west",
+        "tiles": 30,
+        "reference_sum_km2": 3.082954525508314,
+        "prediction_sum_km2": 3.0829545255083133,
+        "mae_km2": 0.03836140903577124,
+        "RAE": 0.3732920033529809,
+        "signedBias_km2": -1.896631000401309e-17,
+        "totalBias_km2": -5.689893001203927e-16,
+        "positive_tile_error_sum_km2": 0.5754211355365684,
+        "negative_tile_error_magnitude_km2": 0.5754211355365688,
+        "overestimated_tiles": 14,
+        "underestimated_tiles": 15,
+        "zero_reference_tiles": 0
+      }
+    ]
+  }
+}

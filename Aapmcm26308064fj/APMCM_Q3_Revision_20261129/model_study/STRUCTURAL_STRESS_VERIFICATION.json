@@ -1,0 +1,396 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "all baseline snapshots unchanged",
+      "passed": true,
+      "detail": 150
+    },
+    {
+      "name": "coupled original core exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled area/oldlocal_oldscreen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled area/newlocal_oldscreen_local_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled area/oldlocal_newscreen_model_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled area/newlocal_newscreen_coupled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled input hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled encoding hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled checkpoint IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exactly four posthoc cases",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support/east20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support area/east20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/east20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/east20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed SAR input channel zero-vs-shift/east20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support/west20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support area/west20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/west20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/west20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed SAR input channel zero-vs-shift/west20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support/north20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support area/north20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/north20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/north20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed SAR input channel zero-vs-shift/north20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support/south20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paired support area/south20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/south20_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same paired support in model input/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen checkpoints/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen input hashes/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "patch fusion formula/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mosaic reconstruction/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed Jan/local gates/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reconstructed fullchain core/south20_shift",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed SAR input channel zero-vs-shift/south20",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "interpretation": "Structural scenario arithmetic and checkpoint replay only, not flood accuracy or positional confidence"
+}

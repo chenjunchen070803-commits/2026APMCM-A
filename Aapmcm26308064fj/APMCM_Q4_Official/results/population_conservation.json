@@ -1,0 +1,20 @@
+{
+  "source": "D:\\APMCM_A_Full_Project\\shared_external\\worldpop\\worldpop_2025_hengzhou_100m.tif",
+  "source_year": 2025,
+  "source_units": "modeled persons per native 100m grid cell",
+  "target_units": "persons per 20m cell allocated by exact projected overlap fractions",
+  "source_cells_intersecting": 3160,
+  "intersecting_source_full_count": 23873.11206328869,
+  "expected_clipped_population": 23605.210489976704,
+  "allocated_population": 23605.210489976507,
+  "absolute_conservation_residual": 1.964508555829525e-10,
+  "roi_area_km2": 99.962,
+  "coverage_fraction_min": 0.0,
+  "coverage_fraction_mean": 0.24438711330891774,
+  "normalization_to_2020_census": false,
+  "assessment_units": 117,
+  "road_features": 48,
+  "road_length_km": 25.910530969073427,
+  "facility_records": 0,
+  "elapsed_seconds": 2.1688801999989664
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "phase": "development",
+    "maximum_draw_difference_km2": 4.440892098500626e-16,
+    "modal_exact": true,
+    "coverage_flags_exact": true
+  },
+  {
+    "phase": "historical",
+    "maximum_draw_difference_km2": 4.718447854656915e-16,
+    "modal_exact": true,
+    "coverage_flags_exact": true
+  }
+]

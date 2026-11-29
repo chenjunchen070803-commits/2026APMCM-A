@@ -1,0 +1,324 @@
+{
+  "grid": {
+    "crs": "EPSG:32649",
+    "resolution_m": 20.0,
+    "width": 418,
+    "height": 614,
+    "transform": [
+      20.0,
+      0.0,
+      317400.0,
+      0.0,
+      -20.0,
+      2543520.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "bounds_utm": [
+      317400.0,
+      2531240.0,
+      325760.0,
+      2543520.0
+    ],
+    "roi_bounds_wgs84": [
+      109.22,
+      22.88,
+      109.3,
+      22.99
+    ],
+    "roi_pixels": 249905,
+    "roi_area_km2": 99.962,
+    "dates": {
+      "before": "2026-01-08",
+      "sar_after": "2026-07-07",
+      "optical_followup": "2026-07-13"
+    },
+    "time_zone": "not explicitly supplied in XML",
+    "sar_processing": "GEC geometric correction; not independently terrain-accuracy validated",
+    "optical_processing": "RPC/DEM orthorectification; cross-date registration audit follows",
+    "dem": {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q4_Official\\data\\source\\DEM90m\u6570\u636e\\DEM 90m.img",
+      "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+      "transform": [
+        0.0008333333333333334,
+        0.0,
+        108.79348658600009,
+        0.0,
+        -0.0008333333333333334,
+        23.134740222000026,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": 65535.0
+    },
+    "lulc": {
+      "path": "D:\\APMCM_A_Full_Project\\APMCM_Q4_Official\\data\\source\\\u571f\u5730\u5229\u7528\uff082025\u5e7410m\uff09\\LULC10m_2025.tif",
+      "crs": "PROJCS[\"WGS 84 / UTM zone 49N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",111],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32649\"]]",
+      "transform": [
+        10.0,
+        0.0,
+        272980.0,
+        0.0,
+        -10.0,
+        2560170.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": 15.0
+    },
+    "sources": [
+      {
+        "sensor": "GF3B",
+        "polarization": "HH",
+        "date": "2026-07-07",
+        "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HH_L20001476793.tiff",
+        "crs": "PROJCS[\"Projection Name = UTMUnits = Meter\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"unnamed\",6378252.30232239,298.262556170899],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",23.2485631988805],PARAMETER[\"central_meridian\",109.636082498532],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",400000],PARAMETER[\"false_northing\",100000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          5.0,
+          0.0,
+          330683.8180893484,
+          0.0,
+          -5.0,
+          172348.4756630127,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "native_shape": [
+          29148,
+          26790
+        ],
+        "native_sampling_m": 5,
+        "nominal_resolution_m": 10,
+        "source_nodata": null,
+        "operational_invalid": "DN=0 or 65535 excluded; source NoData tag absent",
+        "dn_quantiles": [
+          3.0,
+          19.0,
+          96.0,
+          357.0,
+          19913.0
+        ],
+        "rpc": false
+      },
+      {
+        "sensor": "GF3B",
+        "polarization": "HV",
+        "date": "2026-07-07",
+        "path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HV_L20001476793.tiff",
+        "crs": "PROJCS[\"Projection Name = UTMUnits = Meter\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"unnamed\",6378252.30232239,298.262556170899],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",23.2485631988805],PARAMETER[\"central_meridian\",109.636082498532],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",400000],PARAMETER[\"false_northing\",100000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          5.0,
+          0.0,
+          330683.8180893484,
+          0.0,
+          -5.0,
+          172348.4756630127,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "native_shape": [
+          29148,
+          26790
+        ],
+        "native_sampling_m": 5,
+        "nominal_resolution_m": 10,
+        "source_nodata": null,
+        "operational_invalid": "DN=0 or 65535 excluded; source NoData tag absent",
+        "dn_quantiles": [
+          10.0,
+          74.0,
+          374.0,
+          1145.0,
+          41593.0
+        ],
+        "rpc": false
+      },
+      {
+        "sensor": "CB04A-MUX",
+        "role": "before",
+        "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+        "date": "2026-01-08",
+        "raw_crs": null,
+        "rpc": true,
+        "rpc_coefficients": {
+          "HEIGHT_OFF": "454.72303930740065",
+          "HEIGHT_SCALE": "1029.7591423038311",
+          "LAT_OFF": "23.041903529334736",
+          "LAT_SCALE": "0.659462114585512",
+          "LINE_DEN_COEFF": "1.0 0.0005652973183608087 0.000146956059712025 -1.548156290276381e-06 1.538860681344455e-05 1.645304981232748e-09 4.007763718393313e-08 -3.008132216513847e-05 3.78351426950716e-07 1.111161127553828e-07 -2.442227827712277e-10 8.547709079670312e-09 -1.977064099059685e-07 4.945700706610046e-11 3.017611824413493e-07 1.17365868582249e-07 -1.969554887563084e-11 1.155761049473521e-10 -3.864673327316553e-10 -1.545430450278218e-13",
+          "LINE_NUM_COEFF": "0.0003977955794215141 -0.1838318366488335 -1.099393088803397 -3.294153881214235e-06 0.0007379112871412662 2.668539791361724e-07 5.843261505766861e-07 -0.001735846180636115 -0.0003872578602770814 5.354370154684576e-10 7.493281013910835e-09 1.069476560386121e-06 1.092277165293625e-05 -2.04178610685446e-08 -2.432469211616752e-06 -4.432617161597714e-06 -1.219201171132056e-07 3.473958485461504e-09 1.666729354012075e-08 -2.934426269174102e-13",
+          "LINE_OFF": "2993.0",
+          "LINE_SCALE": "3150.0",
+          "LONG_OFF": "109.32956691148824",
+          "LONG_SCALE": "0.571306621241391",
+          "SAMP_DEN_COEFF": "1.0 -0.0003697004978192061 0.002972961975088621 -0.001128007249490803 -0.000169402738988772 -4.691749603153231e-06 -1.331152164770356e-05 0.0002520450139160248 4.160915782604364e-05 -1.108080354583763e-06 -2.494356350166843e-07 -3.22309938279507e-07 9.556592843440132e-07 8.040103134806208e-09 -3.446355396518794e-06 1.844613313924229e-07 1.508563418628484e-08 5.734813012543e-07 1.076408571217685e-09 4.776019579821877e-10",
+          "SAMP_NUM_COEFF": "8.737389935239114e-05 1.249549992953458 -0.3286450098500495 -0.0002540549522251382 -0.002483807392048984 0.0008435300680256219 -0.0002228798725176784 -0.0004439395301701597 -0.0004822630505351561 -1.304900844531498e-07 -1.306292798908433e-05 -0.0002181621165473196 -9.826521196178812e-05 -2.260404272647065e-07 0.0001121706891363196 1.27209523636866e-05 6.183648082469517e-08 -5.815645566132829e-06 3.092817942404458e-06 6.755457998552927e-11",
+          "SAMP_OFF": "2701.0",
+          "SAMP_SCALE": "2850.0",
+          "ERR_BIAS": "1.0"
+        },
+        "rpc_roundtrip_pixel_residual": [
+          0.05277700810493736,
+          0.05580329341318707,
+          0.05852412114780818
+        ],
+        "resampling": "bilinear inverse ground-to-image RPC; DEM per target cell",
+        "geometric_valid_pixels": 249905,
+        "physical_band_map": "not provided by local tags; any standard B/G/R/NIR mapping is an explicit assumption",
+        "radiometry": "stored DN, not surface reflectance"
+      },
+      {
+        "sensor": "CB04A-MUX",
+        "role": "after",
+        "path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+        "date": "2026-07-13",
+        "raw_crs": null,
+        "rpc": true,
+        "rpc_coefficients": {
+          "HEIGHT_OFF": "398.5252476534952",
+          "HEIGHT_SCALE": "731.2331027947748",
+          "LAT_OFF": "23.18345913273128",
+          "LAT_SCALE": "0.504995144642436",
+          "LINE_DEN_COEFF": "1.0 0.000509169786263072 0.0002767370107698005 -5.606300705895961e-07 1.251095733560026e-05 6.193313298622979e-09 4.09848697388289e-08 -2.725531392770764e-05 1.755374406179732e-06 -2.878665106287315e-08 -1.55743922585752e-09 1.061410614645932e-08 -4.505313259225041e-08 -1.264927225463897e-11 2.48693829377045e-07 1.476592330415738e-07 2.212213539524305e-12 -2.577728366385244e-10 -3.835918015952094e-09 1.643130076445232e-13",
+          "LINE_NUM_COEFF": "0.0005529892425567349 -0.2442974240799258 -1.156933620275132 1.87558849580493e-05 0.0007788725800861158 1.62830986694118e-07 1.970354723823675e-08 -0.002157332925193634 -0.000477626286300048 -2.161062702865559e-09 -2.239249174843319e-08 1.412240854739671e-06 7.726920486934374e-06 7.040764707366698e-09 -2.634607424082354e-06 -1.014232967720574e-06 3.338675069741726e-08 -5.046352454830816e-10 -5.433571755860756e-08 -3.363679743539818e-13",
+          "LINE_OFF": "2169.5",
+          "LINE_SCALE": "2289.5",
+          "LONG_OFF": "109.39789835479247",
+          "LONG_SCALE": "0.542485418753813",
+          "SAMP_DEN_COEFF": "1.0 -0.001113084444344918 0.002542371061066824 -0.0007533066402110045 -0.0001005018953042782 -6.043934427471878e-06 -1.389480182493455e-05 0.0002146128056048106 4.313268008216081e-05 -2.249475713256288e-06 -1.366328996003224e-07 5.501422294345959e-07 1.011734063782635e-06 7.977008886772552e-09 -2.759490802010394e-06 7.941788786916403e-08 8.171862908579186e-09 4.050648304671466e-07 -5.072865572443644e-08 2.265271970003369e-09",
+          "SAMP_NUM_COEFF": "-0.0006964885058933028 1.167749622989863 -0.2528907156217607 -0.0005229389272829311 -0.002387481435215722 0.0006158894985195396 -0.0001344630909526634 0.001133542886115397 -0.0002725560162527719 -2.144744645493635e-07 -1.513361065286559e-05 -0.0001955834519357562 -3.17057459779253e-05 -2.00623863833016e-06 9.803363788754506e-05 9.612463452417734e-06 4.41084237579048e-07 -3.859342665306006e-06 3.136561522906235e-06 9.238248707688079e-10",
+          "SAMP_OFF": "2743.0",
+          "SAMP_SCALE": "2892.0",
+          "ERR_BIAS": "1.0"
+        },
+        "rpc_roundtrip_pixel_residual": [
+          0.09230948905754546,
+          0.063646457458255,
+          0.0008364918505778678
+        ],
+        "resampling": "bilinear inverse ground-to-image RPC; DEM per target cell",
+        "geometric_valid_pixels": 249905,
+        "physical_band_map": "not provided by local tags; any standard B/G/R/NIR mapping is an explicit assumption",
+        "radiometry": "stored DN, not surface reflectance"
+      }
+    ]
+  },
+  "sar_gmm": {
+    "components": 3,
+    "seed": 20261128,
+    "fit_sample": 100000,
+    "log_dn_means": [
+      [
+        40.735032063093755,
+        52.78252871036843
+      ],
+      [
+        38.41896371768806,
+        49.67296324318039
+      ],
+      [
+        45.339509540866594,
+        52.8008185824046
+      ]
+    ],
+    "weights": [
+      0.7746497501222069,
+      0.1335098213840971,
+      0.0918404284936959
+    ],
+    "water_component": 1,
+    "feature_center": [
+      40.99480056762695,
+      52.543365478515625
+    ],
+    "feature_scale": [
+      3.9072532653808594,
+      3.1319732666015625
+    ],
+    "converged": true,
+    "linear_power_filter": "3x3 cells on20m grid; effective60m footprint",
+    "rationale": "lowest dual-channel scene-relative mean; no external labels used"
+  },
+  "optical": {
+    "contrast": "C24=(DN2-DN4)/(DN2+DN4)",
+    "threshold": 0,
+    "physical_mapping": "standard MUX B/G/R/NIR ordering ASSUMED; local storage mapping lacks explicit physical-band tags",
+    "units": "uncalibrated DN contrast; not reflectance NDWI"
+  },
+  "scenarios": [
+    {
+      "scenario": "lower",
+      "sar_membership_threshold": 0.9,
+      "prewater_buffer_m": 120,
+      "max_slope_deg": 5,
+      "min_component_pixels": 5,
+      "prewater_km2": 3.6292,
+      "postwater_km2": 2.2132,
+      "new_core_km2": 0.9820000000000001,
+      "new_total_before_buffer_km2": 1.1440000000000001,
+      "new_boundary_excluded_km2": 0.162,
+      "persistent_km2": 1.0692000000000002,
+      "retreat_km2": 2.56,
+      "net_change_km2": -1.4160000000000001,
+      "common_support_km2": 99.962
+    },
+    {
+      "scenario": "central",
+      "sar_membership_threshold": 0.8,
+      "prewater_buffer_m": 80,
+      "max_slope_deg": 10,
+      "min_component_pixels": 5,
+      "prewater_km2": 3.6292,
+      "postwater_km2": 2.9932000000000003,
+      "new_core_km2": 1.3804,
+      "new_total_before_buffer_km2": 1.6104,
+      "new_boundary_excluded_km2": 0.23,
+      "persistent_km2": 1.3828,
+      "retreat_km2": 2.2464,
+      "net_change_km2": -0.636,
+      "common_support_km2": 99.962
+    },
+    {
+      "scenario": "upper",
+      "sar_membership_threshold": 0.5,
+      "prewater_buffer_m": 40,
+      "max_slope_deg": 15,
+      "min_component_pixels": 5,
+      "prewater_km2": 3.6292,
+      "postwater_km2": 4.948,
+      "new_core_km2": 2.8084000000000002,
+      "new_total_before_buffer_km2": 3.0908,
+      "new_boundary_excluded_km2": 0.28240000000000004,
+      "persistent_km2": 1.8572000000000002,
+      "retreat_km2": 1.772,
+      "net_change_km2": 1.3188,
+      "common_support_km2": 99.962
+    }
+  ],
+  "uncertain_new_boundary_km2": 0.23,
+  "followup": {
+    "date": "2026-07-13",
+    "cloud_candidate_km2": 2.214,
+    "screened_support_km2": 97.464,
+    "water_km2": 1.1496,
+    "central_new_supported_water_km2": 0.0596,
+    "central_new_with_optical_support_km2": 1.3284
+  },
+  "interpretation": "Newly observed open-water candidates on July7 relative January8; seasonality and reservoir management not causally removed. Conservative cores use geometric boundary buffers; bounds are scenario envelopes, not confidence intervals.",
+  "classes": {
+    "0": "unknown/excluded boundary",
+    "1": "dry",
+    "2": "persistent",
+    "3": "conservative new observed water candidate",
+    "4": "retreat"
+  },
+  "probability_semantics": "All scores are memberships; no local pixel truth and no empirical probability calibration.",
+  "input_network": "This local SAR branch uses scene-relative uint16-derived features. Separate frozen Q2 inference was actually applied after explicit label-free uint8 domain encoding in results/q2_transfer; final main core intersects its CDF-HH model-positive support with this local core. No regional area calibration is applied.",
+  "upper_unbuffered_new_km2": 3.0908,
+  "central_unbuffered_new_km2": 1.6104
+}

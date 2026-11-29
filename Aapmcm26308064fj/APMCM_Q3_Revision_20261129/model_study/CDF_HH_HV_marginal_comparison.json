@@ -1,0 +1,5 @@
+{
+  "target_SAR_histograms_exactly_equal": false,
+  "target_SAR_histogram_total_variation": 9.603649386766971e-05,
+  "interpretation": "Nearly equal marginals do not imply equal spatial prediction or target accuracy"
+}

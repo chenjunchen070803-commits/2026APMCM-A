@@ -1,0 +1,1071 @@
+{
+  "selected": "regional_zero_sum_bounded",
+  "selected_spec": {
+    "kind": "carried_affine",
+    "parameters": {
+      "east": [
+        0.9439602818428298,
+        -0.0025495377923360403
+      ],
+      "west": [
+        0.5421430198414987,
+        0.005143599529217577
+      ]
+    },
+    "stage": "PhaseI_carried",
+    "parameter_count": 4
+  },
+  "candidates": {
+    "original_regional_L1": {
+      "kind": "carried_affine",
+      "parameters": {
+        "east": [
+          0.9844345188650051,
+          -0.0007311463685239795
+        ],
+        "west": [
+          0.5348154135306328,
+          0.005441798645856771
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 4
+    },
+    "pooled_L1_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "all": [
+          0.952345627292301,
+          -0.0010689753067104177
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 2
+    },
+    "regional_L1_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "east": [
+          0.9844345188650052,
+          -0.0007311463685239692
+        ],
+        "west": [
+          0.5348154135306339,
+          0.00544179864585672
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 4
+    },
+    "pooled_bias05_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "all": [
+          0.9075194912187595,
+          -0.0024511150359280104
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 2
+    },
+    "regional_bias05_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "east": [
+          0.9546500267517326,
+          -0.0025784096730283863
+        ],
+        "west": [
+          0.5421430198414985,
+          0.005143599529217585
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 4
+    },
+    "pooled_zero_sum_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "all": [
+          0.9075194912187595,
+          -0.0024511150359280104
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 2
+    },
+    "regional_zero_sum_bounded": {
+      "kind": "carried_affine",
+      "parameters": {
+        "east": [
+          0.9439602818428298,
+          -0.0025495377923360403
+        ],
+        "west": [
+          0.5421430198414987,
+          0.005143599529217577
+        ]
+      },
+      "stage": "PhaseI_carried",
+      "parameter_count": 4
+    },
+    "weighted_L1_pooled": {
+      "kind": "weighted_L1",
+      "parameter_count": 2,
+      "stage": "PhaseII_exploratory",
+      "parameters": {
+        "all": [
+          0.9485975088671768,
+          0.0013861280117513307
+        ]
+      },
+      "fit_diagnostic": {
+        "normalization_mean_km2": 0.36369796483690703,
+        "normalization_ids": [
+          1016,
+          1018,
+          1020,
+          1070,
+          1072,
+          1074,
+          1125,
+          1127,
+          1129,
+          1179,
+          1181,
+          1183,
+          1229,
+          1231,
+          1233,
+          1280,
+          1282,
+          1284,
+          1331,
+          1333,
+          1335,
+          1383,
+          1385,
+          1387,
+          1434,
+          1436,
+          1438,
+          1517,
+          1519,
+          1521,
+          1573,
+          1575,
+          1577,
+          1625,
+          1627,
+          1629,
+          1677,
+          1679,
+          1681,
+          1729,
+          1731,
+          1733,
+          1781,
+          1783,
+          1785,
+          1833,
+          1835,
+          1837,
+          1885,
+          1887,
+          1889,
+          1929,
+          1943,
+          1945,
+          1947,
+          1951,
+          1968
+        ],
+        "weight_mean": 1.0000000000000002,
+        "weights": [
+          {
+            "id": 1016,
+            "weight": 5.029108339925522
+          },
+          {
+            "id": 1018,
+            "weight": 8.689677674630293
+          },
+          {
+            "id": 1020,
+            "weight": 1.6440222190775111
+          },
+          {
+            "id": 1070,
+            "weight": 7.80914878511808
+          },
+          {
+            "id": 1072,
+            "weight": 3.0070194565075465
+          },
+          {
+            "id": 1074,
+            "weight": 1.244653438333703
+          },
+          {
+            "id": 1125,
+            "weight": 0.5520237738667344
+          },
+          {
+            "id": 1127,
+            "weight": 1.5187515466109553
+          },
+          {
+            "id": 1129,
+            "weight": 0.6212848986402365
+          },
+          {
+            "id": 1179,
+            "weight": 1.3759959658907428
+          },
+          {
+            "id": 1181,
+            "weight": 0.35179228243121224
+          },
+          {
+            "id": 1183,
+            "weight": 0.3613105736362564
+          },
+          {
+            "id": 1229,
+            "weight": 0.9815208883670915
+          },
+          {
+            "id": 1231,
+            "weight": 0.8938305674683494
+          },
+          {
+            "id": 1233,
+            "weight": 1.3093738099072838
+          },
+          {
+            "id": 1280,
+            "weight": 0.3432703811208044
+          },
+          {
+            "id": 1282,
+            "weight": 0.6167235217396142
+          },
+          {
+            "id": 1284,
+            "weight": 1.000145193100189
+          },
+          {
+            "id": 1331,
+            "weight": 0.4643514892273559
+          },
+          {
+            "id": 1333,
+            "weight": 0.8728973790917925
+          },
+          {
+            "id": 1335,
+            "weight": 0.3542092826858023
+          },
+          {
+            "id": 1383,
+            "weight": 0.3808404696255194
+          },
+          {
+            "id": 1385,
+            "weight": 0.3130701512027144
+          },
+          {
+            "id": 1387,
+            "weight": 0.6190650905061019
+          },
+          {
+            "id": 1434,
+            "weight": 0.25438868861122804
+          },
+          {
+            "id": 1436,
+            "weight": 0.24550512284290663
+          },
+          {
+            "id": 1438,
+            "weight": 0.30417635849598207
+          },
+          {
+            "id": 1517,
+            "weight": 0.8243758315541384
+          },
+          {
+            "id": 1519,
+            "weight": 0.5413225130536835
+          },
+          {
+            "id": 1521,
+            "weight": 0.4704681467467748
+          },
+          {
+            "id": 1573,
+            "weight": 0.4104879811281702
+          },
+          {
+            "id": 1575,
+            "weight": 0.8314819490630728
+          },
+          {
+            "id": 1577,
+            "weight": 0.8726854448535206
+          },
+          {
+            "id": 1625,
+            "weight": 0.42445242137379297
+          },
+          {
+            "id": 1627,
+            "weight": 0.43166074200272814
+          },
+          {
+            "id": 1629,
+            "weight": 0.4633732270050711
+          },
+          {
+            "id": 1677,
+            "weight": 0.5355964588472316
+          },
+          {
+            "id": 1679,
+            "weight": 0.39950754530196525
+          },
+          {
+            "id": 1681,
+            "weight": 0.32641713171072084
+          },
+          {
+            "id": 1729,
+            "weight": 0.5439802681310223
+          },
+          {
+            "id": 1731,
+            "weight": 0.31260991152961876
+          },
+          {
+            "id": 1733,
+            "weight": 0.8296632633841263
+          },
+          {
+            "id": 1781,
+            "weight": 0.42599964925713135
+          },
+          {
+            "id": 1783,
+            "weight": 0.5533829515386982
+          },
+          {
+            "id": 1785,
+            "weight": 0.6124429809156825
+          },
+          {
+            "id": 1833,
+            "weight": 0.38027612451917253
+          },
+          {
+            "id": 1835,
+            "weight": 0.3243090153869066
+          },
+          {
+            "id": 1837,
+            "weight": 0.4148413637261691
+          },
+          {
+            "id": 1885,
+            "weight": 0.3173001889998698
+          },
+          {
+            "id": 1887,
+            "weight": 0.3284114250864332
+          },
+          {
+            "id": 1889,
+            "weight": 0.44977426248093577
+          },
+          {
+            "id": 1929,
+            "weight": 0.5254823775986852
+          },
+          {
+            "id": 1943,
+            "weight": 0.6393665183511158
+          },
+          {
+            "id": 1945,
+            "weight": 0.7522690393067836
+          },
+          {
+            "id": 1947,
+            "weight": 0.7732797005773565
+          },
+          {
+            "id": 1951,
+            "weight": 0.6684937853600125
+          },
+          {
+            "id": 1968,
+            "weight": 0.4581304325478809
+          }
+        ],
+        "groups": [
+          {
+            "region": "all",
+            "rows": 57,
+            "objective": 4.95055716046298,
+            "status": 0
+          }
+        ]
+      }
+    },
+    "weighted_L1_regional": {
+      "kind": "weighted_L1",
+      "parameter_count": 4,
+      "stage": "PhaseII_exploratory",
+      "parameters": {
+        "east": [
+          0.9423055194420372,
+          0.0055075250342783875
+        ],
+        "west": [
+          0.5718825163921363,
+          0.007221075273220718
+        ]
+      },
+      "fit_diagnostic": {
+        "normalization_mean_km2": 0.36369796483690703,
+        "normalization_ids": [
+          1016,
+          1018,
+          1020,
+          1070,
+          1072,
+          1074,
+          1125,
+          1127,
+          1129,
+          1179,
+          1181,
+          1183,
+          1229,
+          1231,
+          1233,
+          1280,
+          1282,
+          1284,
+          1331,
+          1333,
+          1335,
+          1383,
+          1385,
+          1387,
+          1434,
+          1436,
+          1438,
+          1517,
+          1519,
+          1521,
+          1573,
+          1575,
+          1577,
+          1625,
+          1627,
+          1629,
+          1677,
+          1679,
+          1681,
+          1729,
+          1731,
+          1733,
+          1781,
+          1783,
+          1785,
+          1833,
+          1835,
+          1837,
+          1885,
+          1887,
+          1889,
+          1929,
+          1943,
+          1945,
+          1947,
+          1951,
+          1968
+        ],
+        "weight_mean": 1.0000000000000002,
+        "weights": [
+          {
+            "id": 1016,
+            "weight": 5.029108339925522
+          },
+          {
+            "id": 1018,
+            "weight": 8.689677674630293
+          },
+          {
+            "id": 1020,
+            "weight": 1.6440222190775111
+          },
+          {
+            "id": 1070,
+            "weight": 7.80914878511808
+          },
+          {
+            "id": 1072,
+            "weight": 3.0070194565075465
+          },
+          {
+            "id": 1074,
+            "weight": 1.244653438333703
+          },
+          {
+            "id": 1125,
+            "weight": 0.5520237738667344
+          },
+          {
+            "id": 1127,
+            "weight": 1.5187515466109553
+          },
+          {
+            "id": 1129,
+            "weight": 0.6212848986402365
+          },
+          {
+            "id": 1179,
+            "weight": 1.3759959658907428
+          },
+          {
+            "id": 1181,
+            "weight": 0.35179228243121224
+          },
+          {
+            "id": 1183,
+            "weight": 0.3613105736362564
+          },
+          {
+            "id": 1229,
+            "weight": 0.9815208883670915
+          },
+          {
+            "id": 1231,
+            "weight": 0.8938305674683494
+          },
+          {
+            "id": 1233,
+            "weight": 1.3093738099072838
+          },
+          {
+            "id": 1280,
+            "weight": 0.3432703811208044
+          },
+          {
+            "id": 1282,
+            "weight": 0.6167235217396142
+          },
+          {
+            "id": 1284,
+            "weight": 1.000145193100189
+          },
+          {
+            "id": 1331,
+            "weight": 0.4643514892273559
+          },
+          {
+            "id": 1333,
+            "weight": 0.8728973790917925
+          },
+          {
+            "id": 1335,
+            "weight": 0.3542092826858023
+          },
+          {
+            "id": 1383,
+            "weight": 0.3808404696255194
+          },
+          {
+            "id": 1385,
+            "weight": 0.3130701512027144
+          },
+          {
+            "id": 1387,
+            "weight": 0.6190650905061019
+          },
+          {
+            "id": 1434,
+            "weight": 0.25438868861122804
+          },
+          {
+            "id": 1436,
+            "weight": 0.24550512284290663
+          },
+          {
+            "id": 1438,
+            "weight": 0.30417635849598207
+          },
+          {
+            "id": 1517,
+            "weight": 0.8243758315541384
+          },
+          {
+            "id": 1519,
+            "weight": 0.5413225130536835
+          },
+          {
+            "id": 1521,
+            "weight": 0.4704681467467748
+          },
+          {
+            "id": 1573,
+            "weight": 0.4104879811281702
+          },
+          {
+            "id": 1575,
+            "weight": 0.8314819490630728
+          },
+          {
+            "id": 1577,
+            "weight": 0.8726854448535206
+          },
+          {
+            "id": 1625,
+            "weight": 0.42445242137379297
+          },
+          {
+            "id": 1627,
+            "weight": 0.43166074200272814
+          },
+          {
+            "id": 1629,
+            "weight": 0.4633732270050711
+          },
+          {
+            "id": 1677,
+            "weight": 0.5355964588472316
+          },
+          {
+            "id": 1679,
+            "weight": 0.39950754530196525
+          },
+          {
+            "id": 1681,
+            "weight": 0.32641713171072084
+          },
+          {
+            "id": 1729,
+            "weight": 0.5439802681310223
+          },
+          {
+            "id": 1731,
+            "weight": 0.31260991152961876
+          },
+          {
+            "id": 1733,
+            "weight": 0.8296632633841263
+          },
+          {
+            "id": 1781,
+            "weight": 0.42599964925713135
+          },
+          {
+            "id": 1783,
+            "weight": 0.5533829515386982
+          },
+          {
+            "id": 1785,
+            "weight": 0.6124429809156825
+          },
+          {
+            "id": 1833,
+            "weight": 0.38027612451917253
+          },
+          {
+            "id": 1835,
+            "weight": 0.3243090153869066
+          },
+          {
+            "id": 1837,
+            "weight": 0.4148413637261691
+          },
+          {
+            "id": 1885,
+            "weight": 0.3173001889998698
+          },
+          {
+            "id": 1887,
+            "weight": 0.3284114250864332
+          },
+          {
+            "id": 1889,
+            "weight": 0.44977426248093577
+          },
+          {
+            "id": 1929,
+            "weight": 0.5254823775986852
+          },
+          {
+            "id": 1943,
+            "weight": 0.6393665183511158
+          },
+          {
+            "id": 1945,
+            "weight": 0.7522690393067836
+          },
+          {
+            "id": 1947,
+            "weight": 0.7732797005773565
+          },
+          {
+            "id": 1951,
+            "weight": 0.6684937853600125
+          },
+          {
+            "id": 1968,
+            "weight": 0.4581304325478809
+          }
+        ],
+        "groups": [
+          {
+            "region": "east",
+            "rows": 27,
+            "objective": 3.9941900412968745,
+            "status": 0
+          },
+          {
+            "region": "west",
+            "rows": 30,
+            "objective": 0.6101630441264927,
+            "status": 0
+          }
+        ]
+      }
+    },
+    "anchor_raw_map": {
+      "kind": "raw_map",
+      "parameter_count": 0,
+      "stage": "PhaseII_exploratory"
+    },
+    "anchor_RF": {
+      "kind": "RF",
+      "parameter_count": 0,
+      "stage": "PhaseII_exploratory"
+    },
+    "anchor_half_RF_map": {
+      "kind": "half_RF_map",
+      "parameter_count": 0,
+      "stage": "PhaseII_exploratory"
+    },
+    "anchor_half_oldL1_map": {
+      "kind": "half_oldL1_map",
+      "parameter_count": 4,
+      "stage": "PhaseII_exploratory",
+      "parameters": {
+        "east": [
+          0.9844345188650051,
+          -0.0007311463685239795
+        ],
+        "west": [
+          0.5348154135306328,
+          0.005441798645856771
+        ]
+      }
+    }
+  },
+  "protocol_sha256": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+  "source_hashes": {
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\PROTOCOL.json": "f88690eefcf821b6e18699275f8015e7329d26619611d522d04351badfdd0203",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\UNCERTAINTY_AMENDMENT.json": "29baa53fe15ed791ff7302de7d0c69424fc4f1aefb51999a172e35ad05e72434",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\phase2_exploratory\\run_phase2.py": "735a4ece502aa921df24fda8265b8a3efcf90c2392183f71fb4c1df7c7130ff8",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\run_scalar_study.py": "b7fb58705c5c31c970fe49ee50be9451e15f6b363e36bfb9d0d383c43ea4c5d0",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\FROZEN_SELECTION.json": "59419c203afc7a2f2d9b946508022f8ea7a0f285295030c57bc525791e2ba97b",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\oof_per_tile.csv": "67ebcd0abff551af48cb1f6af561a048cf7a7d7785cc90c555b8a664aaf25c97",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\fusion_fit_scalar_inputs.csv": "eeb93a8ccc8a90332b3e48e9e3433240e1a95663c1d22cf91997f5f55a5ee7a4",
+    "D:\\APMCM_A_Full_Project\\APMCM_Improvement_20261129\\Q2\\PROTOCOL.json": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\results\\FROZEN_SELECTION.json": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+    "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\cache\\calibration.npz": "c54444a6e18064d32b1aca72967b096564f17b129437dc8c8d2694df01832244"
+  },
+  "selection_records": [
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "original_regional_L1",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 16.323469175254672,
+      "mae_km2": 0.06896200670271073,
+      "RAE": 0.25131170938018904,
+      "signedBias_km2": 0.011968400895543393,
+      "totalBias_km2": 0.6821988510459734,
+      "positive_tile_error_sum_km2": 2.306516616550242,
+      "negative_tile_error_magnitude_km2": 1.6243177655042689,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 29,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08363711320912418,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_L1_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 17.196203151130465,
+      "mae_km2": 0.07349368164716134,
+      "RAE": 0.2678260631685699,
+      "signedBias_km2": 0.027279523279329202,
+      "totalBias_km2": 1.5549328269217646,
+      "positive_tile_error_sum_km2": 2.8720363404049802,
+      "negative_tile_error_magnitude_km2": 1.3171035134832159,
+      "overestimated_tiles": 29,
+      "underestimated_tiles": 28,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.10067316288467597,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.100673162885
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_L1_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 16.32346917525467,
+      "mae_km2": 0.06896200670271069,
+      "RAE": 0.2513117093801889,
+      "signedBias_km2": 0.011968400895543296,
+      "totalBias_km2": 0.6821988510459679,
+      "positive_tile_error_sum_km2": 2.3065166165502387,
+      "negative_tile_error_magnitude_km2": 1.6243177655042706,
+      "overestimated_tiles": 28,
+      "underestimated_tiles": 29,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08363711320912402,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.083637113209
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_bias05_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 15.640806706535697,
+      "mae_km2": 0.07416171923920366,
+      "RAE": 0.27026052929294064,
+      "signedBias_km2": -8.133643386037875e-06,
+      "totalBias_km2": -0.00046361767300415885,
+      "positive_tile_error_sum_km2": 2.1133771894808024,
+      "negative_tile_error_magnitude_km2": 2.113840807153806,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08305283982995598,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_bias05_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 15.896579826181906,
+      "mae_km2": 0.07076492062317365,
+      "RAE": 0.25788189781989207,
+      "signedBias_km2": 0.004479114069705368,
+      "totalBias_km2": 0.255309501973206,
+      "positive_tile_error_sum_km2": 2.144454988747052,
+      "negative_tile_error_magnitude_km2": 1.889145486773846,
+      "overestimated_tiles": 24,
+      "underestimated_tiles": 32,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.07535551077982246,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.07535551078
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "pooled_zero_sum_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 15.640806706535697,
+      "mae_km2": 0.07416171923920366,
+      "RAE": 0.27026052929294064,
+      "signedBias_km2": -8.133643386037875e-06,
+      "totalBias_km2": -0.00046361767300415885,
+      "positive_tile_error_sum_km2": 2.1133771894808024,
+      "negative_tile_error_magnitude_km2": 2.113840807153806,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.08305283982995598,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.08305283983
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "regional_zero_sum_bounded",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 15.62638838303373,
+      "mae_km2": 0.06726781274250627,
+      "RAE": 0.2451377187943867,
+      "signedBias_km2": -0.0002610866872801896,
+      "totalBias_km2": -0.014881941174970804,
+      "positive_tile_error_sum_km2": 1.9096916925739436,
+      "negative_tile_error_magnitude_km2": 1.9245736337489145,
+      "overestimated_tiles": 22,
+      "underestimated_tiles": 34,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.06778208305596323,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.067782083056
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "weighted_L1_pooled",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 17.591200624561782,
+      "mae_km2": 0.07449930850273784,
+      "RAE": 0.27149077387171155,
+      "signedBias_km2": 0.03420930351496626,
+      "totalBias_km2": 1.949930300353077,
+      "positive_tile_error_sum_km2": 3.098195442504567,
+      "negative_tile_error_magnitude_km2": 1.14826514215149,
+      "overestimated_tiles": 36,
+      "underestimated_tiles": 21,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.10860180350099552,
+      "parameters": 2.0,
+      "eligible": true,
+      "score_rounded": 0.108601803501
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "weighted_L1_regional",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 17.59722270628866,
+      "mae_km2": 0.07236511143503079,
+      "RAE": 0.26371332163555783,
+      "signedBias_km2": 0.03431495407157822,
+      "totalBias_km2": 1.9559523820799585,
+      "positive_tile_error_sum_km2": 3.0403818669383567,
+      "negative_tile_error_magnitude_km2": 1.084429484858398,
+      "overestimated_tiles": 35,
+      "underestimated_tiles": 22,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.1071355738741819,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.107135573874
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "anchor_raw_map",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 17.983499547638736,
+      "mae_km2": 0.06973642882541511,
+      "RAE": 0.25413386257357956,
+      "signedBias_km2": 0.041091740761930416,
+      "totalBias_km2": 2.3422292234300337,
+      "positive_tile_error_sum_km2": 3.158602833239348,
+      "negative_tile_error_magnitude_km2": 0.8163736098093136,
+      "overestimated_tiles": 37,
+      "underestimated_tiles": 20,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.11082392581391562,
+      "parameters": 0.0,
+      "eligible": true,
+      "score_rounded": 0.110823925814
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "anchor_RF",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 18.778561398665584,
+      "mae_km2": 0.0962725669189154,
+      "RAE": 0.35083699729202117,
+      "signedBias_km2": 0.05504019428871723,
+      "totalBias_km2": 3.1372910744568823,
+      "positive_tile_error_sum_km2": 4.312413694417529,
+      "negative_tile_error_magnitude_km2": 1.1751226199606473,
+      "overestimated_tiles": 36,
+      "underestimated_tiles": 21,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.15128814970592702,
+      "parameters": 0.0,
+      "eligible": true,
+      "score_rounded": 0.151288149706
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "anchor_half_RF_map",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 18.38103047315216,
+      "mae_km2": 0.0782928008186727,
+      "RAE": 0.2853150386229971,
+      "signedBias_km2": 0.048065967525323834,
+      "totalBias_km2": 2.7397601489434584,
+      "positive_tile_error_sum_km2": 3.6012248978039008,
+      "negative_tile_error_magnitude_km2": 0.8614647488604428,
+      "overestimated_tiles": 38,
+      "underestimated_tiles": 19,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.12634434070642875,
+      "parameters": 0.0,
+      "eligible": true,
+      "score_rounded": 0.126344340706
+    },
+    {
+      "phase": "fit_spatial_OOF",
+      "estimator": "anchor_half_oldL1_map",
+      "region": "all",
+      "tiles": 57,
+      "reference_sum_km2": 15.6412703242087,
+      "prediction_sum_km2": 17.153484361446704,
+      "mae_km2": 0.0662774088540542,
+      "RAE": 0.24152848370851307,
+      "signedBias_km2": 0.02653007082873692,
+      "totalBias_km2": 1.5122140372380044,
+      "positive_tile_error_sum_km2": 2.6450131709595475,
+      "negative_tile_error_magnitude_km2": 1.1327991337215428,
+      "overestimated_tiles": 32,
+      "underestimated_tiles": 25,
+      "zero_reference_tiles": 1,
+      "selection_score": 0.09303406585025094,
+      "parameters": 4.0,
+      "eligible": true,
+      "score_rounded": 0.09303406585
+    }
+  ],
+  "disclosure": "Audit-follow-up exploratory extension designed after observing Phase I development/historical failure and original Q2 outcomes. This is not a fresh blind experiment. Phase I remains unchanged. No third recipe-expansion round follows.",
+  "uncertainty_seed": 20261128,
+  "created_at": "2026-11-29T03:38:21.550786+08:00",
+  "new_external_comparison_performed": false,
+  "no_further_recipes": true
+}

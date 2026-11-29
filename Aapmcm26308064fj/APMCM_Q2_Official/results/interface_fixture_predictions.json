@@ -1,0 +1,45 @@
+{
+  "input_file": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\results\\interface_fixture.npz",
+  "input_sha256": "3a01eddf37b260796cf94522fe4e9a71503b7b9d34d694e0085b606cda385634",
+  "encoding": {
+    "encoding_adapter_applied": true,
+    "spatial_alignment_verified": true,
+    "optical_transform": "Identity on supplied encoded attachment storage1:3; interface test only",
+    "sar_transform": "Identity on supplied uint8 SAR; no radiometric reinterpretation",
+    "source_dates": "Attachment acquisition dates unverified",
+    "source_sensors": "Attachment RGB storage plus SAR storage",
+    "local_validation_status": "Not Hengzhou; native-domain fixture, no local validation claim"
+  },
+  "encoding_sha256": "b1bfd4aaf50bff2a526e0e17c22648593f4efbcb94f8af0ad28a994e206a4d53",
+  "frozen_selection_sha256": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20",
+  "model_sha256": {
+    "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+    "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+    "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+  },
+  "fusion": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "network_mean": [
+    0.26164448261260986,
+    0.30545932054519653,
+    0.3364912271499634,
+    0.37012505531311035
+  ],
+  "network_std": [
+    0.07923946529626846,
+    0.09446358680725098,
+    0.12308523058891296,
+    0.27293306589126587
+  ],
+  "patches": 2,
+  "seconds": 0.23399999999674037,
+  "regional_area_calibration_applied": false,
+  "local_validity": "Unproven under sensor, quantization and acquisition-date shift. Output is a transfer score, not verified new inundation."
+}

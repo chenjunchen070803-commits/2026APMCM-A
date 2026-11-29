@@ -1,0 +1,188 @@
+{
+  "region": "east",
+  "tile": "N27E114",
+  "source_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E114_Map.tif",
+  "official_grid_feature": null,
+  "tile_assignment_evidence": "Official ESA PUM v2 section3.1:3degree lower-left tile names; native COG4326 extent/scale/tiepoint verified independently",
+  "expected_native_bounds": [
+    114,
+    27,
+    117,
+    30
+  ],
+  "requested_bbox": [
+    116.61433524,
+    28.622855040000008,
+    116.72099764,
+    28.81484736
+  ],
+  "native_dimensions": [
+    36000,
+    36000
+  ],
+  "native_transform": [
+    8.333333333333333e-05,
+    0.0,
+    114.0,
+    0.0,
+    -8.333333333333333e-05,
+    30.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "native_crs": "EPSG:4326",
+  "source_reference_year": 2021,
+  "version": "v200",
+  "original_object_bytes": 114368904,
+  "original_object_headers": {
+    "x-amz-request-id": "5Q6NYWJPCY5R1WZT",
+    "x-amz-id-2": "4dznsl/JWlaE3koKcxqJTPX0k/wHEvbfwaXnvXaCKKno2xX1W10RIft5jDCTGjMFNH4E6un8f7y2JK81QkQfdnA+eduJnINY",
+    "Content-Length": "65536",
+    "Accept-Ranges": "bytes",
+    "Content-Range": "bytes 0-65535/114368904",
+    "Date": "Sat, 28 Nov 2026 12:53:56 GMT",
+    "Server": "AmazonS3",
+    "Last-Modified": "Wed, 26 Oct 2022 12:44:13 GMT",
+    "ETag": "\"1a6eab2a13eb778e1febfe05794d8c2a-14\"",
+    "Content-Type": "binary/octet-stream",
+    "x-amz-server-side-encryption": "AES256",
+    "Connection": "close"
+  },
+  "range_requests": [
+    {
+      "start": 0,
+      "end": 65535,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 67174400,
+      "end": 67239935,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 67239936,
+      "end": 67305471,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 67305472,
+      "end": 67371007,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 67371008,
+      "end": 67436543,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69140480,
+      "end": 69206015,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69206016,
+      "end": 69271551,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69271552,
+      "end": 69337087,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69337088,
+      "end": 69402623,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 71303168,
+      "end": 71368703,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 71368704,
+      "end": 71434239,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 71434240,
+      "end": 71499775,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 71499776,
+      "end": 71565311,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 73465856,
+      "end": 73531391,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 73531392,
+      "end": 73596927,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 73596928,
+      "end": 73662463,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 73662464,
+      "end": 73727999,
+      "received": 65536,
+      "status": 206
+    }
+  ],
+  "crop_window": {
+    "col": 31369,
+    "row": 14218,
+    "width": 1286,
+    "height": 2311
+  },
+  "crop_transform": [
+    8.333333333333333e-05,
+    0.0,
+    116.61408333333333,
+    0.0,
+    -8.333333333333333e-05,
+    28.815166666666666,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "crop_dimensions": [
+    2311,
+    1286
+  ],
+  "crop_sha256": "b73ba17ab1d004f4f9a9e27658ad7a6854cd70915ea73b9f0ce113f4fe79526a",
+  "class_values": [
+    10,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90
+  ],
+  "downloaded_bytes": 1114112
+}

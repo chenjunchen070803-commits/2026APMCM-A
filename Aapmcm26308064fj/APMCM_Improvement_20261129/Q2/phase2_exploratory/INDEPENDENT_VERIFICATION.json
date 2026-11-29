@@ -1,0 +1,1198 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "unchanged protocol/amendment/runner/source bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unchanged signed selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exactly13 fixed candidates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57fit and57residual IDs disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/original_regional_L1",
+      "passed": true,
+      "detail": 0.08363711320912418
+    },
+    {
+      "name": "57unique fitting-onlyOOF/pooled_L1_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/pooled_L1_bounded",
+      "passed": true,
+      "detail": 0.10067316288467597
+    },
+    {
+      "name": "57unique fitting-onlyOOF/regional_L1_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/regional_L1_bounded",
+      "passed": true,
+      "detail": 0.08363711320912402
+    },
+    {
+      "name": "57unique fitting-onlyOOF/pooled_bias05_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/pooled_bias05_bounded",
+      "passed": true,
+      "detail": 0.08305283982995598
+    },
+    {
+      "name": "57unique fitting-onlyOOF/regional_bias05_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/regional_bias05_bounded",
+      "passed": true,
+      "detail": 0.07535551077982246
+    },
+    {
+      "name": "57unique fitting-onlyOOF/pooled_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/pooled_zero_sum_bounded",
+      "passed": true,
+      "detail": 0.08305283982995598
+    },
+    {
+      "name": "57unique fitting-onlyOOF/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": 0.06778208305596323
+    },
+    {
+      "name": "57unique fitting-onlyOOF/weighted_L1_pooled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/weighted_L1_pooled",
+      "passed": true,
+      "detail": 0.10860180350099548
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_pooled/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_pooled/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_pooled/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_pooled/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_pooled/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_pooled/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_pooled/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_pooled/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_pooled/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/weighted_L1_regional",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/weighted_L1_regional",
+      "passed": true,
+      "detail": 0.10713557387418188
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_regional/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_regional/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_regional/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_regional/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_regional/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_regional/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/weighted_L1_regional/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "training-only weight normalization/weighted_L1_regional/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/weighted_L1_regional/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/anchor_raw_map",
+      "passed": true,
+      "detail": 0.1108239258139156
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_raw_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_raw_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_raw_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_raw_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_raw_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_raw_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/anchor_RF",
+      "passed": true,
+      "detail": 0.15128814970592697
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_RF/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_RF/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_RF/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_RF/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_RF/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_RF/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/anchor_half_RF_map",
+      "passed": true,
+      "detail": 0.1263443407064287
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_RF_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_RF_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_RF_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_RF_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_RF_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_RF_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "57unique fitting-onlyOOF/anchor_half_oldL1_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF score reconstructed/anchor_half_oldL1_map",
+      "passed": true,
+      "detail": 0.09303406585025092
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_oldL1_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "halfOldCal uses38-refit coefficients/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_oldL1_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_oldL1_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "halfOldCal uses38-refit coefficients/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_oldL1_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "38/19 spatial isolation/anchor_half_oldL1_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "halfOldCal uses38-refit coefficients/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OOF saved coefficients reproduce predictions/anchor_half_oldL1_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13candidate OOF selects frozen winner",
+      "passed": true,
+      "detail": "regional_zero_sum_bounded"
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'anchor_RF')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'anchor_RF')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_RF')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_RF')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_RF')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'anchor_half_RF_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'anchor_half_RF_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_RF_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_RF_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_RF_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'anchor_half_oldL1_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'anchor_half_oldL1_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_oldL1_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_oldL1_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_half_oldL1_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'anchor_raw_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'anchor_raw_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_raw_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_raw_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'anchor_raw_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'original_regional_L1')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'original_regional_L1')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'original_regional_L1')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'original_regional_L1')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'original_regional_L1')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'pooled_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'pooled_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_L1_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_L1_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_L1_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'pooled_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'pooled_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_bias05_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_bias05_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_bias05_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'pooled_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'pooled_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_zero_sum_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_zero_sum_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'pooled_zero_sum_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'regional_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'regional_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_L1_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_L1_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_L1_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'regional_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'regional_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_bias05_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_bias05_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_bias05_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'regional_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'regional_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_zero_sum_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_zero_sum_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'regional_zero_sum_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'weighted_L1_pooled')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'weighted_L1_pooled')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_pooled')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_pooled')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_pooled')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('development', 'weighted_L1_regional')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('development', 'weighted_L1_regional')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_regional')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_regional')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('development', 'weighted_L1_regional')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'anchor_RF')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'anchor_RF')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_RF')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_RF')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_RF')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'anchor_half_RF_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'anchor_half_RF_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_RF_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_RF_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_RF_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'anchor_half_oldL1_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'anchor_half_oldL1_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_oldL1_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_oldL1_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_half_oldL1_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'anchor_raw_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'anchor_raw_map')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_raw_map')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_raw_map')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'anchor_raw_map')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'original_regional_L1')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'original_regional_L1')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'original_regional_L1')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'original_regional_L1')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'original_regional_L1')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'pooled_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'pooled_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_L1_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_L1_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_L1_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'pooled_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'pooled_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_bias05_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_bias05_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_bias05_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'pooled_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'pooled_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_zero_sum_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_zero_sum_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'pooled_zero_sum_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'regional_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'regional_L1_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_L1_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_L1_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_L1_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'regional_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'regional_bias05_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_bias05_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_bias05_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_bias05_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'regional_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'regional_zero_sum_bounded')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_zero_sum_bounded')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_zero_sum_bounded')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'regional_zero_sum_bounded')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'weighted_L1_pooled')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'weighted_L1_pooled')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_pooled')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_pooled')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_pooled')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete finaltile IDs/('historical', 'weighted_L1_regional')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen spec reproduces final predictions/('historical', 'weighted_L1_regional')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_regional')/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_regional')/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAE/RAE/Bias arithmetic/('historical', 'weighted_L1_regional')/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2000selected draws and IDs/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved envelope equals quantiles/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/development/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/development/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/development/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/development/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected coverage from endpoints/development",
+      "passed": true,
+      "detail": 0.8545454545454545
+    },
+    {
+      "name": "published baseline draw parity/development",
+      "passed": true,
+      "detail": 4.440892098500626e-16
+    },
+    {
+      "name": "2000selected draws and IDs/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved envelope equals quantiles/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/historical/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/historical/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/historical/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade frequencies/historical/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected coverage from endpoints/historical",
+      "passed": true,
+      "detail": 0.7961783439490446
+    },
+    {
+      "name": "published baseline draw parity/historical",
+      "passed": true,
+      "detail": 4.718447854656915e-16
+    }
+  ],
+  "selected": "regional_zero_sum_bounded",
+  "no_more_recipes": true,
+  "paired_seed": 20261128,
+  "all13_scores_sorted": [
+    {
+      "score": 0.067782083056,
+      "mae": 0.06726781274250627,
+      "parameters": 4,
+      "candidate": "regional_zero_sum_bounded"
+    },
+    {
+      "score": 0.07535551078,
+      "mae": 0.07076492062317365,
+      "parameters": 4,
+      "candidate": "regional_bias05_bounded"
+    },
+    {
+      "score": 0.08305283983,
+      "mae": 0.07416171923920366,
+      "parameters": 2,
+      "candidate": "pooled_bias05_bounded"
+    },
+    {
+      "score": 0.08305283983,
+      "mae": 0.07416171923920366,
+      "parameters": 2,
+      "candidate": "pooled_zero_sum_bounded"
+    },
+    {
+      "score": 0.083637113209,
+      "mae": 0.06896200670271069,
+      "parameters": 4,
+      "candidate": "regional_L1_bounded"
+    },
+    {
+      "score": 0.083637113209,
+      "mae": 0.06896200670271073,
+      "parameters": 4,
+      "candidate": "original_regional_L1"
+    },
+    {
+      "score": 0.09303406585,
+      "mae": 0.06627740885405421,
+      "parameters": 4,
+      "candidate": "anchor_half_oldL1_map"
+    },
+    {
+      "score": 0.100673162885,
+      "mae": 0.07349368164716134,
+      "parameters": 2,
+      "candidate": "pooled_L1_bounded"
+    },
+    {
+      "score": 0.107135573874,
+      "mae": 0.07236511143503077,
+      "parameters": 4,
+      "candidate": "weighted_L1_regional"
+    },
+    {
+      "score": 0.108601803501,
+      "mae": 0.07449930850273782,
+      "parameters": 2,
+      "candidate": "weighted_L1_pooled"
+    },
+    {
+      "score": 0.110823925814,
+      "mae": 0.06973642882541511,
+      "parameters": 0,
+      "candidate": "anchor_raw_map"
+    },
+    {
+      "score": 0.126344340706,
+      "mae": 0.07829280081867268,
+      "parameters": 0,
+      "candidate": "anchor_half_RF_map"
+    },
+    {
+      "score": 0.151288149706,
+      "mae": 0.09627256691891538,
+      "parameters": 0,
+      "candidate": "anchor_RF"
+    }
+  ]
+}

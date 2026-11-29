@@ -1,0 +1,37 @@
+{
+  "crs": "EPSG:4326",
+  "bounds": [
+    109.04999884379953,
+    22.549166912470014,
+    109.90083217372953,
+    23.500000242000013
+  ],
+  "shape": [
+    1141,
+    1021
+  ],
+  "dtype": [
+    "float32"
+  ],
+  "nodata": -99999.0,
+  "sum_population": 3379045.0,
+  "tags": {
+    "TIFFTAG_IMAGEDESCRIPTION": "Population 2025, 100 m, polygon [WorldPop Global2 R2025A]",
+    "TIFFTAG_SOFTWARE": "WorldPop API",
+    "TIFFTAG_DATETIME": "2026:11:28 10:41:13",
+    "TIFFTAG_COPYRIGHT": "CC BY 4.0, WorldPop (www.worldpop.org)",
+    "AREA": "polygon",
+    "CITATION": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00839",
+    "DATASET": "WorldPop Global2",
+    "DOI": "10.5258/SOTON/WP00839",
+    "LAYER": "population",
+    "LICENCE": "CC BY 4.0",
+    "LICENCE_URL": "https://creativecommons.org/licenses/by/4.0/",
+    "RELEASE": "R2025A",
+    "RESOLUTION": "100m",
+    "TOTAL_POPULATION": "3379044.80",
+    "UNITS": "people per cell",
+    "YEAR": "2025",
+    "AREA_OR_POINT": "Area"
+  }
+}

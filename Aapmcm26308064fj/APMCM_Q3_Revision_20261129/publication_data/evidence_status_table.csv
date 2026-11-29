@@ -1,0 +1,13 @@
+﻿item,source,status,supported,not_supported,record
+Canonical masks,Original three packages / frozen arrays,reproduced,All nine areas and disjoint partitions pass,Measured label accuracy not established,baseline/BASELINE.json
+Q2 model participation,Frozen RF22 + area-loss U-Net,reproduced,"Three encodings, saved and replayed RF/NN/fused scores match exactly",Numerical reproduction is not target accuracy,model_study/q2_replay_verification.json
+Sensor values,"Product XML, INPE, published GF3 L2 convention",partial,"Storage types, tags, QV/K and conditional transforms checked",Physical MUX bands and product-specific SAR unit unresolved,sensor_geometry/SENSOR_SEMANTICS_AUDIT.json
+Registration,Stable-land automated held-out correspondences,partial,July13 unshifted check RMSE14.713 m; after diagnostic fit9.443 m,Does not measure January-SAR alignment,sensor_geometry/REGISTRATION_AUDIT.json
+Near-pre SAR,June27 and July4 S1 RTC VV/VH,independent acquisition; retrospective indicator,Full numerical core support; waterlike0.0016/0.0024 km2,No independent post-event truth; terrain visibility not certified,near_event/sar_comparison_audit.json
+Near-pre optical,July1 Landsat and July3 S2,independent acquisition; retrospective diagnostic,Core valid0.1708/0.4080 km2; spectral/QA prewater0,Unknown area remains unknown; no whole-AOI replacement,near_event/all_january_near_common_support.csv
+Follow-up optical,July8/9/10/12/13,independent acquisition; previously inspected,Zero-support NA; July12/13 verified spectral water0.0012/0.0024,Weak corroboration; timing does not prove recession,publication_data/dated_support_selected.csv
+S2 conversion,Same-date C1/legacy DN and XML,source-checked,Extra legacy minus0.1 double-subtracts the offset for inspected scenes/bands,Do not generalize to uninspected products,near_event/followup_c1_dn_check.json
+GMM selection,Same100000 samples and fixed fitting settings,structural comparison,k4 has lowestBIC and core1.4116,BIC fit quality does not establish water accuracy,model_study/gmm_scenarios.csv
+Conditional core,Local rule intersect frozen model on same inputs,reference scenario,1.2220 km2 with0.3884 unresolved,Shared-input agreement not two independent observations,ledger/central_area_ledger.csv
+Published event maps,Shan et al.2026 printed SAR maps,qualitative spatial context,Regional contraction and downstream gains,"Not local20m pixel labels, not area target",paper/q3_references.tex
+Downstream interface,Original Q4/Q5 protected outputs,unchanged,Core159.1161 and unresolved412.4987 modeled people,New scenario adoption requires recomputation,ledger/INTERFACE_CHECK.json

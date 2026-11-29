@@ -1,0 +1,53 @@
+[
+  {
+    "variant": "pre_cdf_hh",
+    "input_sha256": "141806b95d0eaecec1604453c2790a863d6c26d8615358fbc5a2a2db77d80363",
+    "encoding_sha256": "1ee8f5568743a5a16e12dcd59a0fb930e522d8e8c788ff0d53097a0fb15586df",
+    "model_sha256": {
+      "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+      "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+      "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+    },
+    "p_rf_patch_maxdiff": 0.0,
+    "p_rf_mosaic_maxdiff": 0.0,
+    "p_nn_patch_maxdiff": 0.0,
+    "p_nn_mosaic_maxdiff": 0.0,
+    "p_fused_patch_maxdiff": 0.0,
+    "p_fused_mosaic_maxdiff": 0.0,
+    "mosaic_algebra_maxdiff": 2.895082745757449e-07
+  },
+  {
+    "variant": "pre_linear_hh",
+    "input_sha256": "113d9cd2d445972bc01049b37aa3db887e2599f81f6ab64c2bd384ede7c096cf",
+    "encoding_sha256": "a60b683e7d0e11122589a5a10408c9c920ebaefc6a1e53c9d3353c48db9871a7",
+    "model_sha256": {
+      "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+      "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+      "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+    },
+    "p_rf_patch_maxdiff": 0.0,
+    "p_rf_mosaic_maxdiff": 0.0,
+    "p_nn_patch_maxdiff": 0.0,
+    "p_nn_mosaic_maxdiff": 0.0,
+    "p_fused_patch_maxdiff": 0.0,
+    "p_fused_mosaic_maxdiff": 0.0,
+    "mosaic_algebra_maxdiff": 2.1287373130896015e-07
+  },
+  {
+    "variant": "pre_cdf_hv",
+    "input_sha256": "de75acc7a2ad1a99391b9765c37e29a743f0679749b01c96245f18fa489a82a3",
+    "encoding_sha256": "e4986bb4e6740f9675d6cf02f72a951756d1d9dd9f344e29f0e5a6b0d7929a9e",
+    "model_sha256": {
+      "rf": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73",
+      "ordinary": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058",
+      "area": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+    },
+    "p_rf_patch_maxdiff": 0.0,
+    "p_rf_mosaic_maxdiff": 0.0,
+    "p_nn_patch_maxdiff": 0.0,
+    "p_nn_mosaic_maxdiff": 0.0,
+    "p_fused_patch_maxdiff": 0.0,
+    "p_fused_mosaic_maxdiff": 0.0,
+    "mosaic_algebra_maxdiff": 3.1505312236834726e-07
+  }
+]

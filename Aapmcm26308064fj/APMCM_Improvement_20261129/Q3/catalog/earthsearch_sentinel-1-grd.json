@@ -1,0 +1,805 @@
+{
+  "type": "FeatureCollection",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "context": {
+    "limit": 200,
+    "matched": 3,
+    "returned": 3
+  },
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "features": [
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9",
+      "properties": {
+        "sar:frequency_band": "C",
+        "sar:center_frequency": 5.405,
+        "sar:observation_direction": "right",
+        "sar:instrument_mode": "IW",
+        "sar:polarizations": [
+          "VV",
+          "VH"
+        ],
+        "sar:product_type": "GRD",
+        "sar:resolution_range": 20,
+        "sar:resolution_azimuth": 22,
+        "sar:pixel_spacing_range": 10,
+        "sar:pixel_spacing_azimuth": 10,
+        "sar:looks_range": 5,
+        "sar:looks_azimuth": 1,
+        "sar:looks_equivalent_number": 4.4,
+        "sat:platform_international_designator": "2025-251A",
+        "sat:orbit_state": "ascending",
+        "sat:absolute_orbit": 3523,
+        "sat:relative_orbit": 157,
+        "proj:epsg": 4326,
+        "proj:bbox": [
+          107.837486,
+          21.263527,
+          110.573151,
+          23.196648
+        ],
+        "proj:shape": [
+          25514,
+          16733
+        ],
+        "proj:transform": [
+          0.0001634892129325284,
+          0,
+          107.837486,
+          0,
+          -7.576706906012385e-05,
+          23.196648
+        ],
+        "proj:centroid": {
+          "lat": 22.23202,
+          "lon": 109.21068
+        },
+        "platform": "sentinel-1d",
+        "constellation": "sentinel-1",
+        "start_datetime": "2026-07-04T10:49:23.009215Z",
+        "end_datetime": "2026-07-04T10:49:48.006853Z",
+        "s1:instrument_configuration_ID": "5",
+        "s1:datatake_id": "25577",
+        "s1:product_timeliness": "Fast-24h",
+        "s1:processing_level": "1",
+        "s1:resolution": "high",
+        "s1:orbit_source": "RESORB",
+        "s1:slice_number": "3",
+        "s1:total_slices": "15",
+        "s1:shape": [
+          25514,
+          16733
+        ],
+        "s1:product_identifier": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1",
+        "s1:processing_datetime": "2026-07-04T13:29:28.000000Z",
+        "storage:platform": "AWS",
+        "storage:region": "eu-central-1",
+        "storage:requester_pays": true,
+        "datetime": "2026-07-04T10:49:35.508034Z",
+        "processing:software": {
+          "sentinel1-to-stac": "2025.05.13"
+        },
+        "created": "2026-07-04T13:59:09.588Z",
+        "updated": "2026-07-04T13:59:09.588Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.2502513,
+              23.1915553
+            ],
+            [
+              107.8404432,
+              22.7745238
+            ],
+            [
+              108.1552906,
+              21.2640104
+            ],
+            [
+              110.5417208,
+              21.6844354
+            ],
+            [
+              110.2502513,
+              23.1915553
+            ]
+          ]
+        ]
+      },
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9"
+        },
+        {
+          "rel": "canonical",
+          "href": "s3://earthsearch-data/sentinel-1-grd/2026/7/4/IW/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9.json",
+          "type": "application/json"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1"
+        },
+        {
+          "rel": "thumbnail",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9/thumbnail"
+        }
+      ],
+      "assets": {
+        "safe-manifest": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/manifest.safe",
+          "type": "application/xml",
+          "title": "Manifest File",
+          "description": "General product metadata in XML format. Contains a high-level textual description of the product and references to all of product's components, the product metadata, including the product identification and the resource references, and references to the physical location of each component file contained in the product.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/rfi/rfi-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/rfi/rfi-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/calibration/calibration-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/calibration/calibration-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/calibration/noise-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/annotation/calibration/noise-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/preview/quick-look.png",
+          "type": "image/png",
+          "title": "Preview Image",
+          "description": "An averaged, decimated preview image in PNG format. Single polarization products are represented with a grey scale image. Dual polarization products are represented by a single composite colour image in RGB with the red channel (R) representing the  co-polarization VV or HH), the green channel (G) represents the cross-polarization (VH or HV) and the blue channel (B) represents the ratio of the cross an co-polarizations.",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VH Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_4BE1/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VV Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        }
+      },
+      "bbox": [
+        107.8404432,
+        21.2640104,
+        110.5417208,
+        23.1915553
+      ],
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/storage/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/processing/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/sat/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/sar/v1.0.0/schema.json"
+      ],
+      "collection": "sentinel-1-grd"
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F",
+      "properties": {
+        "sar:frequency_band": "C",
+        "sar:center_frequency": 5.405,
+        "sar:observation_direction": "right",
+        "sar:instrument_mode": "IW",
+        "sar:polarizations": [
+          "VV",
+          "VH"
+        ],
+        "sar:product_type": "GRD",
+        "sar:resolution_range": 20,
+        "sar:resolution_azimuth": 22,
+        "sar:pixel_spacing_range": 10,
+        "sar:pixel_spacing_azimuth": 10,
+        "sar:looks_range": 5,
+        "sar:looks_azimuth": 1,
+        "sar:looks_equivalent_number": 4.4,
+        "sat:platform_international_designator": "2014-016A",
+        "sat:orbit_state": "ascending",
+        "sat:absolute_orbit": 65154,
+        "sat:relative_orbit": 157,
+        "proj:epsg": 4326,
+        "proj:bbox": [
+          107.842636,
+          21.24773,
+          110.578125,
+          23.180826
+        ],
+        "proj:shape": [
+          25516,
+          16734
+        ],
+        "proj:transform": [
+          0.00016346892554081519,
+          0,
+          107.842636,
+          0,
+          -7.576015049380777e-05,
+          23.180826
+        ],
+        "proj:centroid": {
+          "lat": 22.21621,
+          "lon": 109.21574
+        },
+        "platform": "sentinel-1a",
+        "constellation": "sentinel-1",
+        "start_datetime": "2026-06-27T10:50:02.629259Z",
+        "end_datetime": "2026-06-27T10:50:27.628513Z",
+        "s1:instrument_configuration_ID": "7",
+        "s1:datatake_id": "538255",
+        "s1:product_timeliness": "Fast-24h",
+        "s1:processing_level": "1",
+        "s1:resolution": "high",
+        "s1:orbit_source": "RESORB",
+        "s1:slice_number": "3",
+        "s1:total_slices": "15",
+        "s1:shape": [
+          25516,
+          16734
+        ],
+        "s1:product_identifier": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729",
+        "s1:processing_datetime": "2026-06-27T13:34:09.000000Z",
+        "storage:platform": "AWS",
+        "storage:region": "eu-central-1",
+        "storage:requester_pays": true,
+        "datetime": "2026-06-27T10:50:15.128886Z",
+        "processing:software": {
+          "sentinel1-to-stac": "2025.05.13"
+        },
+        "created": "2026-06-27T14:07:02.882Z",
+        "updated": "2026-06-27T14:07:02.882Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.2552094,
+              23.1757157
+            ],
+            [
+              107.8456562,
+              22.7587285
+            ],
+            [
+              108.1600933,
+              21.2483748
+            ],
+            [
+              110.5466481,
+              21.6683783
+            ],
+            [
+              110.2552094,
+              23.1757157
+            ]
+          ]
+        ]
+      },
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F"
+        },
+        {
+          "rel": "canonical",
+          "href": "s3://earthsearch-data/sentinel-1-grd/2026/6/27/IW/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F.json",
+          "type": "application/json"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1"
+        },
+        {
+          "rel": "thumbnail",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F/thumbnail"
+        }
+      ],
+      "assets": {
+        "safe-manifest": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/manifest.safe",
+          "type": "application/xml",
+          "title": "Manifest File",
+          "description": "General product metadata in XML format. Contains a high-level textual description of the product and references to all of product's components, the product metadata, including the product identification and the resource references, and references to the physical location of each component file contained in the product.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/rfi/rfi-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/rfi/rfi-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/calibration/calibration-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/calibration/calibration-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/calibration/noise-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/annotation/calibration/noise-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/preview/quick-look.png",
+          "type": "image/png",
+          "title": "Preview Image",
+          "description": "An averaged, decimated preview image in PNG format. Single polarization products are represented with a grey scale image. Dual polarization products are represented by a single composite colour image in RGB with the red channel (R) representing the  co-polarization VV or HH), the green channel (G) represents the cross-polarization (VH or HV) and the blue channel (B) represents the ratio of the cross an co-polarizations.",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VH Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_2729/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VV Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        }
+      },
+      "bbox": [
+        107.8456562,
+        21.2483748,
+        110.5466481,
+        23.1757157
+      ],
+      "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/sar/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/processing/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/sat/v1.0.0/schema.json"
+      ],
+      "collection": "sentinel-1-grd"
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066",
+      "properties": {
+        "sar:frequency_band": "C",
+        "sar:center_frequency": 5.405,
+        "sar:observation_direction": "right",
+        "sar:instrument_mode": "IW",
+        "sar:polarizations": [
+          "VV",
+          "VH"
+        ],
+        "sar:product_type": "GRD",
+        "sar:resolution_range": 20,
+        "sar:resolution_azimuth": 22,
+        "sar:pixel_spacing_range": 10,
+        "sar:pixel_spacing_azimuth": 10,
+        "sar:looks_range": 5,
+        "sar:looks_azimuth": 1,
+        "sar:looks_equivalent_number": 4.4,
+        "sat:platform_international_designator": "2014-016A",
+        "sat:orbit_state": "ascending",
+        "sat:absolute_orbit": 64979,
+        "sat:relative_orbit": 157,
+        "proj:epsg": 4326,
+        "proj:bbox": [
+          107.842361,
+          21.24782,
+          110.577614,
+          23.180773
+        ],
+        "proj:shape": [
+          25514,
+          16733
+        ],
+        "proj:transform": [
+          0.00016346459092810614,
+          0,
+          107.842361,
+          0,
+          -7.576048443991525e-05,
+          23.180773
+        ],
+        "proj:centroid": {
+          "lat": 22.21623,
+          "lon": 109.21535
+        },
+        "platform": "sentinel-1a",
+        "constellation": "sentinel-1",
+        "start_datetime": "2026-06-15T10:50:03.554059Z",
+        "end_datetime": "2026-06-15T10:50:28.551726Z",
+        "s1:instrument_configuration_ID": "7",
+        "s1:datatake_id": "536678",
+        "s1:product_timeliness": "Fast-24h",
+        "s1:processing_level": "1",
+        "s1:resolution": "high",
+        "s1:orbit_source": "RESORB",
+        "s1:slice_number": "3",
+        "s1:total_slices": "15",
+        "s1:shape": [
+          25514,
+          16733
+        ],
+        "s1:product_identifier": "S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530",
+        "s1:processing_datetime": "2026-06-15T13:33:14.000000Z",
+        "storage:platform": "AWS",
+        "storage:region": "eu-central-1",
+        "storage:requester_pays": true,
+        "datetime": "2026-06-15T10:50:16.052893Z",
+        "processing:software": {
+          "sentinel1-to-stac": "2025.05.13"
+        },
+        "created": "2026-06-15T14:08:10.207Z",
+        "updated": "2026-06-15T14:08:10.207Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.2545802,
+              23.1756686
+            ],
+            [
+              107.8453769,
+              22.7586766
+            ],
+            [
+              108.1598176,
+              21.248683
+            ],
+            [
+              110.5460222,
+              21.6686912
+            ],
+            [
+              110.2545802,
+              23.1756686
+            ]
+          ]
+        ]
+      },
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066"
+        },
+        {
+          "rel": "canonical",
+          "href": "s3://earthsearch-data/sentinel-1-grd/2026/6/15/IW/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066.json",
+          "type": "application/json"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://earth-search.aws.element84.com/v1"
+        },
+        {
+          "rel": "thumbnail",
+          "href": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066/thumbnail"
+        }
+      ],
+      "assets": {
+        "safe-manifest": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/manifest.safe",
+          "type": "application/xml",
+          "title": "Manifest File",
+          "description": "General product metadata in XML format. Contains a high-level textual description of the product and references to all of product's components, the product metadata, including the product identification and the resource references, and references to the physical location of each component file contained in the product.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/rfi/rfi-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-product-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/rfi/rfi-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Product Schema",
+          "description": "Describes the main characteristics corresponding to the band: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/calibration/calibration-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-calibration-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/calibration/calibration-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Calibration Schema",
+          "description": "Calibration metadata including calibration information and the beta nought, sigma nought, gamma and digital number look-up tables that can be used for absolute product calibration.",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/calibration/noise-iw-vh.xml",
+          "type": "application/xml",
+          "title": "VH Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "schema-noise-vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/annotation/calibration/noise-iw-vv.xml",
+          "type": "application/xml",
+          "title": "VV Noise Schema",
+          "description": "Estimated thermal noise look-up tables",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/preview/quick-look.png",
+          "type": "image/png",
+          "title": "Preview Image",
+          "description": "An averaged, decimated preview image in PNG format. Single polarization products are represented with a grey scale image. Dual polarization products are represented by a single composite colour image in RGB with the red channel (R) representing the  co-polarization VV or HH), the green channel (G) represents the cross-polarization (VH or HV) and the blue channel (B) represents the ratio of the cross an co-polarizations.",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VH Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/15/IW/DV/S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066_D530/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "title": "VV Data",
+          "description": "Actual SAR data that have been processed into an image",
+          "raster:bands": [
+            {
+              "nodata": 0,
+              "data_type": "uint16"
+            }
+          ],
+          "roles": [
+            "data"
+          ]
+        }
+      },
+      "bbox": [
+        107.8453769,
+        21.248683,
+        110.5460222,
+        23.1756686
+      ],
+      "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/processing/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/sat/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/sar/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+      ],
+      "collection": "sentinel-1-grd"
+    }
+  ],
+  "links": [
+    {
+      "rel": "next",
+      "title": "Next page of Items",
+      "method": "POST",
+      "type": "application/geo+json",
+      "href": "https://earth-search.aws.element84.com/v1/search",
+      "merge": false,
+      "body": {
+        "datetime": "2026-06-15T00:00:00Z/2026-07-14T23:59:59Z",
+        "collections": [
+          "sentinel-1-grd"
+        ],
+        "bbox": [
+          109.22,
+          22.88,
+          109.3,
+          22.99
+        ],
+        "limit": 200,
+        "next": "2026-06-15T10:50:16.052893Z,S1A_IW_GRDH_1SDV_20260615T105003_20260615T105028_064979_083066,sentinel-1-grd"
+      }
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://earth-search.aws.element84.com/v1"
+    }
+  ]
+}

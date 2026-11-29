@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-11-29T09:16:56.573779+00:00",
+  "sources": [
+    {
+      "title": "INPE CBERS4A sensor specifications",
+      "url": "https://www.gov.br/inpe/pt-br/programas/cbers/sobre-o-cbers-1/cbers-04a/cameras-imageadoras",
+      "verified": "MUXphysicalB5\u20138B/G/R/NIRandnominal16.5m; notlocalstorageordering."
+    },
+    {
+      "title": "INPE geospatial data product catalogue",
+      "url": "https://data.inpe.br/dados/cbers-4a/",
+      "verified": "MUXB5\u20138 andLevel2-DNversusLevel4-DN; localChineseLevel1AisnotINPEsurface reflectance."
+    },
+    {
+      "title": "Han etal.TheGF3SARDataProcessor2018",
+      "url": "https://www.mdpi.com/1424-8220/18/3/835",
+      "verified": "AuthorsdescribeLevel2geocodedintensityimageryandXMLcalibration/quantificationrecords; noexplicitDNunit/65535equationforthisGF3Bscene."
+    },
+    {
+      "title": "DynIceDataoriginalresearch2023",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/20964471.2023.2230714",
+      "verified": "Publishersearch-extractedMethods3.1 statesLevel2calibration10log10[DN\u00b2(QV/65535)\u00b2]\u2212K; studyusedolderGF3SS25m. Fullpageopenreturned403, so record retrievallimitation.",
+      "retrieval": "Primarypublishersearchresults withformulaandLevel2context,2026-11-29; directopen403."
+    },
+    {
+      "title": "USGS Collection2 QA",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+      "verified": "IndependentQAsemanticsretainedinexistingS2/Landsataudit; noderivednewgroundtruth."
+    }
+  ],
+  "third_party_blogs_used_as_evidence": false
+}

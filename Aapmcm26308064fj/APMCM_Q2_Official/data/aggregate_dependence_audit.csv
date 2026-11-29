@@ -1,0 +1,5 @@
+phase,construction,units,total_mean_km2,total_lower_km2,total_upper_km2,variance_of_total,sum_marginal_variances,interpretation
+development,Shared spatial-block draws,110,25.298095375687463,23.09801765090122,27.547801727996646,1.884559958948251,0.4409042956355736,Numerical uncertainty construction over evaluated units; not verified event-total confidence.
+development,Independent column permutations,110,25.298095375687463,24.25469128770753,26.4335772312171,0.4450974121863818,0.4409042956355735,Numerical uncertainty construction over evaluated units; not verified event-total confidence.
+historical,Shared spatial-block draws,157,31.711811096217936,28.517790550528517,34.85718208330478,4.0095531505224,0.593223643040953,Numerical uncertainty construction over evaluated units; not verified event-total confidence.
+historical,Independent column permutations,157,31.711811096217936,30.44868122503833,33.00696128091405,0.5872399177597402,0.593223643040953,Numerical uncertainty construction over evaluated units; not verified event-total confidence.

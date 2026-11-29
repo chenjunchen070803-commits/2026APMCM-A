@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-11-29T09:15:50.127842+00:00",
+  "title": "DynIceData: a gridded ice\u2013water classification dataset at short-time intervals based on observations from multiple satellites over the marginal ice zone",
+  "DOI": "10.1080/20964471.2023.2230714",
+  "publisher_URL": "https://www.tandfonline.com/doi/full/10.1080/20964471.2023.2230714",
+  "retrieval": "Publisher-indexed search excerpt obtained through web search; direct full-page open403. No access control bypass.",
+  "method_locator": "Methods3.1,Equation1",
+  "short_exact_excerpt": "The GF-3 Level-2 SAR data were radiometrically calibrated",
+  "equation_transcribed": "sigma0_dB=10log10[P_l*(QV/65535)^2]-K; P_l=DN^2",
+  "paraphrased_context": "The study processes olderGF3SS-modeLevel2 dual-polarization25m imagery. It definesQV as the prequantization maximum andK as the calibration constant.",
+  "scope": "Supports use of squared detectedDN in aGF3Level2 research convention; not exactGF3BFSIIproviderunitcertification.",
+  "bibliography_source": "dynicedata_crossref_metadata.json",
+  "year_fields": "Online2023-07-03; formalissueBigEarthData8(2):249\u2013273,2024-04-02.",
+  "inpe_confirmation": {
+    "official_URL": "https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/cbers",
+    "official_FAQ_URL": "https://www.gov.br/inpe/pt-br/programas/cbers/repositorio-de-arquivos/cbers04afaq-1.pdf",
+    "facts": "MUXnominal16.5m,95kmswath;instrumentB5blueB6greenB7redB8NIRconfirmedbyINPEcamerapage. Localstorage-to-physicalchannelmapunconfirmed."
+  }
+}

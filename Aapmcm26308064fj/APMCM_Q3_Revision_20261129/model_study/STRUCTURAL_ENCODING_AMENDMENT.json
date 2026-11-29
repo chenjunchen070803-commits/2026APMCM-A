@@ -1,0 +1,12 @@
+{
+  "base_protocol_sha256":"9067623cc280edb56a3404e7ca9e0e88b02049eba743d020c5430e1cd78d919a",
+  "scope":"Parent-authorized additional coupled DN-convention structural stress; baseline and all original weights/thresholds remain unchanged. Added before computing this coupled branch.",
+  "input":"sensor_geometry/radiometry_aligned_inputs.npz",
+  "input_sha256":"912fc6985dc2e22584f405e5ba61b7023b3dfbce2c1b0869f5751956c494cc81",
+  "structural_alternative":"NativevalidDN is averaged to20m then10log10(meanDN); local feature is3x3 mean in that linear intensity convention, followed by10log10. Baseline usesmean(DN²). These are conditional interpretations, not a radiometric correction selected from results.",
+  "same_processing_gate":"Original04 saved change_arrays.hh after3x3 smoothing; original06 encoder reads that saved smoothed field. Therefore re-encode usinghh_log_meanDN_smoothed3, not unsmoothed20m. First reconstructbaselineDN² smoothed field andCDF encoding and require bitwise equality with original before interpreting any alternative.",
+  "local_model":"Fixedk3 GMM/fullcov/seed20261128/n_init3/reg_covar1e-5/max_iter300/samefitindices andsame local gates; reproduce sensor_geometry conditionalDN1 local mask before coupling.",
+  "encoding":"UnchangedJanRGB slots3,2,1, commonsupport,551training sourceCDF andoriginallabel-freeCDF algorithm; onlyHH numerical convention changes. Same12 patchorigins/stride and frozenQ2 checkpoints.",
+  "coupled_output":"Re-inferRF/areaNN/fused q usingfrozenweights/threshold; intersect newlocal with newfused-positive. Report all2x2old/newlocal versusold/newmodel-screen areas and maps, preservinglocal-only result1.7988km² separately.",
+  "interpretation":"Structural scenario, not groundtruth, correction efficacy, unseenaccuracy or justification to choose a smaller/larger flooded area. No baseline replacement."
+}

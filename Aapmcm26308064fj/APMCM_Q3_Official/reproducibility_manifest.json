@@ -1,0 +1,692 @@
+{
+  "schema": "APMCM_Q3_source_provenance_v1",
+  "generated_utc": "2026-11-28T13:23:48.202252+00:00",
+  "workspace_root": "D:\\APMCM_A_Full_Project",
+  "q3_interface_version": "Q3_REAL_PREOPT_CONSENSUS_v2",
+  "interpretation": "Frozen model/local consensus candidate; separate Sentinel-2 observations show limited corroboration. No local truth-based accuracy assertion.",
+  "source_archives": [
+    {
+      "path": "广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-after.zip",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-after.zip",
+      "size_bytes": 164053912,
+      "sha256": "54e435ec42a2badc68ccbc3c3af2d416cdd4b0de51f75e53661c51f5e4b92d6f"
+    },
+    {
+      "path": "广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-before.zip",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-before.zip",
+      "size_bytes": 84882269,
+      "sha256": "128d2d7eaa88e915738118253a2bcef0f4c9f4b3171ebc0b9a0bd518e8fdfce4"
+    },
+    {
+      "path": "广西南宁横州市六蓝水库决堤灾害（20260706）GF3B_after.zip",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\广西南宁横州市六蓝水库决堤灾害（20260706）GF3B_after.zip",
+      "size_bytes": 1506992556,
+      "sha256": "75aff745627d1ca0d1a77fc5d962d6e2baecfd6217af975a9cc76dd081e20f4e"
+    }
+  ],
+  "selected_mux_products": [
+    {
+      "role": "before",
+      "date": "2026-01-08",
+      "role_in_q3": "main pre-optical and January water reference",
+      "product_code": "L1A0000860273",
+      "files": [
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.jpg",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.jpg",
+          "size_bytes": 161127,
+          "sha256": "ff05a19929df6fea8558a507ccd2751f0aaf1877ba108391d1ce1d73e888986b"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.rpb",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.rpb",
+          "size_bytes": 2716,
+          "sha256": "28bfcb901a8f7db0328d8d53612a5131f960744b456b09e23e6c5b3a0d32724e"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+          "size_bytes": 148395300,
+          "sha256": "bbedc32499c1a5356c06385e1c86ae3f07e6dc617fd7a60bdc83e54141ae7911"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.xml",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.xml",
+          "size_bytes": 3409,
+          "sha256": "12a803fa88c053729ade4227273ee562297f541992cae8db0d4b44e2fe4c47f1"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273_thumb.jpg",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273_thumb.jpg",
+          "size_bytes": 7528,
+          "sha256": "02f6d3c2db52485d50440a6325b6a5326902d25f721393f3f33c36e86b8b0691"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/before/products/CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273/order.xml",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\order.xml",
+          "size_bytes": 2761,
+          "sha256": "80c56d81ea4d64682adb3e9a0ac09d3940dbf8184b29e4dfb813f1a9979c8239"
+        }
+      ],
+      "restore_verification": {
+        "role": "before",
+        "product_code": "L1A0000860273",
+        "source_zip": "广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-before.zip",
+        "path": "APMCM_A\\data\\hengzhou\\mux_pair_20261128\\before\\products\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273\\CB04A_MUX_E109.4_N23.2_20260108_L1A0000860273.tiff",
+        "shape": [
+          6179,
+          6000
+        ],
+        "bands": 4,
+        "dtype": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ],
+        "rpc_available": true
+      }
+    },
+    {
+      "role": "after",
+      "date": "2026-07-13",
+      "role_in_q3": "follow-up context and temporal-role stress only",
+      "product_code": "L1A0000934084",
+      "files": [
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.jpg",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.jpg",
+          "size_bytes": 167913,
+          "sha256": "a8c6ff1815718f894f950115c2a0d1f98404d1f3dd8eff8722d26a798465a6ab"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.rpb",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.rpb",
+          "size_bytes": 2715,
+          "sha256": "aa0ae59cb63c393db3be6ce43c9ddbb6e8e46673398717e210c6d7f9ef6aa954"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+          "size_bytes": 112155156,
+          "sha256": "aae300d8ffeaec25179cb0b5b42056a7e377328d27d88443697cf27cc55e4d30"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.xml",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.xml",
+          "size_bytes": 3405,
+          "sha256": "b27732b17511cd7e63212012f031011c760f6f0c41856abcedc7bfaf4dda2354"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084_thumb.jpg",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084_thumb.jpg",
+          "size_bytes": 13335,
+          "sha256": "d0477b8cde9431c94305386ea523eab77d73ce0f140c43703faa2b11a8ad34cd"
+        },
+        {
+          "path": "APMCM_A/data/hengzhou/mux_pair_20261128/after/products/CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084/order.xml",
+          "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\order.xml",
+          "size_bytes": 2762,
+          "sha256": "92942cd5b24ffb6456405a447abed10977adc5555f6bd3a04a30c77024e64b0d"
+        }
+      ],
+      "restore_verification": {
+        "role": "after",
+        "product_code": "L1A0000934084",
+        "source_zip": "广西南宁横州市六蓝水库决堤灾害（20260706）CB04A-MUX-after.zip",
+        "path": "APMCM_A\\data\\hengzhou\\mux_pair_20261128\\after\\products\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084\\CB04A_MUX_E109.4_N23.2_20260713_L1A0000934084.tiff",
+        "shape": [
+          4670,
+          6000
+        ],
+        "bands": 4,
+        "dtype": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ],
+        "rpc_available": true
+      }
+    }
+  ],
+  "selected_sar_product": {
+    "date": "2026-07-07",
+    "product": "GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793",
+    "files": [
+      {
+        "path": "APMCM_Q3_Official/data/sar/product/GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HH_L20001476793.tiff",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HH_L20001476793.tiff",
+        "size_bytes": 1561983526,
+        "sha256": "85ecc574653ad99db060b2c2ce8254cf6ba2022c44b96587c6468dbe9ee7eecb"
+      },
+      {
+        "path": "APMCM_Q3_Official/data/sar/product/GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.incidence.xml",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.incidence.xml",
+        "size_bytes": 666168,
+        "sha256": "d768392ff593dffd912563dff1a3f08badab5b2a50417db77f1ffafaec7370c1"
+      },
+      {
+        "path": "APMCM_Q3_Official/data/sar/product/GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.meta.xml",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HHHV_L20001476793.meta.xml",
+        "size_bytes": 94991,
+        "sha256": "04e51602a48dcc668dd860f39ce8623b6e244048ffed1acc4047aecb9fd276b2"
+      },
+      {
+        "path": "APMCM_Q3_Official/data/sar/product/GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HV_L20001476793.tiff",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\data\\sar\\product\\GF3B_MH1_FSII_024323_E109.6_N23.2_20260707_L2_HV_L20001476793.tiff",
+        "size_bytes": 1561983526,
+        "sha256": "c6e2701dce3c106f2175f99af7b44e9c7518f18098384a60201730e7d17e56c5"
+      }
+    ]
+  },
+  "frozen_q2": {
+    "selection": {
+      "path": "APMCM_Q2_Official/results/FROZEN_SELECTION.json",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\results\\FROZEN_SELECTION.json",
+      "size_bytes": 2513,
+      "sha256": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20"
+    },
+    "weights": {
+      "rf": {
+        "path": "APMCM_Q2_Official/models/rf22.joblib",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\rf22.joblib",
+        "size_bytes": 711779,
+        "sha256": "8a1f0eb71014239b88b2b2076150bfa3d4540c392641387c71e25d919c787b73"
+      },
+      "ordinary": {
+        "path": "APMCM_Q2_Official/models/normalized_unet.pt",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\normalized_unet.pt",
+        "size_bytes": 134649,
+        "sha256": "d1089b6b3a6e74ed794a7a7b948b437792bf20143592561eb4d5dfed12ce9058"
+      },
+      "area": {
+        "path": "APMCM_Q2_Official/models/area_unet.pt",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\models\\area_unet.pt",
+        "size_bytes": 134337,
+        "sha256": "4d974d753d87520aae636210aa8d1c3005f56d4d6a6ecd9fde31979119ec1c53"
+      }
+    },
+    "fusion": {
+      "model": "Grid_area",
+      "branch": "area",
+      "algorithm": "Grid",
+      "alpha": 0.2857142857142857,
+      "threshold": 0.5166666666666666,
+      "fit_violation": 0,
+      "fit_mae": 0.06973642882541511
+    },
+    "regional_area_calibration_applied": false
+  },
+  "final_rasters": [
+    {
+      "path": "APMCM_Q3_Official/results/final/primary_core.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\primary_core.tif",
+      "size_bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_after_valid.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_after_valid.tif",
+      "size_bytes": 2721,
+      "sha256": "4fa3992ab3312de0664c5255429c2b5cbf34b6327a846436a14ebed0ab3d1c10"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_before_valid.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_before_valid.tif",
+      "size_bytes": 2715,
+      "sha256": "bc4c868493dbfda3eecb0206a5dd5eff3584f3e181459047d286418277f965cd"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_change_class.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_change_class.tif",
+      "size_bytes": 8347,
+      "sha256": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_common_valid.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_common_valid.tif",
+      "size_bytes": 2702,
+      "sha256": "439d84ba120621c7656e682d0528aeedd03da901c24b763fc441498cfc225e4d"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_consensus_lower.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_consensus_lower.tif",
+      "size_bytes": 2758,
+      "sha256": "450c38cf0b0120f7f12a1e7d6dc7fd7ca7ab5a367e6142e55bbd01efd0c2bfd3"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_local_central.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_local_central.tif",
+      "size_bytes": 3520,
+      "sha256": "afe4a0fc56e3650ce5fa951e3aa069eb4e49e4f51908ec863e4ffd1039451edc"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_local_lower.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_local_lower.tif",
+      "size_bytes": 2902,
+      "sha256": "059088d5c905cabeb44430603160bcc547fcfda98692ab09a84cdaa5c2c9cde9"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_local_upper.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_local_upper.tif",
+      "size_bytes": 5920,
+      "sha256": "08a9bb93dd79d1930f22ced14558e8852f8528e479504ae7844869760290bcf5"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_main.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_main.tif",
+      "size_bytes": 3224,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_newwater_membership.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_newwater_membership.tif",
+      "size_bytes": 892726,
+      "sha256": "49b840a4fce5e89ee94e4d42decdd1b47057d468820cc7b128f22d05fe1065c4"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_postwater_mask.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_postwater_mask.tif",
+      "size_bytes": 4995,
+      "sha256": "f686d9124e39e7c64d6d2f1815c93b2bf6b90fd81762188d61a304007ffad48b"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_postwater_membership.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_postwater_membership.tif",
+      "size_bytes": 889899,
+      "sha256": "6d6caa0474a56c9ddd696ee25bbf6f8f68ba0395e3fc5c7796beb7a8f95747ef"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_prewater_mask.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_prewater_mask.tif",
+      "size_bytes": 4041,
+      "sha256": "65a92d2ab199a26efdceb39e2658e6447dfc5e55855bf900fd3f885a311288f1"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_prewater_membership.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_prewater_membership.tif",
+      "size_bytes": 932434,
+      "sha256": "944c1ab0380136687f707d23c37edeea8a6f888869eeb01f07602fcf183c667a"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_uncertainty_reason.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_uncertainty_reason.tif",
+      "size_bytes": 6740,
+      "sha256": "edc5d68894ee36090151baf5bdb04221a4698e388ff25605e3a6fa6672edcbf6"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_valid_local.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_valid_local.tif",
+      "size_bytes": 2704,
+      "sha256": "aa002eaf68a35879bbbaa4aece0f5025bd294d155d648c2b0e7327f7d64ce02f"
+    },
+    {
+      "path": "APMCM_Q3_Official/results/final/q3_valid_model.tif",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\q3_valid_model.tif",
+      "size_bytes": 2755,
+      "sha256": "a5fdc06bcd4253b81882183caa7ad6b72aeaf9646a37b8b27d9e713a2ddb4253"
+    }
+  ],
+  "final_metadata": {
+    "path": "APMCM_Q3_Official/results/final/metadata.json",
+    "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\results\\final\\metadata.json",
+    "size_bytes": 4807,
+    "sha256": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f"
+  },
+  "sentinel2": {
+    "source_root": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2",
+    "files": [
+      {
+        "path": "shared_external/sentinel2/local_cloud_summary.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\local_cloud_summary.json",
+        "size_bytes": 3796,
+        "sha256": "29b8c717b45e12b7cb695392dbb8ab121beba218a5f8308c7d920988d59dbf68"
+      },
+      {
+        "path": "shared_external/sentinel2/near_event_evidence.mat",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\near_event_evidence.mat",
+        "size_bytes": 8013155,
+        "sha256": "7ce3195c74098209e4fb525038139244018830f67fe9c145f5222f29e5fa7277"
+      },
+      {
+        "path": "shared_external/sentinel2/near_event_evidence.npz",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\near_event_evidence.npz",
+        "size_bytes": 8183110,
+        "sha256": "ca11b9e485b38f4027e9890d3528ee2fa69cf42180703c0648025ea7bb024a9e"
+      },
+      {
+        "path": "shared_external/sentinel2/near_event_evidence_summary.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\near_event_evidence_summary.json",
+        "size_bytes": 1427,
+        "sha256": "4b6e6413df2f6a2e874eee31b2949cb4b2036d3cb337cca411ed96d7a797cbbd"
+      },
+      {
+        "path": "shared_external/sentinel2/S2A_49QCF_20260622_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2A_49QCF_20260622_0_L2A\\scl_aoi.tif",
+        "size_bytes": 13437,
+        "sha256": "7b1280d634d91e9fb74c2729b0f286fca507f72158fd7f95aa718a43d88ccdfa"
+      },
+      {
+        "path": "shared_external/sentinel2/S2A_49QCF_20260712_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2A_49QCF_20260712_0_L2A\\scl_aoi.tif",
+        "size_bytes": 8972,
+        "sha256": "f7203b9c606423fe3f1386c1e22947f996e933635de541910d4d3f02cc5c5149"
+      },
+      {
+        "path": "shared_external/sentinel2/S2B_49QCF_20260628_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2B_49QCF_20260628_0_L2A\\scl_aoi.tif",
+        "size_bytes": 15676,
+        "sha256": "8b3e9c5864440a6278aff1d382ea0eb4128ca32d05151f4b6871a34f988ffbf4"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260620_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260620_0_L2A\\scl_aoi.tif",
+        "size_bytes": 10408,
+        "sha256": "da041c5903fb3bbed047be158ee1be3769ce2deb0088cca20eb982f9203593fe"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/blue_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\blue_aoi.tif",
+        "size_bytes": 1675968,
+        "sha256": "1753ccb031ffd08d41abb82a9e27bf5ee72c5e2b6a3cf87bb7171edc034ebb55"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/green_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\green_aoi.tif",
+        "size_bytes": 1686805,
+        "sha256": "995279cb90ad2c4bc15f1cd19cd5139936b2e85bb0068bf3870a94037133a2d0"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/nir_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\nir_aoi.tif",
+        "size_bytes": 1727082,
+        "sha256": "8365e6ccf7e719d77a811a877d8342c1d69a1ea8e619d3b816fa1ea54cac2d09"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/red_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\red_aoi.tif",
+        "size_bytes": 1680801,
+        "sha256": "eac7c0ab1e299168082635cb734463adc9f397da94c89d7f82ab70240db4b5f9"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\scl_aoi.tif",
+        "size_bytes": 29765,
+        "sha256": "4b20c7282ca2517fb02d689f9241c1d61949658a879856d8e4180bf6e44d981a"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/source_metadata.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\source_metadata.json",
+        "size_bytes": 8041,
+        "sha256": "bd7e9784de19b002bbb733d80057ec3a3d29d18bc4f5c70ed7865a5919796327"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260703_0_L2A/swir16_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260703_0_L2A\\swir16_aoi.tif",
+        "size_bytes": 439483,
+        "sha256": "ebdaeb96338c835f6135fe8d717967d25f557088dd7d88a0036f8edb9a5469f4"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260710_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260710_0_L2A\\scl_aoi.tif",
+        "size_bytes": 12185,
+        "sha256": "a8d175607217963fa7d853543a43c25023d9a92a2be4d2f62ad9601c940b0006"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/green_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\green_aoi.tif",
+        "size_bytes": 1657253,
+        "sha256": "0fb27bde0238c9ad593d796caa0b39c65648206a22427f4ecc63a47eee6fa743"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/nir_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\nir_aoi.tif",
+        "size_bytes": 1723271,
+        "sha256": "e9978aae330916e62efcac6df4945017dac667223fc35dba8d676f9510194191"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/red_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\red_aoi.tif",
+        "size_bytes": 1673714,
+        "sha256": "5d98b6f544756ab78d18f709ec984ba0a5da3f38ff44368180c0b0055033f8a7"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/scl_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\scl_aoi.tif",
+        "size_bytes": 26495,
+        "sha256": "cfebb48779e0038d4049eb119a12d6773b1bb5672e34116fbdd30517e51af0f0"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/source_metadata.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\source_metadata.json",
+        "size_bytes": 8041,
+        "sha256": "c9618df869a27ca7ff19a6e137daef59e5fdfe8a609dec65c1909733940fe630"
+      },
+      {
+        "path": "shared_external/sentinel2/S2C_49QCF_20260713_0_L2A/swir16_aoi.tif",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\S2C_49QCF_20260713_0_L2A\\swir16_aoi.tif",
+        "size_bytes": 442214,
+        "sha256": "0b2f14a8f0691df44da04944909a928584ec156581dc7aaf95c8a7c24eb5acbf"
+      },
+      {
+        "path": "shared_external/sentinel2/search_candidates.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\search_candidates.json",
+        "size_bytes": 15466,
+        "sha256": "faeb7f44166ede536ecbf352e20015e509e47a90a1898d1f98f648d6bf1acfda"
+      },
+      {
+        "path": "shared_external/sentinel2/search_request.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\search_request.json",
+        "size_bytes": 195,
+        "sha256": "cd3cf658a842c0af6f03b131f794ed26a639da601d2b99dc35923c824d6c05c2"
+      },
+      {
+        "path": "shared_external/sentinel2/search_response.json",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\shared_external\\sentinel2\\search_response.json",
+        "size_bytes": 655377,
+        "sha256": "a8d52aa1d7f225c2560b15b32f0d5695a2f66b8ab4b73489bddbc1b1ac7fb3f0"
+      }
+    ],
+    "processing_scripts": [
+      {
+        "path": "root_review/fetch_sentinel_evidence.py",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\fetch_sentinel_evidence.py",
+        "size_bytes": 8551,
+        "sha256": "cc7535d852d42ce65eeb57e8d0bc23fd6f20fa057d76a08daed016f4ce111039"
+      },
+      {
+        "path": "root_review/search_near_event_sentinel.py",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\search_near_event_sentinel.py",
+        "size_bytes": 1356,
+        "sha256": "a8fc18820880767983ca9d51f78f1b3c6d6112a045b65d890aacc492b397bf34"
+      },
+      {
+        "path": "root_review/check_sentinel_local_cloud.py",
+        "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\check_sentinel_local_cloud.py",
+        "size_bytes": 2063,
+        "sha256": "ed0ed4d46f749cf2d02be9d08e2d77881567b23560b40bbd901e7edb6201c37e"
+      }
+    ],
+    "primary_support": "SCL6 on strict SCL4/5/6 clear support with40m bad-pixel buffer"
+  },
+  "rebuild_support": [
+    {
+      "path": "PREPARE_RAW_MUX.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\PREPARE_RAW_MUX.py",
+      "size_bytes": 2464,
+      "sha256": "bd1645f372afa5216b4645d0195c98148722d627bbc079b5465093575b85639b"
+    },
+    {
+      "path": "REBUILD_ALL.ps1",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\REBUILD_ALL.ps1",
+      "size_bytes": 2423,
+      "sha256": "60ab9f97cf24ef91bbf41e135b57113c8cd78a1b9e9037fe47f287976805cbbf"
+    },
+    {
+      "path": "root_review/fetch_sentinel_evidence.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\fetch_sentinel_evidence.py",
+      "size_bytes": 8551,
+      "sha256": "cc7535d852d42ce65eeb57e8d0bc23fd6f20fa057d76a08daed016f4ce111039"
+    },
+    {
+      "path": "root_review/search_near_event_sentinel.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\search_near_event_sentinel.py",
+      "size_bytes": 1356,
+      "sha256": "a8fc18820880767983ca9d51f78f1b3c6d6112a045b65d890aacc492b397bf34"
+    },
+    {
+      "path": "root_review/check_sentinel_local_cloud.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\root_review\\check_sentinel_local_cloud.py",
+      "size_bytes": 2063,
+      "sha256": "ed0ed4d46f749cf2d02be9d08e2d77881567b23560b40bbd901e7edb6201c37e"
+    }
+  ],
+  "q3_code": [
+    {
+      "path": "APMCM_Q3_Official/code/01_intake_sar.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\01_intake_sar.py",
+      "size_bytes": 2117,
+      "sha256": "21580c9a03e96c34acb4a0069882d7e38fed031af75febbc20d4529a0514b17f"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/02_prepare_geography.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\02_prepare_geography.py",
+      "size_bytes": 7373,
+      "sha256": "4036f64644e9635589aeae2052e804a3ac62dbd61aebea56413e8897c5fd134d"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/03_registration_audit.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\03_registration_audit.py",
+      "size_bytes": 4251,
+      "sha256": "747aaf6d851ca7053f841331e917c981cf2c9e7f6384d1f7312f30e662003ae8"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/04_water_and_change.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\04_water_and_change.py",
+      "size_bytes": 10681,
+      "sha256": "c9c821fde9cd21e0a6668af93571b3c32d7f8a5b86b3c688fe8ea7371de23637"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/05_geometry_crosscheck.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\05_geometry_crosscheck.py",
+      "size_bytes": 2755,
+      "sha256": "07b93e8c26170cb14229b30056af1e341f8df1bdb696006fc7cbddda6355b04a"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/06_encode_q2_transfer.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\06_encode_q2_transfer.py",
+      "size_bytes": 4701,
+      "sha256": "3d1e052bb3b0661da2ef87db6f88f40e34e8f368a4698254c838c0629c8e3106"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\07_mosaic_and_compare_q2.py",
+      "size_bytes": 5689,
+      "sha256": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/08_export_final_interface.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\08_export_final_interface.py",
+      "size_bytes": 5626,
+      "sha256": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/09_verify_and_tables.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\09_verify_and_tables.py",
+      "size_bytes": 5257,
+      "sha256": "a5a9ad00d3526aa03a6a79965da150b9ed9b12f5a85c5eb15166e75cf48fa899"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/10_river_context_audit.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\10_river_context_audit.py",
+      "size_bytes": 1464,
+      "sha256": "bb19344667a8a145fa8fddc3c64ea1e0bf81077396ed428b99bcf8d59dc3e8b6"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/11_intensity_diagnostics.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\11_intensity_diagnostics.py",
+      "size_bytes": 2960,
+      "sha256": "376f4412c16d90f8d6de1fb1eea034ffa372032e73d3032c12f4ec86ae0bc177"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/12_pdf_qa.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\12_pdf_qa.py",
+      "size_bytes": 1712,
+      "sha256": "bd71fac19a9d5be9529a777352c7dbfea56f444432999bae0d26ad5b191592d2"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/13_near_event_support.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\13_near_event_support.py",
+      "size_bytes": 2725,
+      "sha256": "e0898cf0fa9917e359b7dd08b1c76b36308ae317a9b6e72019a726fc67809d62"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/14_delivery_package.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\14_delivery_package.py",
+      "size_bytes": 7233,
+      "sha256": "ddf0bed393e0de97d13439be0f77ad39238349f8f665599c2014ccd76c77f1fe"
+    },
+    {
+      "path": "APMCM_Q3_Official/code/15_pdf_font_audit.py",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\code\\15_pdf_font_audit.py",
+      "size_bytes": 3761,
+      "sha256": "265b52260337f1adf07bd0300ff047606ba8386122430aaa824a79307f24e643"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/Q3_CHANNEL_DIAGNOSTIC.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\Q3_CHANNEL_DIAGNOSTIC.m",
+      "size_bytes": 1175,
+      "sha256": "22ca3effb46d1afed6f069514b2d5eb0afbc4b3348c847760602bf17bbc7abe8"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/Q3_MAP_PREVIEW.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\Q3_MAP_PREVIEW.m",
+      "size_bytes": 1731,
+      "sha256": "992db3214daafc7a3efa2d2d2850db91e78c95639e6169d432e5cd2ca64cf4b7"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/Q3_PLOT_ALL.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\Q3_PLOT_ALL.m",
+      "size_bytes": 10020,
+      "sha256": "e29c3938b8f1b1e247e3c34b43321688c0bd9a38fe31da8550f4adce8a6bf608"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/Q3_PLOT_NEAR_EVENT.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\Q3_PLOT_NEAR_EVENT.m",
+      "size_bytes": 2854,
+      "sha256": "0724d6330d642e6174fec0cb6c78cc1ee7f7c840d45557a7d6b5d8eaf870ceea"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/Q3_REEXPORT_PDFS.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\Q3_REEXPORT_PDFS.m",
+      "size_bytes": 1053,
+      "sha256": "0afed00db5200216984cf9093a346c755cf826c2160775d259bce6719cca7389"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/sample_canvas.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\sample_canvas.m",
+      "size_bytes": 486,
+      "sha256": "1cecfe752449af9987eec9e77aa372018d1a5f3159b84991904334533e98fb0e"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/sample_export.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\sample_export.m",
+      "size_bytes": 1124,
+      "sha256": "a60cb39956694af9c3ff07a53814c7b8522072b7f3b6127df9889491af80b460"
+    },
+    {
+      "path": "APMCM_Q3_Official/matlab/sample_theme.m",
+      "absolute_path": "D:\\APMCM_A_Full_Project\\APMCM_Q3_Official\\matlab\\sample_theme.m",
+      "size_bytes": 270,
+      "sha256": "5eb611f711d2c3f8f5be22fb5192e12b7fba2472675ddfd7f0c61cbf9ee07b0d"
+    }
+  ],
+  "external_dependencies": [
+    "APMCM_Q2_Official frozen models, Python inference entry and training CDF",
+    "APMCM_Q4_Official/data DEM, LULC and historical lake vector",
+    "APMCM_A/data/hengzhou/mux_pair_20261128 selected MUX; restore via PREPARE_RAW_MUX.py --extract",
+    "Three original source ZIPs remain adjacent to project directories"
+  ],
+  "delivery_policy": "Q3_Source.zip includes manuscript, five figure sets, final rasters, required plotting MAT/verification NPZ, retained CSV/JSON/derived TIFF, selected small XML/RPC metadata and S2 support. Large raw SAR/MUX TIFF/archive data, virtual environments, cache folders and after-optical temporary NPZ are excluded."
+}

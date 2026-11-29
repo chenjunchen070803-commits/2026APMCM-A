@@ -1,0 +1,75 @@
+{
+  "review_id": "Q2_Q3_improvement_review_20261129_v1",
+  "frozen_at_utc": "2026-11-28T19:28:17.020917+00:00",
+  "criteria_sha256": "f2cfd9f0f971b821a467e85d5aaed23adecb21f18cfcc50f412a8398890f4116",
+  "knowledge_before_freeze": "Historical Q2 baseline and Q3 adverse observations were already known. New candidate/OOF values and new observation pixels were not inspected. Q2 execution agent stated new fits/OOF had not started; Q3 distinguishes previously viewed images from new acquisition searches.",
+  "review_status": "FROZEN; future findings will be written separately",
+  "protocols": {
+    "Q2/PROTOCOL.json": "fa6bd86c492210aa2aec619705b6bbb861d5852fc874f8df9cbf62d8668c2fee",
+    "Q3/PROTOCOL.md": "9e7981af355d7101afd4bbdab950410351cdb4a2e77315cc1c36b37f1bbc999d"
+  },
+  "protected_artifacts": {
+    "APMCM_Q2_Official/results/FROZEN_SELECTION.json": {
+      "exists": true,
+      "sha256": "5698eac0cd8fb1bd283f7d42315cca0ba565c88f9c8b178cc17b7bdd61596c20"
+    },
+    "APMCM_Q2_Official/data/calibration_roles.csv": {
+      "exists": true,
+      "sha256": "3fee347b67c81e1e98d13325f180d08e6449a8f808b6e936de8b20cbfea7233d"
+    },
+    "APMCM_Q2_Official/python/predict_q2_npz.py": {
+      "exists": true,
+      "sha256": "40be74387fe53c85a67b9614dc98bf55f7671af2dee3fee29774a44ff4795577"
+    },
+    "APMCM_Q3_Official/code/07_mosaic_and_compare_q2.py": {
+      "exists": true,
+      "sha256": "0593f2bcbe3b9165786b2e6c5dd69fb15fb0e5a5eaac1159a314be3fb1441ad5"
+    },
+    "APMCM_Q3_Official/code/08_export_final_interface.py": {
+      "exists": true,
+      "sha256": "853871f69d1606eb7890e273e4f46fd1eb3a492eeff41ff0f81dc10e8197bd7a"
+    },
+    "APMCM_Q3_Official/results/final/primary_core.tif": {
+      "exists": true,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    "APMCM_Q3_Official/results/final/q3_newwater_main.tif": {
+      "exists": true,
+      "sha256": "0a6576adad473012c425de088141a93c74848828a880b5df439b4f256828b4ad"
+    },
+    "APMCM_Q3_Official/results/final/q3_change_class.tif": {
+      "exists": true,
+      "sha256": "dabb9f9eff30bcc75d0ee1fe12c25d4e7a217a4042daaf020f5df6c26cd8388c"
+    },
+    "APMCM_Q3_Official/results/final/metadata.json": {
+      "exists": true,
+      "sha256": "d494daf758668fc92b299bf983d589a41fa3616cb5b1f98f5dc5bb6ad948f65f"
+    },
+    "APMCM_Q4_Official/results/assessment_units.csv": {
+      "exists": true,
+      "sha256": "97c358272ae9a02e027120ccb3f589e7420a20b0960a608621e846f5a51f4925"
+    },
+    "APMCM_Q4_Official/results/rescue_sectors.csv": {
+      "exists": true,
+      "sha256": "0ab16ddfd93ec0a7da7313f2418b2213575e7574bad4c89efb4e2236f0288989"
+    },
+    "APMCM_Q5_Official/data/demand_sectors.csv": {
+      "exists": true,
+      "sha256": "cd3c422373b8d4db523bda4a19b625367fd62549fa7d48429659373ff0b40fcc"
+    },
+    "APMCM_Q5_Official/results/policy_runs.csv": {
+      "exists": true,
+      "sha256": "5ffbc92b022cb8b6ba15634239669b6eca731717bf18266256ff8d231cc80fbf"
+    }
+  },
+  "frozen_pixel_map": {
+    "model": "Grid_area",
+    "branch": "area",
+    "algorithm": "Grid",
+    "alpha": 0.2857142857142857,
+    "threshold": 0.5166666666666666,
+    "fit_violation": 0,
+    "fit_mae": 0.06973642882541511
+  },
+  "claim_scope": "Prospective criteria for this follow-up only, not retrospective preregistration or fresh-context/human audit."
+}

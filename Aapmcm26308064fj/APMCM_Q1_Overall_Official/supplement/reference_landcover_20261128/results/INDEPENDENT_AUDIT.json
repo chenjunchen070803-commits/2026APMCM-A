@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "tiles": 110,
+  "source_georeference_records": 330,
+  "sar_manifest_max_bound_error_deg": 1.4210854715202004e-14,
+  "maximum_optical_center_offset_pixels": 0.4712020227238074,
+  "maximum_label_center_offset_pixels": 0.2739114495471837,
+  "independent_nearest_checks": [
+    {
+      "id": 1023,
+      "independent_nearest_samples": 25
+    },
+    {
+      "id": 1524,
+      "independent_nearest_samples": 25
+    },
+    {
+      "id": 1998,
+      "independent_nearest_samples": 25
+    }
+  ],
+  "interior_direction_checks": [
+    {
+      "class_code": 10,
+      "class_name": "Tree cover",
+      "full_net_km2": 0.0587773006739335,
+      "interior_net_km2": -0.0113190575937814,
+      "direction_same": false,
+      "interior_support_fraction": 0.8846899130913475
+    },
+    {
+      "class_code": 30,
+      "class_name": "Grassland",
+      "full_net_km2": 0.0205301083895598,
+      "interior_net_km2": 0.0220792654564355,
+      "direction_same": true,
+      "interior_support_fraction": 0.23135347324395372
+    },
+    {
+      "class_code": 40,
+      "class_name": "Cropland",
+      "full_net_km2": -1.8165509412711505,
+      "interior_net_km2": -1.606078196360866,
+      "direction_same": true,
+      "interior_support_fraction": 0.7954130149846762
+    },
+    {
+      "class_code": 50,
+      "class_name": "Built-up",
+      "full_net_km2": -0.292664895474848,
+      "interior_net_km2": -0.1956246577184884,
+      "direction_same": true,
+      "interior_support_fraction": 0.6611148713960859
+    },
+    {
+      "class_code": 60,
+      "class_name": "Bare / sparse vegetation",
+      "full_net_km2": -0.0513135160844372,
+      "interior_net_km2": -0.0574968861883651,
+      "direction_same": true,
+      "interior_support_fraction": 0.27424036877225877
+    },
+    {
+      "class_code": 80,
+      "class_name": "Permanent water",
+      "full_net_km2": 1.9461254718059504,
+      "interior_net_km2": 1.8421192568131972,
+      "direction_same": true,
+      "interior_support_fraction": 0.8592626866555935
+    },
+    {
+      "class_code": 90,
+      "class_name": "Herbaceous wetland",
+      "full_net_km2": -0.2663694810921194,
+      "interior_net_km2": -0.1696942085841178,
+      "direction_same": true,
+      "interior_support_fraction": 0.6084232204079512
+    }
+  ],
+  "baseline_fp_km2": 9.360841029097882,
+  "baseline_fn_km2": 9.762306982150994,
+  "baseline_iou": 0.4901314012870085,
+  "full_mae_reconstructed_km2": 0.0704075394898786,
+  "note": "Reference2021 map strata only; no temporal truth or causal validation"
+}

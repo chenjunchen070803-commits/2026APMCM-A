@@ -1,0 +1,20 @@
+# Near-event baseline comparison protocol
+
+Frozen 2026-11-29 17:06 Asia/Shanghai before this revision's computations or new-band inspection. This is a retrospective diagnostic: July3/13 Sentinel2 and the previous follow-up's July1/8/9/10/12 products have already been inspected. No scene is newly declared blind validation.
+
+## Target and support
+Read only `baseline/canonical_masks.npz` and original georeferenced rasters. Preserve all nine canonical areas and the official1.2220km² core. Use common99.9620km², EPSG32649 north-up20m grid. New outputs stay under `near_event/` and `scripts/NEAR_*.py`; no main-mask/Q4/Q5 updates. Record all inputSHA before and after.
+
+## Inputs and rules fixed before computation
+1. Reuse July1Landsat8 QA and July3S2 SCL, original catalog/item/QA support and other previously downloaded follow-up products. Obtain only missing July1 green/NIR/SWIR+QA_RADSAT and July3 green/NIR/SWIR AOI windows, with anonymous public access and bounded range transfer. Record metadata/date/time/native resolution/level/tier/scales/offsets/URL/SHA. Unknown is never dry.
+2. S2 clear classes4/5/6, two iterations axial bad-pixel dilation on20m grid. Product waterSCL6. Compare both item-flag(scale1e-4,offset0) and asset-metadata(scale1e-4,offset-.1) interpretations because their metadata conflict; do not choose by agreement or area. Fixed spectral rule MNDWI>0,NDWI>-.05,NIR<.15 with strictly positive denominators and DN>0.
+3. Landsat QA excludes bits0..5 plus confidence pairs8/10/12/14 codes>=2 conservatively (medium/reserved/high per field), then same40m axial buffer. Product-water bit7. Reflectance=DN*.0000275-.2. Fixed spectral rule identical; require positiveDN, QA_RADSAT==0, positive denominators. The metadata-supported Landsat offset is a single interpretation; no fabricated alternative is added. Native30m/Tier2 remains explicit.
+4. Preserve original January binaryB, July7binaryP and originalraw1.6104/local1.3804/core1.2220 masks. For each near-date water definitionW and its effective validV, compute within common support: JanB∩V∩W, B∩V∩~W, ~B∩V∩W, neither and outsideV. On each originalnew candidateX partition X∩V∩W (near-date already water, excluded from this baseline scenario), X∩V∩~W (observed nonwater, retained conditional new), X∩~V (unknown); report exact area identities. Water class absence under an algorithmic reference is conditional evidence, not established dryland truth.
+5. Replacement scenarios are partial-support only: supportS=common∩V; new=P∩~W∩S, persistent=P∩W∩S, retreat=~P∩W∩S, net=P∩S−W∩S. Assert net=new−retreat and full support bookkeeping. Do not extrapolate observed portions to unknown pixels or select a preferred baseline from favorable area. Also report same-support January new/retreat/net for matched comparison.
+6. Report date relative to July7 in calendar days plus exact acquisition timestamps when available. QA/provider and spectral definitions have separate denominators. Zero-denominator proportions areNA.
+
+## Near SAR
+Inspect existing July4 and June27 Sentinel1 RTC/GRD assets and official processing/unit metadata. Prefer public RTC VV/VH AOI tiles with actual georeferencing and bounded transfer (40MB/asset, at most6assets total). If accessible, use positive finite linear gamma0 with native masks and the existing DEM slope<=5deg as a separately reported terrain-conditioned diagnostic. Use predeclared VV<=−17dB and VH<=−24dB as fixed scene-independent water-support thresholds, without fitting them to the frozen core. Report VV-only and both-pol results separately, not calibrated flood probability. If units/processing/QA cannot be established, omit threshold classification and report access/metadata only. GRD rawDN is not calibrated dB. No unbounded originalGRD download or contact with data providers.
+
+## Deliverables
+CSV support/transition/scenario/availability tables, georeferenced derived masks with unknown explicit, MATLAB-readable arrays, exact parameters/provenance/identities and <=700-word English scientific findings. Existing publication screenshots receive no further quantitative use. No local accuracy or same-day label claim is introduced.

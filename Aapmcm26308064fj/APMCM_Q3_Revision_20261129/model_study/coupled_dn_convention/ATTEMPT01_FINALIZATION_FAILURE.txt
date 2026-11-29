@@ -1,0 +1,1 @@
+Metadata finalization failed after inference, GMM, CSV, GeoTIFF and MAT outputs were written. Cause: Path.read_text() used the Windows GBK default for the UTF-8 prediction JSON. No numerical assertion failed. Fix: explicitly decode UTF-8 and permit source-hash-verified reuse of the already successful inference file. All model weights/thresholds/scenario parameters stay fixed.

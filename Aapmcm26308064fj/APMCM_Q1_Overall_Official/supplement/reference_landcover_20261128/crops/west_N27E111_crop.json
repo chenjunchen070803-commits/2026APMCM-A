@@ -1,0 +1,199 @@
+{
+  "region": "west",
+  "tile": "N27E111",
+  "source_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E111_Map.tif",
+  "official_grid_feature": null,
+  "tile_assignment_evidence": "Official ESA PUM v2 section3.1:3degree lower-left tile names; native COG4326 extent/scale/tiepoint verified independently",
+  "expected_native_bounds": [
+    111,
+    27,
+    114,
+    30
+  ],
+  "requested_bbox": [
+    113.4987932,
+    28.74235026000001,
+    113.62678808,
+    29.275662260000004
+  ],
+  "native_dimensions": [
+    36000,
+    36000
+  ],
+  "native_transform": [
+    8.333333333333333e-05,
+    0.0,
+    111.0,
+    0.0,
+    -8.333333333333333e-05,
+    30.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "native_crs": "EPSG:4326",
+  "source_reference_year": 2021,
+  "version": "v200",
+  "original_object_bytes": 136650271,
+  "original_object_headers": {
+    "x-amz-request-id": "DKGTS4QKTN67VASR",
+    "x-amz-id-2": "IgC5MHrp5gUHPVKW4k4fDX6407K+qltgqnYaH8F5iavDH0fzJ6CuH9ADio37csET7tW2iA1Kx1daETPUL52UmjXtJ54oZWGC",
+    "Content-Length": "65536",
+    "Accept-Ranges": "bytes",
+    "Content-Range": "bytes 0-65535/136650271",
+    "Date": "Sat, 28 Nov 2026 12:53:57 GMT",
+    "Server": "AmazonS3",
+    "Last-Modified": "Wed, 26 Oct 2022 12:51:27 GMT",
+    "ETag": "\"7e15b312a8bf4e16a57ca36666673a58-17\"",
+    "Content-Type": "binary/octet-stream",
+    "x-amz-server-side-encryption": "AES256",
+    "Connection": "close"
+  },
+  "range_requests": [
+    {
+      "start": 0,
+      "end": 65535,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69599232,
+      "end": 69664767,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69664768,
+      "end": 69730303,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 69730304,
+      "end": 69795839,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 72351744,
+      "end": 72417279,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 72417280,
+      "end": 72482815,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 72482816,
+      "end": 72548351,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 75300864,
+      "end": 75366399,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 75366400,
+      "end": 75431935,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 77987840,
+      "end": 78053375,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 78053376,
+      "end": 78118911,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 80478208,
+      "end": 80543743,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 80543744,
+      "end": 80609279,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 82771968,
+      "end": 82837503,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 82837504,
+      "end": 82903039,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 82903040,
+      "end": 82968575,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 85196800,
+      "end": 85262335,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 85262336,
+      "end": 85327871,
+      "received": 65536,
+      "status": 206
+    },
+    {
+      "start": 85327872,
+      "end": 85393407,
+      "received": 65536,
+      "status": 206
+    }
+  ],
+  "crop_window": {
+    "col": 29982,
+    "row": 8689,
+    "width": 1543,
+    "height": 6406
+  },
+  "crop_transform": [
+    8.333333333333333e-05,
+    0.0,
+    113.4985,
+    0.0,
+    -8.333333333333333e-05,
+    29.275916666666667,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "crop_dimensions": [
+    6406,
+    1543
+  ],
+  "crop_sha256": "51b7663f766a9d05606c1c9acb9c2e9b171fb45a93a121fa63640f26b8e7eaf1",
+  "class_values": [
+    10,
+    30,
+    40,
+    50,
+    60,
+    80
+  ],
+  "downloaded_bytes": 1245184
+}

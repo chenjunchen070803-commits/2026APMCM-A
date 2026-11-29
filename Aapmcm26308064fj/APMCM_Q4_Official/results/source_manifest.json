@@ -1,0 +1,50 @@
+[
+  {
+    "file": "六蓝水库位置.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\六蓝水库位置.zip",
+    "bytes": 2927,
+    "sha256": "02d791166904f19455570710862552c9d9c926be87cb9e7febff6fccdc07f99d",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  },
+  {
+    "file": "横州市（横县）第七次人口普查数据.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\横州市（横县）第七次人口普查数据.zip",
+    "bytes": 21376,
+    "sha256": "a83eb377624abc1a6b4ca686dba3b755b626778346a9f741024fa5bcd7eb9f23",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  },
+  {
+    "file": "基础地理数据.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\基础地理数据.zip",
+    "bytes": 239816,
+    "sha256": "0edadaf8aae78566d913f0658f3830debf76a73f40f62e703ca19f24c56192da",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  },
+  {
+    "file": "河网数据.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\河网数据.zip",
+    "bytes": 43435,
+    "sha256": "5913fcd35a98dac4f51128e9876c96e5350214631460a503704433c88c4a1d8f",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  },
+  {
+    "file": "土地利用（2025年10m）.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\土地利用（2025年10m）.zip",
+    "bytes": 1397059,
+    "sha256": "fd7fe30cb456a3ed719942f777002215882de1578b687b958a067ec974874a24",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  },
+  {
+    "file": "DEM90m数据.zip",
+    "source": "D:\\APMCM_A_Full_Project\\APMCM_A\\data\\hengzhou\\source_recheck_20261127\\DEM90m数据.zip",
+    "bytes": 425107,
+    "sha256": "03a01d3f0b0a748f4f8cf12cfffacb4de75f911953d77e2344cf2b3c8a674f33",
+    "original_source": "NCDC Hengzhou event 98e37958-f93c-457b-894b-8e042b731d38",
+    "download_date": "2026-11-27"
+  }
+]

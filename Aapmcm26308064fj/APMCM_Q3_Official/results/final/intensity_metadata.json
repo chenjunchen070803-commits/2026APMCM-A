@@ -1,0 +1,20 @@
+{
+  "support_km2": 99.962,
+  "area_thresholds_km2": [
+    0.08928971353495498,
+    0.6795046054936429,
+    2.489622937055471
+  ],
+  "fraction_thresholds": [
+    0.020072319200567377,
+    0.1480312763486723,
+    0.53906684149656
+  ],
+  "rule": "max(1+sum(A>=area boundaries),1+sum(A/S>=fraction boundaries)); exact-boundary goes upward",
+  "threshold_source": "D:\\APMCM_A_Full_Project\\APMCM_Q2_Official\\data\\EXPERIMENT_PROTOCOL.json",
+  "threshold_source_sha256": "47841ce37b5ee8487f9047aa64f8968195539a2981300a4395d604f2228d8364",
+  "net_change_km2": -0.636,
+  "net_percent": -0.6362417718733119,
+  "net_graded": false,
+  "scale_note": "Q2 boundaries are training-tile quartiles. Applying unchanged area thresholds to a much larger AOI can conflict with relative-extent category. Joint category is an explicit screening output; target disaster severity is unverified."
+}

@@ -1,0 +1,627 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "OOF decision unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "policy inputs unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five estimator transport order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "joint draw dimensions/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT transport dimensions/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/development/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/development/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_RF/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_RF/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_RF/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/development/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_RF/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_RF/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_RF/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_RF/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/development/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/development/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/development/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_raw_map/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_raw_map/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_raw_map/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/development/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_raw_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_raw_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_raw_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_raw_map/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/development/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/development/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/development/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/original_regional_L1/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/original_regional_L1/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/original_regional_L1/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/development/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/original_regional_L1/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/original_regional_L1/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/original_regional_L1/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/original_regional_L1/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/development/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "published draw parity/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/development/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/development/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact fixedhalf formula/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_half_RF_map/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_half_RF_map/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/anchor_half_RF_map/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/development/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_half_RF_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_half_RF_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_half_RF_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/anchor_half_RF_map/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/development/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/development/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/development/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/regional_zero_sum_bounded/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/regional_zero_sum_bounded/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/development/regional_zero_sum_bounded/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/development/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/regional_zero_sum_bounded/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/regional_zero_sum_bounded/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/regional_zero_sum_bounded/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/development/regional_zero_sum_bounded/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/development/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same random block stream allfive/development",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "joint draw dimensions/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT transport dimensions/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/historical/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/historical/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_RF/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_RF/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_RF/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/historical/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_RF/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_RF/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_RF/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_RF/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/historical/anchor_RF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/historical/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/historical/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_raw_map/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_raw_map/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_raw_map/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/historical/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_raw_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_raw_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_raw_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_raw_map/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/historical/anchor_raw_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/historical/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/historical/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/original_regional_L1/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/original_regional_L1/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/original_regional_L1/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/historical/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/original_regional_L1/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/original_regional_L1/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/original_regional_L1/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/original_regional_L1/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/historical/original_regional_L1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "published draw parity/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/historical/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/historical/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact fixedhalf formula/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_half_RF_map/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_half_RF_map/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/anchor_half_RF_map/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/historical/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_half_RF_map/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_half_RF_map/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_half_RF_map/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/anchor_half_RF_map/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/historical/anchor_half_RF_map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete unique IDs/historical/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MAT values match CSV/historical/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/regional_zero_sum_bounded/all",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/regional_zero_sum_bounded/east",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scalar metric arithmetic/historical/regional_zero_sum_bounded/west",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "quantile endpoints/historical/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/regional_zero_sum_bounded/1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/regional_zero_sum_bounded/2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/regional_zero_sum_bounded/3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grade probability/historical/regional_zero_sum_bounded/4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage endpoints/historical/regional_zero_sum_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same random block stream allfive/historical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no evaluated reference LevelIV",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "no_fitting": true,
+  "OOF_winner_unchanged": true
+}

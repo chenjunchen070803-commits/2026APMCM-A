@@ -1,0 +1,19 @@
+variant,optical_role,branch,threshold,valid_area_km2,model_positive_km2,transfer_positive_core_km2,evidence_overlap_iou_with_local_sar_water,local_new_core_supported_km2,local_new_core_disputed_km2,local_new_core_unavailable_km2,interpretation
+cdf_hh,after-optical role-shift stress,p_rf,0.5,97.464,23.676000000000002,10.1896,0.10746263688712845,1.196,0.13240000000000002,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+cdf_hh,after-optical role-shift stress,p_nn,0.5,97.464,21.895200000000003,9.638,0.049508130218721476,0.8044,0.524,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+cdf_hh,after-optical role-shift stress,p_fused,0.5166666666666666,97.464,21.8764,9.2836,0.10329865741975638,1.1576,0.1708,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+linear_hh,after-optical role-shift stress,p_rf,0.5,97.464,0.302,0.053200000000000004,0.030372347185156946,0.0392,1.2892000000000001,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+linear_hh,after-optical role-shift stress,p_nn,0.5,97.464,0.328,0.0284,0.02457064059170114,0.016,1.3124,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+linear_hh,after-optical role-shift stress,p_fused,0.5166666666666666,97.464,0.14880000000000002,0.014400000000000001,0.020206022187004756,0.0064,1.322,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+cdf_hv,after-optical role-shift stress,p_rf,0.5,97.464,24.439600000000002,13.9696,0.10867804735836221,1.212,0.1164,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+cdf_hv,after-optical role-shift stress,p_nn,0.5,97.464,22.6724,15.233600000000001,0.05296564879219904,0.9164,0.41200000000000003,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+cdf_hv,after-optical role-shift stress,p_fused,0.5166666666666666,97.464,22.5852,13.2652,0.11123493766107126,1.196,0.13240000000000002,0.052000000000000005,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hh,pre-disaster main,p_rf,0.5,99.962,23.3476,10.332,0.11624911007899108,1.2336,0.1468,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hh,pre-disaster main,p_nn,0.5,99.962,20.3204,9.5344,0.12676165252189378,1.1500000000000001,0.23040000000000002,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hh,pre-disaster main,p_fused,0.5166666666666666,99.962,20.9172,9.2148,0.1284239140694316,1.222,0.1584,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_linear_hh,pre-disaster main,p_rf,0.5,99.962,1.3308,0.18680000000000002,0.23387741125442302,0.1268,1.2536,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_linear_hh,pre-disaster main,p_nn,0.5,99.962,1.3888,0.2892,0.3778141114325242,0.28800000000000003,1.0924,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_linear_hh,pre-disaster main,p_fused,0.5166666666666666,99.962,1.102,0.1168,0.2675498328587347,0.1164,1.264,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hv,pre-disaster main,p_rf,0.5,99.962,25.779200000000003,15.566,0.10629037219317133,1.2452,0.13520000000000001,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hv,pre-disaster main,p_nn,0.5,99.962,24.464000000000002,16.2008,0.10889793544635068,1.2064000000000001,0.17400000000000002,0.0,Unvalidated transfer and complementary branch agreement; no target truth
+pre_cdf_hv,pre-disaster main,p_fused,0.5166666666666666,99.962,23.8852,14.8176,0.11450938764678564,1.2436,0.1368,0.0,Unvalidated transfer and complementary branch agreement; no target truth

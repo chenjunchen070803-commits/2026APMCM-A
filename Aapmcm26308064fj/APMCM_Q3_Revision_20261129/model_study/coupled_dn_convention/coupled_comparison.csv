@@ -1,0 +1,8 @@
+case,core_km2,added_vs_baseline_km2,removed_vs_baseline_km2,model_positive_km2
+oldlocal_oldscreen,1.222,0.0,0.0,
+newlocal_oldscreen_local_only,1.7988000000000002,0.5888,0.012,
+oldlocal_newscreen_model_only,1.2356,0.0152,0.0016,
+newlocal_newscreen_coupled,1.8868,0.6784,0.013600000000000001,
+newencoding_p_rf,1.9656,,,23.387600000000003
+newencoding_p_nn,1.758,,,20.3704
+newencoding_p_fused,1.8868,,,21.0272

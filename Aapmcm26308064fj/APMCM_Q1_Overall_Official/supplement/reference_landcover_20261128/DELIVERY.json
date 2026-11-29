@@ -1,0 +1,13 @@
+{
+  "status": "frozen complete",
+  "archive_bytes": 2454562,
+  "archive_sha256": "a0a678bc1a782d78f0bd1c99873a23ac5fa13b8ca249fa2bb5ee7465d6a7cb37",
+  "members": 51,
+  "figure_pdf_sha256": "cb471aaf6ea2e0fa7cd1bbf9801b08d14ff18152430d33411df16531b7e6e910",
+  "standalone_pdf_sha256": "1d4387604113b7841e2ef8c0e496a222047a5198dc6e7440d0f33c566afcec1f",
+  "standalone_pages": 2,
+  "source_font_min_pt": 10.5,
+  "print_font_at146_4mm_pt": 9.040284902146569,
+  "original_q1_unchanged": true,
+  "frozen_source_audit": "FROZEN_SOURCE_AUDIT.json"
+}

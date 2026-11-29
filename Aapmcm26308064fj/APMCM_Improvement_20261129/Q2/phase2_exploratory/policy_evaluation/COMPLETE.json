@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "reporting_only": true,
+  "selected_OOF_winner_unchanged": "regional_zero_sum_bounded",
+  "frozen_selection_sha256": "55eea9e389836b8118b7d7ec5ccfa3eee3056622967a19de9f75229ec8f11d21",
+  "comparators": [
+    "anchor_RF",
+    "anchor_raw_map",
+    "original_regional_L1",
+    "anchor_half_RF_map",
+    "regional_zero_sum_bounded"
+  ],
+  "seed": 20261128,
+  "draws_per_estimator_per_set": 2000,
+  "no_fitting": true
+}
